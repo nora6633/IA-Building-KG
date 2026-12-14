@@ -17,9 +17,14 @@ style: |
   section.tight { font-size: 19px; padding-top: 28px; }
   section.tight h2 { margin-bottom: 4px; }
   section.tight ul { margin-top: 4px; }
+  section.fig { padding: 18px 28px 28px; }
+  section.fig h2 { font-size: 26px; margin: 0 0 6px; }
+  section.fig p { margin: 0; text-align: center; }
+  section.fig img { max-width: 100%; max-height: 616px; width: auto; height: auto; }
 ---
 
 <!-- _paginate: false -->
+<!-- _class: lead -->
 
 # From the IA Building Directory to a Cybersecurity Knowledge Graph
 
@@ -27,18 +32,29 @@ style: |
 
 Data Mining and Knowledge Discovery (EMI) - Final Project
 
-**Group 8** - 朱維鴻（M11409320）、蔣馥安（M11409315）、盧綺音（M11509318） - December 2026
+**Group 8** - 朱維鴻（M11409320）、蔣馥安（M11409315）、盧綺音（M11509318）
 
 Code: https://github.com/nora6633/IA-Building-KG
-
-![w:640 center](../figures/tour_graph.png)
 
 <!--
 Hi everyone, we're Group 8.
 Our project starts from two things in the IA Building: the floor directory sign by the elevators, and a VR tour of the building that we made ourselves.
 From there we go to TWISC at NTUST, the cybersecurity research center on the second floor.
 We built an ontology, a knowledge graph on top of it, and a GraphRAG system that answers questions. Then we ran some graph machine learning on the graph.
-The picture is our VR tour drawn as a graph. Five panoramas, six tags.
+-->
+
+---
+
+<!-- _class: fig -->
+
+## Our VR tour of the IA Building, drawn as a graph
+
+![](../figures/tour_graph.png)
+
+<!--
+This is our VR tour drawn as a graph. Five panoramas, R1 to R5, connected by ten hotspots.
+The six pink boxes are the tags we placed in the rooms, and the grey boxes are what each tag talks about.
+The dashed arrows are things you can see in a panorama photo, like the floor directory sign in R2.
 -->
 
 ---
@@ -49,8 +65,8 @@ The picture is our VR tour drawn as a graph. Five panoramas, six tags.
 2. Problem and related work
 3. Contributions
 4. Dataset
-5. Ontology design (2 slides)
-6. System: KG construction and GraphRAG (2 slides)
+5. Ontology design
+6. System: KG construction and GraphRAG
 7. Traditional RAG vs GraphRAG
 8. Graph ML and the knowledge we discovered
 9. Demo video
@@ -150,13 +166,17 @@ For example, nobody's research interests are in the data, and the lab rooms in t
 
 ---
 
-<!-- _class: tight -->
-
 ## Ontology (1/2): classes and reuse
 
-![w:900 center](../ontology/ontology_diagram.png)
+- **12 top classes:** Person, Organization, Role, Place, VRTour, VRPanorama, VRTag, Document, Program, Project, Topic, Event.
+  They are **declared disjoint**: one thing can't be both a Person and a Place.
+- **Reuse before inventing:** 26 of 45 classes are aligned to schema.org / SKOS / Wikidata
+  (11 equivalent + 12 subClassOf + 3 closeMatch).
+- **19 new classes** for our domain, e.g. the VRTag subtypes, PolicyRule, ResearchCenter.
+- **The hierarchy helps queries:** DistinguishedProfessor ⊑ FullProfessor ⊑ Professor ⊑ Person,
+  so asking for all professors also returns the distinguished professor.
 
-<p class="small">12 top classes (Person, Organization, Role, Place, VRTour, VRPanorama, VRTag, Document, Program, Project, Topic, Event), declared disjoint. Reuse: 11 equivalent + 12 subClassOf + 3 closeMatch to schema.org / SKOS / Wikidata; 19 new classes (e.g. VRTag subtypes, PolicyRule, ResearchCenter). Example: DistinguishedProfessor ⊑ FullProfessor ⊑ Professor ⊑ Person.</p>
+The next two slides show the class hierarchy and the object relations.
 
 <!--
 This is the ontology. It's the model we designed before we touched the data.
@@ -166,6 +186,32 @@ When a standard already existed, we used it. 26 classes match schema.org, SKOS o
 We only added 19 new classes, like the VR tag types and PolicyRule.
 The hierarchy helps when you query. A distinguished professor is a full professor, a full professor is a professor, and a professor is a person.
 So if you ask for all professors, the distinguished professor shows up too.
+-->
+
+---
+
+<!-- _class: fig -->
+
+## Ontology: class hierarchy
+
+![](../ontology/ontology_hierarchy.png)
+
+<!--
+Here is the full class hierarchy. Each column is a group of top classes, and the indent shows subclasses.
+The color tells you where the class comes from: reused from schema.org, SKOS or Wikidata, or new in our ontology.
+-->
+
+---
+
+<!-- _class: fig -->
+
+## Ontology: object relations
+
+![](../ontology/ontology_relations.png)
+
+<!--
+And these are the object relations between the classes. Each arrow goes from the domain to the range.
+For example, leadsTo connects one VR panorama to another, and talksAbout goes from a VR tag to what it describes.
 -->
 
 ---
@@ -200,18 +246,35 @@ Every fact carries a label: extracted, rule, or inferred.
 
 ## System (1/2): ontology-guided KG construction
 
-![w:1060 center](../figures/architecture.png)
+1. **Input:** 6 web/PDF summaries, the floor sign (`floor_plan.csv`) and the VR tour (`tour.txt`).
+2. **Guided extraction:** one rule-based extractor per file; an alias table merges names that mean the same thing. `check_triple()` tests domain and range: **14 triples rejected** and logged.
+3. **Reasoner:** forward chaining with the ontology rules, cross-checked with owlrl. Every inferred triple stores its rule and premise sources.
+4. **Storage:** NetworkX MultiDiGraph (`kg.graphml`) + OWL/Turtle (`ontology.ttl`): 170 entities, 973 triples, each with source + method.
+5. **Use:** queries, GraphRAG and graph ML read the KG; the baseline RAG reads the same data files.
 
-<p class="small">Storage and queries: NetworkX MultiDiGraph (kg.graphml) + OWL/Turtle (ontology.ttl). Example query using the hierarchy: <code>instances('Professor')</code> → 13 persons (7 Full, 1 Distinguished, 2 Associate, 3 Assistant). Every inferred triple stores its rule and premise sources.</p>
+**Query using the hierarchy:** `instances('Professor')` → 13 persons (7 Full, 1 Distinguished, 2 Associate, 3 Assistant).
 
 <!--
-This is the whole pipeline, and it runs with one command.
+Here is how we build the graph, and it runs with one command.
 We start from the data files and the ontology. Each extractor reads one file and finds the entities.
 It uses an alias table to merge names that mean the same thing, like the Chinese and English names of the IM department.
 Before a triple goes into the graph, we check it against the ontology. If it doesn't fit, it goes to the log.
 Then the reasoner adds new facts with the rules, and we store the graph with NetworkX.
 On the right are the three things that use the graph: queries, GraphRAG and graph ML.
 Normal RAG reads the same data files, so the comparison is fair.
+-->
+
+---
+
+<!-- _class: fig -->
+
+## System: end-to-end pipeline
+
+![](../figures/architecture.png)
+
+<!--
+This is the same pipeline as a picture. Data on the left, then the ontology and the guided extraction, the reasoner, and the knowledge graph.
+On the right are the three parts that use the graph. The dashed arrow is the baseline RAG, which answers the same questions for the comparison.
 -->
 
 ---
@@ -267,17 +330,15 @@ Question 4 is a tie. The answer is one sentence in the policy, so text search fi
 
 ---
 
-<!-- _class: tight -->
-
 ## Graph ML: what we discovered
 
-![w:640 center](../figures/graph_ml.png)
+**Methods:** degree, betweenness centrality and Louvain communities on the asserted facts (NetworkX).
 
 - **Bridge:** the VR tour reaches the organizations through photographed signs: about **42%** of VR→organization shortest paths pass through the **floor directory** and about **40%** through the **TWISC@NTUST plaque** (approximate share of shortest paths).
-- **Broker:** TACC has the highest betweenness (0.435), higher than the node with the most connections.
+- **Broker:** TACC has the highest betweenness (0.435), higher than the node with the most connections (the floor directory, 25 neighbours, 0.332).
 - **Communities:** Louvain finds 7 stable communities (Q = 0.70). They mostly follow the source files; the links between them come from entity resolution.
 
-<p class="small">Limits: small graph (170 nodes, 253 asserted edges); no research-area data; undirected, unweighted.</p>
+**Limits:** small graph (170 nodes, 253 asserted edges); no research-area data; undirected, unweighted.
 
 <!--
 Now graph ML. We used degree centrality, betweenness centrality and Louvain community detection.
@@ -291,9 +352,33 @@ The limits: the graph is small, and there is no research-area data, so we can't 
 
 ---
 
-## Demo video
+<!-- _class: fig -->
 
-**Demo video: 待錄影完成後補上 (to be added after recording)**
+## Graph ML: the knowledge graph and its communities
+
+![](../figures/graph_ml_network.png)
+
+<!--
+This is the graph itself. Each color is a Louvain community, and a bigger node has higher betweenness.
+The outlined squares are the VR tour nodes. You can see them reach the organizations through IA_FloorDirectory and TWISC_NTUST.
+-->
+
+---
+
+<!-- _class: fig -->
+
+## Graph ML: top 10 nodes
+
+![](../figures/graph_ml_top10.png)
+
+<!--
+On the left, the nodes with the most neighbours. The floor directory is first with 25.
+On the right, betweenness. TACC is first, even though it has fewer neighbours than the floor directory.
+-->
+
+---
+
+## Demo video
 
 What the demo shows (commands in `video/script.md`):
 1. `python run_all.py` - ontology → KG → RAG vs GraphRAG → graph ML, all offline

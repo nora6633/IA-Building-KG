@@ -45,7 +45,7 @@ cd slides && npx -y @marp-team/marp-cli@latest slides.md --pdf --allow-local-fil
 | 2 | `kg/queries.py` | `kg/queries.md`：查詢範例，並自動檢查 Q1–Q5 的答案 |
 | 2 | `kg/draw_tour.py` | `figures/tour_graph.png`、`kg/assignment1_check.md` |
 | 3 RAG | `rag/compare.py` | `rag/comparison.md`（和 `.json`）：同樣 6 題，兩種方法並排 |
-| 4 圖機器學習 | `graphml/analyze.py` | `graphml/analysis.md`、`centrality.csv`、`communities.csv`、`figures/graph_ml.png` |
+| 4 圖機器學習 | `graphml/analyze.py` | `graphml/analysis.md`、`centrality.csv`、`communities.csv`、`figures/graph_ml.png`（投影片另用 `graph_ml_network.png`、`graph_ml_top10.png`） |
 | 5 | `figures/draw_architecture.py` | `figures/architecture.png`（流程圖） |
 
 其他資料夾：`slides/`（slides.md、Group8_William_IA-Building-KG.pdf、speaker_notes.md）、`video/script.md`、`handover/`（給上台同學的筆記），以及 `CHECKLIST.md`（對照評分標準的完成情況）。

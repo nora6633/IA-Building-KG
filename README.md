@@ -53,7 +53,7 @@ cd slides && npx -y @marp-team/marp-cli@latest slides.md --pdf --allow-local-fil
 | 2 | `kg/queries.py` | `kg/queries.md`: example queries + automatic checks of the Q1-Q5 answers |
 | 2 | `kg/draw_tour.py` | `figures/tour_graph.png`, `kg/assignment1_check.md` |
 | 3 RAG | `rag/compare.py` | `rag/comparison.md` (+ `.json`): same 6 questions, both methods side by side |
-| 4 Graph ML | `graphml/analyze.py` | `graphml/analysis.md`, `centrality.csv`, `communities.csv`, `figures/graph_ml.png` |
+| 4 Graph ML | `graphml/analyze.py` | `graphml/analysis.md`, `centrality.csv`, `communities.csv`, `figures/graph_ml.png` (+ `graph_ml_network.png`, `graph_ml_top10.png` for the slides) |
 | 5 | `figures/draw_architecture.py` | `figures/architecture.png` (pipeline diagram) |
 
 Other folders: `slides/` (slides.md, Group8_William_IA-Building-KG.pdf, speaker_notes.md), `video/script.md`,

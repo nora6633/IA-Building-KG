@@ -2,12 +2,14 @@
 draw_tour.py - the VR tour part of the KG: figure + re-check of the Assignment 1 draft answers.
 
 Outputs:
-  figures/tour_graph.png     rooms (navy), tags (pink), things the tags talk about / the rooms show (grey)
+  figures/tour_graph.png     rooms (navy), tags (pink), things the tags talk about / the rooms show (grey);
+                             13 x 6.7 inches with large text, so it stays readable on a slide
   kg/assignment1_check.md    each draft answer in data/assignment1_answers_draft.md, recomputed from the KG
 
 Run:  .venv/bin/python kg/draw_tour.py
 """
 import sys
+import textwrap
 from collections import defaultdict
 from pathlib import Path
 
@@ -45,6 +47,16 @@ def tour_parts():
     return rooms, tags, things
 
 
+def thing_label(th):
+    """Name of a thing the tour points to, broken into short lines for the figure."""
+    return (label(th).replace(" (floor directory sign)", "\n(floor directory sign)")
+            .replace("Taiwan Academic Cybersecurity Center", "Taiwan Academic\nCybersecurity\nCenter (TACC)")
+            .replace("NTUST Information Security Policy", "NTUST\nInformation\nSecurity Policy")
+            .replace("IA Building entrance", "IA Building\nentrance").replace("Weekly lab meeting", "Weekly\nlab meeting")
+            .replace("Cloudflare outage", "Cloudflare\noutage").replace("Basketball court", "Basketball\ncourt")
+            .replace("Volleyball court", "Volleyball\ncourt").replace("TACC home page", "TACC home\npage"))
+
+
 def draw(path):
     rooms, tags, things = tour_parts()
     pos = {}
@@ -64,15 +76,19 @@ def draw(path):
         x = sum(pos[s][0] for s, _ in srcs) / len(srcs)
         sib = siblings[srcs[0][0]]
         if all(p == "depicts" for _, p in srcs):        # shown in the panorama: put it beside the tag column
-            pos[th] = (x + 1.1, -3.5)
+            pos[th] = (x + 1.15, -3.45)
         else:
             j = sib.index(th)
-            pos[th] = (x + 1.2 * j, -4.6 - 0.75 * j)
-    fig, ax = plt.subplots(figsize=(17, 8.5))
+            # move a wide 1st box left so the arrow to the 2nd sibling does not cross it
+            half = max(len(line) for line in thing_label(sib[0]).split("\n")) * 0.061   # half box width, data units
+            shift = min(0.0, (0.74 - half) / 0.315 - 0.15) if len(sib) > 1 else 0.0
+            pos[th] = (x + shift + 1.3 * j, -4.7 - 1.15 * j)
+    fig, ax = plt.subplots(figsize=(13, 6.7))
+    fig.subplots_adjust(left=0.005, right=0.995, top=0.93, bottom=0.005)
 
     def arrow(u, v, color, rad=0.0, ls="-", lw=1.6):
         ax.add_patch(FancyArrowPatch(pos[u], pos[v], connectionstyle=f"arc3,rad={rad}", arrowstyle="-|>",
-                                     mutation_scale=14, shrinkA=22, shrinkB=22, color=color, lw=lw, linestyle=ls))
+                                     mutation_scale=16, shrinkA=26, shrinkB=26, color=color, lw=lw, linestyle=ls))
 
     leads = set(edges("leadsTo"))
     for u, v in leads:
@@ -86,29 +102,28 @@ def draw(path):
         for s, p in srcs:
             arrow(s, th, "#777", ls="--" if p == "depicts" else "-")
     for r in rooms:
-        ax.text(*pos[r], f"{r}\n{label(r)[3:]}", ha="center", va="center", color="white", fontsize=10, fontweight="bold",
+        ax.text(*pos[r], f"{r}\n" + textwrap.fill(label(r)[3:], 15), ha="center", va="center", color="white",
+                fontsize=13, fontweight="bold",
                 bbox=dict(boxstyle="round,pad=0.5", fc=NAVY, ec="black"))
     for t in tags:
-        ax.text(*pos[t], f"{t}\n{G.nodes[t]['tagType']} tag", ha="center", va="center", fontsize=9,
+        ax.text(*pos[t], f"{t}\n{G.nodes[t]['tagType']} tag", ha="center", va="center", fontsize=12.5,
                 bbox=dict(boxstyle="round,pad=0.4", fc=PINK, ec="#c2185b"))
     for th in things:
-        ax.text(*pos[th], label(th).replace(" (floor directory sign)", "\n(floor directory sign)")
-                .replace("Taiwan Academic Cybersecurity Center", "Taiwan Academic\nCybersecurity Center (TACC)")
-                .replace("NTUST Information Security Policy", "NTUST Information\nSecurity Policy"),
-                ha="center", va="center", fontsize=8.5,
+        ax.text(*pos[th], thing_label(th),
+                ha="center", va="center", fontsize=11.5,
                 bbox=dict(boxstyle="round,pad=0.35", fc=GREY, ec="#555"))
     ax.set_xlim(-1.8, (len(rooms) - 1) * 3.2 + 1.8)
-    ax.set_ylim(-6.2, 1.9)
+    ax.set_ylim(-6.45, 1.75)
     ax.axis("off")
     ax.set_title("VR tour inside the KG: 5 panoramas, 10 hotspots (leadsTo), 6 tags and what they point to",
-                 fontsize=13, loc="left")
+                 fontsize=15, loc="left")
     ax.legend(handles=[Line2D([], [], color=NAVY, lw=2, label="leadsTo (hotspot, directed)"),
                        Line2D([], [], color="#c2185b", label="hasTag"),
                        Line2D([], [], color="#777", label="talksAbout (tag content)"),
                        Line2D([], [], color="#777", ls="--", label="depicts (seen in the panorama, not a tag)")],
-              loc="upper right", fontsize=9)
+              loc="upper right", fontsize=11.5, ncol=2, bbox_to_anchor=(1.0, 1.0))
     path.parent.mkdir(exist_ok=True)
-    fig.savefig(path, dpi=150, bbox_inches="tight")
+    fig.savefig(path, dpi=200)
     plt.close(fig)
 
 

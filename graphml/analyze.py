@@ -14,7 +14,8 @@ What it does
     and organization nodes (Organization, Person). Uses betweenness restricted to VR -> organization
     shortest paths, lists the edges that cross from the VR part into the rest, and tests what happens
     when the top bridge is removed.
- 5. Writes graphml/analysis.md, graphml/centrality.csv, graphml/communities.csv and figures/graph_ml.png.
+ 5. Writes graphml/analysis.md, graphml/centrality.csv, graphml/communities.csv, figures/graph_ml.png (overview)
+    and figures/graph_ml_network.png + graph_ml_top10.png (the two parts at slide size).
 
 Run:  .venv/bin/python graphml/analyze.py
 """
@@ -189,59 +190,96 @@ def main():
     print("\nWrote graphml/analysis.md, graphml/centrality.csv, graphml/communities.csv, figures/graph_ml.png")
 
 
-def draw(H, comms, comm_of, btw, deg, top_deg, top_btw, bridges, vr):
-    """Left: network colored by community (+ community labels as a second cue), size = betweenness.
-    Right: top-10 degree and top-10 betweenness bars."""
-    colored = {i for i, c in enumerate(comms) if len(c) >= 5 and i < len(PALETTE)}
-    color = {x: PALETTE[comm_of[x]] if comm_of[x] in colored else OTHER for x in H}
-    pos = nx.spring_layout(H, seed=7, k=0.32, iterations=200)
-    fig = plt.figure(figsize=(17, 9.5), facecolor="white")
-    ax = fig.add_axes([0.01, 0.04, 0.6, 0.9])
+# label nudges where two names or a community tag would overlap: node -> (dx, dy in points, ha)
+LABEL_OFFSET = {"TACC": (10, 14, "left"), "DeptIM": (-10, -18, "right"), "IA_Building": (-10, -18, "right"),
+                "IA_FloorDirectory": (12, 8, "left")}
+COMM_NUDGE = {4: (-0.1, 0.11), 5: (0.11, 0.0)}          # community label -> shift in layout units
+
+
+def draw_network(ax, H, pos, comms, colored, color, btw, vr, label, fs, node_scale=1.0, legend_out=False):
+    """Network colored by community (+ community labels as a second cue), node size = betweenness."""
     ax.set_axis_off()
     nx.draw_networkx_edges(H, pos, ax=ax, edge_color="#d6d6d6", width=0.7)
-    sizes = [30 + 2600 * btw[x] for x in H]
+    sizes = [(30 + 2600 * btw[x]) * node_scale for x in H]
     nx.draw_networkx_nodes(H, pos, ax=ax, node_color=[color[x] for x in H], node_size=sizes,
                            edgecolors="white", linewidths=1.2)
-    nx.draw_networkx_nodes(H, pos, nodelist=vr, ax=ax, node_color="none", node_size=[sizes[list(H).index(x)] + 60 for x in vr],
+    nx.draw_networkx_nodes(H, pos, nodelist=vr, ax=ax, node_color="none",
+                           node_size=[sizes[list(H).index(x)] + 60 * node_scale for x in vr],
                            edgecolors=TEXT, linewidths=1.0, node_shape="s")
-    label = set(top_btw[:8]) | set(bridges[:3]) | {"R1", "R3"}
-    for x in label:
-        ax.annotate(x, pos[x], xytext=(6, 6), textcoords="offset points", fontsize=8.5, color=TEXT,
+    for x in sorted(label):
+        dx, dy, ha = LABEL_OFFSET.get(x, (6, 6, "left"))
+        ax.annotate(x, pos[x], xytext=(dx, dy), textcoords="offset points", fontsize=fs["node"], color=TEXT, ha=ha,
                     bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.8))
     for i in sorted(colored):                     # community name at its centroid (identity not by color alone)
         xs = [pos[x][0] for x in comms[i]]
         ys = [pos[x][1] for x in comms[i]]
-        ax.text(sum(xs) / len(xs), sum(ys) / len(ys) - 0.06, f"C{i}", fontsize=13, weight="bold",
+        nx_, ny_ = COMM_NUDGE.get(i, (0.0, 0.0))
+        ax.text(sum(xs) / len(xs) + nx_, sum(ys) / len(ys) - 0.06 + ny_, f"C{i}", fontsize=fs["comm"], weight="bold",
                 color=PALETTE[i], ha="center", path_effects=[pe.withStroke(linewidth=3, foreground="white")])
-    handles = [plt.Line2D([], [], marker="o", ls="", ms=9, mfc=PALETTE[i], mec="white",
+    handles = [plt.Line2D([], [], marker="o", ls="", ms=fs["marker"], mfc=PALETTE[i], mec="white",
                           label=f"C{i} ({len(comms[i])} nodes, hub {max(sorted(comms[i]), key=H.degree)})")
                for i in sorted(colored)]
-    handles.append(plt.Line2D([], [], marker="o", ls="", ms=9, mfc=OTHER, mec="white", label="other small communities"))
-    handles.append(plt.Line2D([], [], marker="s", ls="", ms=9, mfc="none", mec=TEXT, label="VR tour node (outlined)"))
-    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.0, 0.97), fontsize=8.5, frameon=False, title="Louvain community",
-              title_fontsize=9)
+    handles.append(plt.Line2D([], [], marker="o", ls="", ms=fs["marker"], mfc=OTHER, mec="white",
+                              label="other small communities"))
+    handles.append(plt.Line2D([], [], marker="s", ls="", ms=fs["marker"], mfc="none", mec=TEXT,
+                              label="VR tour node (outlined)"))
+    where = dict(loc="upper left", bbox_to_anchor=(1.0, 1.0)) if legend_out else \
+        dict(loc="upper left", bbox_to_anchor=(0.0, 0.97))
+    ax.legend(handles=handles, fontsize=fs["legend"], frameon=False, title="Louvain community",
+              title_fontsize=fs["legend"] + 0.5, labelspacing=0.8 if legend_out else 0.5, **where)
     ax.set_title("Knowledge graph (asserted facts): Louvain communities, node size = betweenness",
-                 fontsize=12, color=TEXT, loc="left")
+                 fontsize=fs["title"], color=TEXT, loc="left")
 
-    for j, (vals, top, title, fmt) in enumerate([
+
+def draw_bars(axes, H, btw, top_deg, top_btw, fs):
+    """Top-10 degree and top-10 betweenness, one bar chart per axis."""
+    for a, (vals, top, title, fmt) in zip(axes, [
             ({x: H.degree(x) for x in H}, top_deg, "Top 10 by degree (number of neighbours)", "{:.0f}"),
             (btw, top_btw, "Top 10 by betweenness centrality", "{:.3f}")]):
-        a = fig.add_axes([0.71, 0.55 - 0.48 * j, 0.27, 0.36])
         names = top[::-1]
         a.barh(range(len(names)), [vals[x] for x in names], color="#257de0", height=0.62)
         a.set_yticks(range(len(names)))
-        a.set_yticklabels(names, fontsize=8.5, color=TEXT)
+        a.set_yticklabels(names, fontsize=fs["tick"], color=TEXT)
         for k, x in enumerate(names):
-            a.text(vals[x], k, " " + fmt.format(vals[x]), va="center", fontsize=8, color=TEXT2)
-        a.set_title(title, fontsize=10.5, color=TEXT, loc="left")
-        for s in ("top", "right"):
-            a.spines[s].set_visible(False)
-        for s in ("left", "bottom"):
-            a.spines[s].set_color("#c8c8c8")
-        a.tick_params(axis="x", colors=TEXT2, labelsize=8)
+            a.text(vals[x], k, " " + fmt.format(vals[x]), va="center", fontsize=fs["value"], color=TEXT2)
+        a.set_title(title, fontsize=fs["title"], color=TEXT, loc="left")
+        for side in ("top", "right"):
+            a.spines[side].set_visible(False)
+        for side in ("left", "bottom"):
+            a.spines[side].set_color("#c8c8c8")
+        a.tick_params(axis="x", colors=TEXT2, labelsize=fs["value"])
         a.set_xlim(0, max(vals[x] for x in names) * 1.18)
+
+
+def draw(H, comms, comm_of, btw, deg, top_deg, top_btw, bridges, vr):
+    """figures/graph_ml.png: overview with the network on the left and both bar charts on the right (docs).
+    figures/graph_ml_network.png and graph_ml_top10.png: the same two parts, one per file, 13 x 6.7 inches
+    with large text for the slides."""
+    colored = {i for i, c in enumerate(comms) if len(c) >= 5 and i < len(PALETTE)}
+    color = {x: PALETTE[comm_of[x]] if comm_of[x] in colored else OTHER for x in H}
+    pos = nx.spring_layout(H, seed=7, k=0.32, iterations=200)
+    label = set(top_btw[:8]) | set(bridges[:3]) | {"R1", "R3"}
     FIG.mkdir(exist_ok=True)
+
+    small = dict(node=8.5, comm=13, marker=9, legend=8.5, title=12, tick=8.5, value=8)
+    fig = plt.figure(figsize=(17, 9.5), facecolor="white")
+    draw_network(fig.add_axes([0.01, 0.04, 0.6, 0.9]), H, pos, comms, colored, color, btw, vr, label, small)
+    draw_bars([fig.add_axes([0.71, 0.55 - 0.48 * j, 0.27, 0.36]) for j in range(2)], H, btw, top_deg, top_btw,
+              dict(small, title=10.5))
     fig.savefig(FIG / "graph_ml.png", dpi=150)
+    plt.close(fig)
+
+    big = dict(node=11.5, comm=17, marker=12, legend=12, title=15, tick=13, value=12)
+    fig = plt.figure(figsize=(13, 6.7), facecolor="white")
+    draw_network(fig.add_axes([0.005, 0.0, 0.64, 0.93]), H, pos, comms, colored, color, btw, vr, label, big,
+                 node_scale=1.2, legend_out=True)
+    fig.savefig(FIG / "graph_ml_network.png", dpi=200)
+    plt.close(fig)
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 6.7), facecolor="white")
+    fig.subplots_adjust(left=0.165, right=0.985, top=0.92, bottom=0.07, wspace=0.62)
+    draw_bars(axes, H, btw, top_deg, top_btw, big)
+    fig.savefig(FIG / "graph_ml_top10.png", dpi=200)
     plt.close(fig)
 
 

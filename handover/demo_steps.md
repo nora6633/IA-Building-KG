@@ -115,7 +115,7 @@ Key-fact check (simple string match):
 
 **Say:** "On question four, both methods get it right. The answer is one sentence in one document, so text search finds it. We count this one as a tie. GraphRAG wins the other questions, because they need facts from several files, counting, or a path."
 
-接著切到投影片第 11 頁（比較表）。
+接著切到投影片第 15 頁（比較表）。
 
 ---
 

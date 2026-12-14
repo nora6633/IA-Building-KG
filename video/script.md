@@ -15,13 +15,13 @@ The times are targets, not rules. Do Step 0 in `handover/demo_steps.md` before y
 
 ## 1. Team intro (0:00-0:15)
 
-**Screen:** slide 1 (title), then slide 3 (team).
+**Screen:** slide 1 (title), then slide 4 (team).
 **Say:** "Hi, we're Group 8: 朱維鴻, 蔣馥安 and 盧綺音. Our project is called From the IA Building Directory to a
 Cybersecurity Knowledge Graph. We built an ontology, a knowledge graph and GraphRAG around TWISC at NTUST."
 
 ## 2. Problem and contributions (0:15-1:30)
 
-**Screen:** slide 4 (problem), then slide 5 (contributions), then slide 6 (dataset).
+**Screen:** slide 5 (problem), then slide 6 (contributions), then slide 7 (dataset).
 **Say:**
 "What we know about the cybersecurity units in the IA Building is split up. Some of it is on a floor sign,
 some is in a VR tour, and the rest is in web pages and a security policy PDF.
@@ -41,7 +41,7 @@ with an AI tool, so we only use facts that are written in them."
 
 ## 3. Ontology walkthrough (1:30-2:20)
 
-**Screen:** slide 7 (class hierarchy), then slide 8 (rules). You can also open `ontology/ontology_relations.png`.
+**Screen:** slide 8 (classes), slide 9 (class hierarchy), slide 10 (object relations), then slide 11 (rules).
 **Say:**
 "This is the ontology. We designed it before we looked at the data. There are 12 top classes, like Person,
 Organization, Place, VR panorama, VR tag and Document. A distinguished professor is a full professor,
@@ -65,7 +65,7 @@ The ontology also stops bad facts. 14 triples didn't fit, so they were rejected 
    R1, R2, R3, R5. So the answer is room R5, three clicks, and every fact shows its source."
 4. (3:25) Run `.venv/bin/python rag/demo.py --q 4`. **Say:** "Question four is different. The answer is one
    sentence in one document, so normal RAG finds it too. That one is a tie."
-   Then show slide 11 (comparison table). **Say:** "GraphRAG wins the others, because they need facts from
+   Then show slide 15 (comparison table). **Say:** "GraphRAG wins the others, because they need facts from
    several files, counting, or a path."
 5. (3:40) Open `figures/graph_ml.png`. **Say:** "For graph ML, Louvain finds 7 communities. About 42 percent
    of the shortest paths from the VR tour to the organizations go through the floor directory sign, and about
@@ -74,7 +74,7 @@ The ontology also stops bad facts. 14 triples didn't fit, so they were rejected 
 
 ## 5. Conclusion and references (4:00-4:15)
 
-**Screen:** slide 14.
+**Screen:** slide 20.
 **Say:** "Because we designed the ontology first, every fact in the graph can be traced to a file, and the
 graph can answer multi-hop questions that text search can't. Our references and data sources are on this
 slide. Thanks for watching."
