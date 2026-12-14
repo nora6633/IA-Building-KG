@@ -1,0 +1,37 @@
+# VR TOUR LIST - "Final Project"
+# Read from the published tour on 2026-12-14. Items marked [VERIFIED] were opened/clicked;
+# items marked [TO CHECK] were seen as icons but not confirmed. Please confirm with the tour author.
+# Building: IA Building (醫陽大樓), NTUST. Lab on the plaque in R3: TWISC (Taiwan Information Security Center at NTUST)
+
+## ROOMS (one per panorama, in tour order)
+R1 | 醫陽大樓入口 | Building entrance, plaza, outdoor courts, OUISA Coffee next to entrance
+R2 | 電梯入口 | Elevator lobby with floor directory (樓層總表)
+R3 | 實驗室入口 | Lab door with plaque (TWISC)
+R4 | 實驗室 | Open lab office with desks
+R5 | 會議室 | Meeting room with projector screen, gym equipment in the corner
+
+## HOTSPOTS (directed; every arrow was clicked in the published tour and the destination read from the URL index)
+# from -> to | icon seen | status
+R1 -> R2 | left arrow near the coffee shop        | [VERIFIED]
+R2 -> R1 | circular icon beside the glass door     | [VERIFIED]
+R2 -> R3 | up arrow in front of the elevators      | [VERIFIED]
+R3 -> R2 | circular icon next to the red cabinet   | [VERIFIED]
+R3 -> R4 | up arrow at the lab front door          | [VERIFIED]
+R3 -> R5 | up arrow at the side door               | [VERIFIED] (skips R4)
+R4 -> R3 | circular icon at the end of the corridor| [VERIFIED]
+R4 -> R5 | circular icon at the door by the boxes  | [VERIFIED]
+R5 -> R3 | circular icon on the far wall           | [VERIFIED]
+R5 -> R4 | up arrow near the mirror shelves        | [VERIFIED]
+# Not checked: the very top/bottom of each panorama (zenith/floor). Check in the editor if you want to be sure no hotspot is hidden there.
+
+## TAGS
+# tag id | room | type | title | what it talks about | content
+T1 | R1 | Single | 醫陽大樓入口 | the building entrance (category label: 校園建築), has a "了解更多" button | [VERIFIED] button target not opened
+T2 | R3 | Video | news video about Cloudflare outage (embedded, plays inside scene) | cybersecurity topic | [VERIFIED] seen as in-scene video
+T3 | R4 | Web | 臺灣資安科技研究中心網站 | Taiwan Academic Cybersecurity Center website, https://www.tacc.tw/Index (embed mode) | [VERIFIED] the page shows a broken/blank frame when opened
+T4 | R5 | Image | 每周三會開實驗室例行會議 | weekly lab meeting, photo of members and projector | [VERIFIED]
+T5 | R5 | PDF | NTUST 資訊安全政策 (Information Security Policy), 2 pages | NTUST information security policy | [VERIFIED]
+T6 | R1 | Multi | outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read) | campus sports facilities next to the building | [VERIFIED] tag icon beside the trees
+
+## THINGS (what tags talk about)
+# NTUST information security policy, TWISC lab, weekly lab meeting, IA Building entrance

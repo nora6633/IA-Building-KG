@@ -1,0 +1,1061 @@
+{
+  "namespace": "http://example.org/iakg#",
+  "classes": {
+    "Organization": {
+      "parent": "Thing",
+      "alignment": [
+        "equivalent",
+        "schema:Organization"
+      ],
+      "comment": "Any organized group: university, department, center, office, company, agency."
+    },
+    "University": {
+      "parent": "Organization",
+      "alignment": [
+        "equivalent",
+        "schema:CollegeOrUniversity"
+      ],
+      "comment": "A degree-granting university, e.g. NTUST."
+    },
+    "Department": {
+      "parent": "Organization",
+      "alignment": [
+        "subClassOf",
+        "schema:Organization"
+      ],
+      "comment": "An academic department inside a university."
+    },
+    "ResearchCenter": {
+      "parent": "Organization",
+      "alignment": [
+        "subClassOf",
+        "schema:ResearchOrganization"
+      ],
+      "comment": "A center whose own name or page says it does research (e.g. TWISC@NTUST, TACC)."
+    },
+    "AdministrativeUnit": {
+      "parent": "Organization",
+      "alignment": [
+        "subClassOf",
+        "schema:Organization"
+      ],
+      "comment": "An office or service unit (incubator, technology transfer, IT center)."
+    },
+    "Committee": {
+      "parent": "Organization",
+      "alignment": [
+        "subClassOf",
+        "schema:Organization"
+      ],
+      "comment": "A decision body, e.g. the Information Security Committee."
+    },
+    "GovernmentAgency": {
+      "parent": "Organization",
+      "alignment": [
+        "equivalent",
+        "schema:GovernmentOrganization"
+      ],
+      "comment": "A government body, e.g. NSTC."
+    },
+    "Company": {
+      "parent": "Organization",
+      "alignment": [
+        "equivalent",
+        "schema:Corporation"
+      ],
+      "comment": "A private company, e.g. Onyx Healthcare Inc."
+    },
+    "Association": {
+      "parent": "Organization",
+      "alignment": [
+        "subClassOf",
+        "schema:Organization"
+      ],
+      "comment": "A membership association, e.g. the alumni association."
+    },
+    "Person": {
+      "parent": "Thing",
+      "alignment": [
+        "equivalent",
+        "schema:Person"
+      ],
+      "comment": "A named human being."
+    },
+    "Professor": {
+      "parent": "Person",
+      "alignment": null,
+      "comment": "A person with a professor title (schema.org only has jobTitle text)."
+    },
+    "FullProfessor": {
+      "parent": "Professor",
+      "alignment": null,
+      "comment": "Title 'Professor'."
+    },
+    "DistinguishedProfessor": {
+      "parent": "FullProfessor",
+      "alignment": null,
+      "comment": "Title 'Distinguished Professor' (a full professor with an honorary rank)."
+    },
+    "AssociateProfessor": {
+      "parent": "Professor",
+      "alignment": null,
+      "comment": "Title 'Associate Professor'."
+    },
+    "AssistantProfessor": {
+      "parent": "Professor",
+      "alignment": null,
+      "comment": "Title 'Assistant Professor'."
+    },
+    "Researcher": {
+      "parent": "Person",
+      "alignment": null,
+      "comment": "A person with a researcher position but no professor title."
+    },
+    "Role": {
+      "parent": "Thing",
+      "alignment": [
+        "closeMatch",
+        "schema:OrganizationRole"
+      ],
+      "comment": "A position named without a person, e.g. 'President of NTUST'."
+    },
+    "Place": {
+      "parent": "Thing",
+      "alignment": [
+        "equivalent",
+        "schema:Place"
+      ],
+      "comment": "A physical location."
+    },
+    "Building": {
+      "parent": "Place",
+      "alignment": [
+        "subClassOf",
+        "schema:Place"
+      ],
+      "comment": "A building, e.g. the IA Building."
+    },
+    "Floor": {
+      "parent": "Place",
+      "alignment": null,
+      "comment": "One floor of a building (schema.org only has the floorLevel property)."
+    },
+    "Room": {
+      "parent": "Place",
+      "alignment": [
+        "closeMatch",
+        "schema:Room"
+      ],
+      "comment": "A room or set of rooms, e.g. Teachers' Research Office, Room MA305, the lab."
+    },
+    "Facility": {
+      "parent": "Place",
+      "alignment": [
+        "subClassOf",
+        "schema:Place"
+      ],
+      "comment": "A shared facility: cafeteria, coffee shop, sports court."
+    },
+    "VRTour": {
+      "parent": "Thing",
+      "alignment": [
+        "subClassOf",
+        "schema:CreativeWork"
+      ],
+      "comment": "A published iStaging VR tour."
+    },
+    "VRPanorama": {
+      "parent": "Thing",
+      "alignment": [
+        "subClassOf",
+        "schema:ImageObject"
+      ],
+      "comment": "One 360-degree panorama (= one room/scene) of a VR tour."
+    },
+    "VRTag": {
+      "parent": "Thing",
+      "alignment": null,
+      "comment": "An information tag placed inside a panorama."
+    },
+    "SingleTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'Single' (one text card)."
+    },
+    "MultiTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'Multi' (several items in one tag)."
+    },
+    "VideoTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'Video'."
+    },
+    "ImageTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'Image'."
+    },
+    "WebTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'Web' (embedded web page)."
+    },
+    "PDFTag": {
+      "parent": "VRTag",
+      "alignment": null,
+      "comment": "iStaging tag type 'PDF'."
+    },
+    "Document": {
+      "parent": "Thing",
+      "alignment": [
+        "subClassOf",
+        "schema:CreativeWork"
+      ],
+      "comment": "A written or published work."
+    },
+    "Policy": {
+      "parent": "Document",
+      "alignment": [
+        "subClassOf",
+        "schema:CreativeWork"
+      ],
+      "comment": "An official policy, e.g. the NTUST Information Security Policy."
+    },
+    "PolicyRule": {
+      "parent": "Document",
+      "alignment": null,
+      "comment": "One numbered rule inside a Policy."
+    },
+    "Webpage": {
+      "parent": "Document",
+      "alignment": [
+        "equivalent",
+        "schema:WebPage"
+      ],
+      "comment": "A web page (our source summaries come from web pages)."
+    },
+    "Law": {
+      "parent": "Document",
+      "alignment": [
+        "equivalent",
+        "schema:Legislation"
+      ],
+      "comment": "A law, e.g. the Personal Data Protection Act."
+    },
+    "Signage": {
+      "parent": "Document",
+      "alignment": null,
+      "comment": "A physical sign, e.g. the IA Building floor directory."
+    },
+    "Program": {
+      "parent": "Thing",
+      "alignment": null,
+      "comment": "A long-running scheme (education or funding), not an organization."
+    },
+    "AcademicProgram": {
+      "parent": "Program",
+      "alignment": [
+        "equivalent",
+        "schema:EducationalOccupationalProgram"
+      ],
+      "comment": "A degree or certificate program, e.g. master's program."
+    },
+    "FundingProgram": {
+      "parent": "Program",
+      "alignment": [
+        "closeMatch",
+        "schema:FundingScheme"
+      ],
+      "comment": "A government funding or development program."
+    },
+    "Project": {
+      "parent": "Thing",
+      "alignment": [
+        "equivalent",
+        "schema:Project"
+      ],
+      "comment": "A concrete research or development project."
+    },
+    "Topic": {
+      "parent": "Thing",
+      "alignment": [
+        "subClassOf",
+        "schema:DefinedTerm"
+      ],
+      "comment": "A subject, e.g. zero trust, backups, Cloudflare outage."
+    },
+    "Event": {
+      "parent": "Thing",
+      "alignment": [
+        "equivalent",
+        "schema:Event"
+      ],
+      "comment": "Something that happens at a time."
+    },
+    "Meeting": {
+      "parent": "Event",
+      "alignment": null,
+      "comment": "A (recurring) meeting, e.g. the weekly lab meeting."
+    },
+    "AcademicEvent": {
+      "parent": "Event",
+      "alignment": null,
+      "comment": "A workshop, forum or conference."
+    }
+  },
+  "disjoint": [
+    "Person",
+    "Organization",
+    "Role",
+    "Place",
+    "VRTour",
+    "VRPanorama",
+    "VRTag",
+    "Document",
+    "Program",
+    "Project",
+    "Topic",
+    "Event"
+  ],
+  "object_properties": {
+    "memberOf": {
+      "domain": [
+        "Person"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "inverse": "hasMember",
+      "align": [
+        "subPropertyOf",
+        "schema:memberOf"
+      ],
+      "comment": "Person belongs to an organization."
+    },
+    "hasMember": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Person"
+      ],
+      "inverse": "memberOf",
+      "align": [
+        "equivalent",
+        "schema:member"
+      ],
+      "comment": "Inverse of memberOf."
+    },
+    "directs": {
+      "domain": [
+        "Person"
+      ],
+      "range": [
+        "ResearchCenter"
+      ],
+      "sub": "memberOf",
+      "comment": "Person is the director of a research center (a director is also a member)."
+    },
+    "affiliatedWith": {
+      "domain": [
+        "Person"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "derived": true,
+      "align": [
+        "equivalent",
+        "schema:affiliation"
+      ],
+      "comment": "Derived by rule R3 only."
+    },
+    "subOrganizationOf": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "chars": [
+        "transitive"
+      ],
+      "sub": "partOf",
+      "align": [
+        "equivalent",
+        "schema:parentOrganization"
+      ],
+      "comment": "Organization is a unit of a larger organization."
+    },
+    "memberInstitutionOf": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "align": [
+        "subPropertyOf",
+        "schema:memberOf"
+      ],
+      "comment": "Institution is a member of a consortium or program center (e.g. NTUST in TACC)."
+    },
+    "partnerOf": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "chars": [
+        "symmetric"
+      ],
+      "comment": "Two organizations work together."
+    },
+    "partnerCenterOf": {
+      "domain": [
+        "ResearchCenter"
+      ],
+      "range": [
+        "ResearchCenter"
+      ],
+      "sub": "partnerOf",
+      "comment": "A university center belongs to a national center's partner network (TWISC@NTUST -> TWISC)."
+    },
+    "establishedBy": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "align": [
+        "equivalent",
+        "schema:founder"
+      ],
+      "comment": "Who launched/founded the organization."
+    },
+    "fundedBy": {
+      "domain": [
+        "Organization",
+        "Project",
+        "Program"
+      ],
+      "range": [
+        "Organization",
+        "Program"
+      ],
+      "align": [
+        "equivalent",
+        "schema:funder"
+      ],
+      "comment": "Who or which program pays for it."
+    },
+    "offersProgram": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "AcademicProgram"
+      ],
+      "align": [
+        "closeMatch",
+        "schema:provider (inverse)"
+      ],
+      "comment": "Department offers a degree/certificate program."
+    },
+    "linkedProgram": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "FundingProgram"
+      ],
+      "comment": "Organization is linked to a national program (as stated on its page)."
+    },
+    "conductedBy": {
+      "domain": [
+        "Project"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "comment": "Which organization runs the project."
+    },
+    "hasWebsite": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Webpage"
+      ],
+      "align": [
+        "closeMatch",
+        "schema:url"
+      ],
+      "comment": "Official web page of the organization."
+    },
+    "roleIn": {
+      "domain": [
+        "Role"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "comment": "The organization a role belongs to (President -> NTUST)."
+    },
+    "partOf": {
+      "domain": [
+        "Thing"
+      ],
+      "range": [
+        "Thing"
+      ],
+      "chars": [
+        "transitive"
+      ],
+      "align": [
+        "closeMatch",
+        "schema:isPartOf"
+      ],
+      "comment": "Generic part-whole; parent of the more specific part-of properties."
+    },
+    "containedInPlace": {
+      "domain": [
+        "Place"
+      ],
+      "range": [
+        "Place"
+      ],
+      "chars": [
+        "transitive"
+      ],
+      "sub": "partOf",
+      "align": [
+        "equivalent",
+        "schema:containedInPlace"
+      ],
+      "comment": "Room in Floor, Floor in Building."
+    },
+    "locatedIn": {
+      "domain": [
+        "Organization",
+        "Event"
+      ],
+      "range": [
+        "Place"
+      ],
+      "align": [
+        "equivalent",
+        "schema:location"
+      ],
+      "comment": "Where an organization or event is."
+    },
+    "nextTo": {
+      "domain": [
+        "Place"
+      ],
+      "range": [
+        "Place"
+      ],
+      "chars": [
+        "symmetric"
+      ],
+      "comment": "Two places are next to each other."
+    },
+    "ruleOf": {
+      "domain": [
+        "PolicyRule"
+      ],
+      "range": [
+        "Policy"
+      ],
+      "sub": "partOf",
+      "align": [
+        "subPropertyOf",
+        "schema:isPartOf"
+      ],
+      "comment": "A numbered rule belongs to a policy."
+    },
+    "governs": {
+      "domain": [
+        "Policy"
+      ],
+      "range": [
+        "Organization"
+      ],
+      "align": [
+        "closeMatch",
+        "schema:legislationJurisdiction"
+      ],
+      "comment": "The organization the policy applies to."
+    },
+    "responsibleFor": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "PolicyRule"
+      ],
+      "comment": "The unit that carries out a policy rule."
+    },
+    "reviews": {
+      "domain": [
+        "Organization"
+      ],
+      "range": [
+        "Policy"
+      ],
+      "comment": "The body that reviews the policy."
+    },
+    "approves": {
+      "domain": [
+        "Role",
+        "Person"
+      ],
+      "range": [
+        "Policy"
+      ],
+      "comment": "Who approves the policy."
+    },
+    "compliesWith": {
+      "domain": [
+        "Policy",
+        "PolicyRule"
+      ],
+      "range": [
+        "Law"
+      ],
+      "comment": "Policy rule requires compliance with a law."
+    },
+    "hasTopic": {
+      "domain": [
+        "Project",
+        "Event",
+        "Document",
+        "Organization"
+      ],
+      "range": [
+        "Topic"
+      ],
+      "align": [
+        "subPropertyOf",
+        "schema:about"
+      ],
+      "comment": "Main subject."
+    },
+    "broader": {
+      "domain": [
+        "Topic"
+      ],
+      "range": [
+        "Topic"
+      ],
+      "align": [
+        "equivalent",
+        "skos:broader"
+      ],
+      "comment": "Topic hierarchy (Cloudflare outage -> cybersecurity)."
+    },
+    "mentions": {
+      "domain": [
+        "Document"
+      ],
+      "range": [
+        "Thing"
+      ],
+      "align": [
+        "equivalent",
+        "schema:mentions"
+      ],
+      "comment": "A document/sign names this entity."
+    },
+    "panoramaInTour": {
+      "domain": [
+        "VRPanorama"
+      ],
+      "range": [
+        "VRTour"
+      ],
+      "sub": "partOf",
+      "align": [
+        "subPropertyOf",
+        "schema:isPartOf"
+      ],
+      "comment": "Panorama belongs to a tour."
+    },
+    "leadsTo": {
+      "domain": [
+        "VRPanorama"
+      ],
+      "range": [
+        "VRPanorama"
+      ],
+      "comment": "A hotspot: clicking it in the source panorama opens the target. Directed, NOT symmetric."
+    },
+    "hasTag": {
+      "domain": [
+        "VRPanorama"
+      ],
+      "range": [
+        "VRTag"
+      ],
+      "inverse": "tagIn",
+      "comment": "Panorama contains this tag."
+    },
+    "tagIn": {
+      "domain": [
+        "VRTag"
+      ],
+      "range": [
+        "VRPanorama"
+      ],
+      "inverse": "hasTag",
+      "chars": [
+        "functional"
+      ],
+      "comment": "Inverse of hasTag; exactly one per tag (C2)."
+    },
+    "talksAbout": {
+      "domain": [
+        "VRTag"
+      ],
+      "range": [
+        "Organization",
+        "Document",
+        "Topic",
+        "Place",
+        "Event"
+      ],
+      "align": [
+        "subPropertyOf",
+        "schema:about"
+      ],
+      "comment": "What the tag content is about."
+    },
+    "depicts": {
+      "domain": [
+        "VRPanorama"
+      ],
+      "range": [
+        "Thing"
+      ],
+      "align": [
+        "equivalent",
+        "wd:P180"
+      ],
+      "comment": "Something visible in the panorama itself (not in a tag), e.g. the TWISC plaque."
+    },
+    "panoramaOf": {
+      "domain": [
+        "VRPanorama"
+      ],
+      "range": [
+        "Place"
+      ],
+      "align": [
+        "equivalent",
+        "schema:contentLocation"
+      ],
+      "comment": "The place the panorama was taken in."
+    }
+  },
+  "data_properties": {
+    "name": {
+      "domain": [
+        "Thing"
+      ],
+      "type": "string",
+      "alignment": "schema:name",
+      "comment": "English name (or the Chinese name when no English name exists)."
+    },
+    "nameZh": {
+      "domain": [
+        "Thing"
+      ],
+      "type": "string",
+      "alignment": "schema:alternateName",
+      "comment": "Chinese name, kept as a label next to the English name."
+    },
+    "personId": {
+      "domain": [
+        "Person"
+      ],
+      "type": "string",
+      "alignment": "schema:identifier",
+      "comment": "Our ID (P01...). Persons have no English name in the sources."
+    },
+    "title": {
+      "domain": [
+        "Person"
+      ],
+      "type": "string",
+      "alignment": "schema:jobTitle",
+      "comment": "Title as written in the source, e.g. 'Associate Professor'."
+    },
+    "foundedYear": {
+      "domain": [
+        "Organization"
+      ],
+      "type": "gYear",
+      "alignment": "schema:foundingDate",
+      "comment": "Year of founding / launch."
+    },
+    "phone": {
+      "domain": [
+        "Organization"
+      ],
+      "type": "string",
+      "alignment": "schema:telephone",
+      "comment": "Phone number as written."
+    },
+    "address": {
+      "domain": [
+        "Organization",
+        "Place"
+      ],
+      "type": "string",
+      "alignment": "schema:address",
+      "comment": "Postal address as written."
+    },
+    "url": {
+      "domain": [
+        "Thing"
+      ],
+      "type": "anyURI",
+      "alignment": "schema:url",
+      "comment": "Web address."
+    },
+    "floorNumber": {
+      "domain": [
+        "Floor"
+      ],
+      "type": "string",
+      "alignment": null,
+      "comment": "Label on the sign: '11F', '2F', 'B1'."
+    },
+    "floorLevel": {
+      "domain": [
+        "Floor"
+      ],
+      "type": "integer",
+      "alignment": "schema:floorLevel",
+      "comment": "Number for sorting: B1 = -1, 1F = 1."
+    },
+    "tagType": {
+      "domain": [
+        "VRTag"
+      ],
+      "type": "string",
+      "alignment": null,
+      "comment": "One of: Single, Multi, Video, Web, Image, PDF (must match the tag subclass)."
+    },
+    "description": {
+      "domain": [
+        "Thing"
+      ],
+      "type": "string",
+      "alignment": "schema:description",
+      "comment": "Short free text from the source."
+    },
+    "startDate": {
+      "domain": [
+        "Event",
+        "Program",
+        "Organization"
+      ],
+      "type": "date",
+      "alignment": "schema:startDate",
+      "comment": "Start date."
+    },
+    "endDate": {
+      "domain": [
+        "Event",
+        "Program",
+        "Organization"
+      ],
+      "type": "date",
+      "alignment": "schema:endDate",
+      "comment": "End date."
+    },
+    "dateAdopted": {
+      "domain": [
+        "Policy"
+      ],
+      "type": "date",
+      "alignment": "schema:dateCreated",
+      "comment": "Date first adopted."
+    },
+    "dateRevised": {
+      "domain": [
+        "Policy"
+      ],
+      "type": "date",
+      "alignment": "schema:dateModified",
+      "comment": "Date of a revision (can repeat)."
+    },
+    "ruleNumber": {
+      "domain": [
+        "PolicyRule"
+      ],
+      "type": "integer",
+      "alignment": "schema:position",
+      "comment": "Number of the rule inside its policy."
+    },
+    "pageCount": {
+      "domain": [
+        "Document"
+      ],
+      "type": "integer",
+      "alignment": "schema:numberOfPages",
+      "comment": "Number of pages."
+    },
+    "recurrence": {
+      "domain": [
+        "Event"
+      ],
+      "type": "string",
+      "alignment": "schema:eventSchedule",
+      "comment": "e.g. 'weekly, Wednesday'."
+    },
+    "locationText": {
+      "domain": [
+        "Event"
+      ],
+      "type": "string",
+      "alignment": null,
+      "comment": "Location as free text when no Place entity exists."
+    },
+    "verified": {
+      "domain": [
+        "Thing"
+      ],
+      "type": "boolean",
+      "alignment": null,
+      "comment": "True if the item was checked by hand in the published tour."
+    }
+  },
+  "tag_types": [
+    "Single",
+    "Multi",
+    "Video",
+    "Web",
+    "Image",
+    "PDF"
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "kind": "transitive",
+      "props": [
+        "partOf",
+        "containedInPlace",
+        "subOrganizationOf"
+      ],
+      "text": "partOf and its sub-properties are transitive: (a p b) and (b p c) => (a p c)."
+    },
+    {
+      "id": "R2",
+      "kind": "inverse",
+      "pairs": [
+        [
+          "memberOf",
+          "hasMember"
+        ],
+        [
+          "hasTag",
+          "tagIn"
+        ]
+      ],
+      "text": "(a memberOf b) <=> (b hasMember a); (r hasTag t) <=> (t tagIn r)."
+    },
+    {
+      "id": "R3",
+      "kind": "chain",
+      "chain": [
+        "memberOf",
+        "subOrganizationOf"
+      ],
+      "result": "affiliatedWith",
+      "text": "(p memberOf d) and (d subOrganizationOf u) => (p affiliatedWith u). Also (p affiliatedWith d) and (d subOrganizationOf u) => (p affiliatedWith u)."
+    },
+    {
+      "id": "R3b",
+      "kind": "chain",
+      "chain": [
+        "affiliatedWith",
+        "subOrganizationOf"
+      ],
+      "result": "affiliatedWith",
+      "text": "Lets R3 climb more than one level of sub-organizations."
+    },
+    {
+      "id": "R4",
+      "kind": "chain",
+      "chain": [
+        "locatedIn",
+        "containedInPlace"
+      ],
+      "result": "locatedIn",
+      "text": "(o locatedIn f) and (f containedInPlace b) => (o locatedIn b)."
+    },
+    {
+      "id": "R5",
+      "kind": "subproperty",
+      "text": "(a p b) and p subPropertyOf q => (a q b); e.g. directs => memberOf, containedInPlace => partOf."
+    },
+    {
+      "id": "R6",
+      "kind": "symmetric",
+      "props": [
+        "partnerOf",
+        "nextTo"
+      ],
+      "text": "(a p b) => (b p a)."
+    },
+    {
+      "id": "R7",
+      "kind": "subclass",
+      "text": "(x type C) and C subClassOf D => (x type D); e.g. DistinguishedProfessor => FullProfessor => Professor => Person."
+    },
+    {
+      "id": "C1",
+      "kind": "disjoint",
+      "classes": [
+        "Person",
+        "Organization",
+        "Role",
+        "Place",
+        "VRTour",
+        "VRPanorama",
+        "VRTag",
+        "Document",
+        "Program",
+        "Project",
+        "Topic",
+        "Event"
+      ],
+      "text": "Top-level classes are pairwise disjoint, e.g. nothing is both a Person and an Organization."
+    },
+    {
+      "id": "C2",
+      "kind": "cardinality",
+      "cls": "VRTag",
+      "prop": "tagIn",
+      "exactly": 1,
+      "text": "Every VRTag is in exactly one VRPanorama."
+    },
+    {
+      "id": "C3",
+      "kind": "domain_range",
+      "text": "Closed-world check used by the KG builder: a triple whose subject/object type does not fit the property's domain/range is rejected and logged."
+    },
+    {
+      "id": "C4",
+      "kind": "tag_type",
+      "text": "A tag's tagType value must match its subclass (Web -> WebTag, ...)."
+    }
+  ]
+}

@@ -1,0 +1,3661 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d28" for="edge" attr.name="verified" attr.type="boolean" />
+  <key id="d27" for="edge" attr.name="icon" attr.type="string" />
+  <key id="d26" for="edge" attr.name="note" attr.type="string" />
+  <key id="d25" for="edge" attr.name="because" attr.type="string" />
+  <key id="d24" for="edge" attr.name="rule" attr.type="string" />
+  <key id="d23" for="edge" attr.name="method" attr.type="string" />
+  <key id="d22" for="edge" attr.name="source" attr.type="string" />
+  <key id="d21" for="edge" attr.name="predicate" attr.type="string" />
+  <key id="d20" for="node" attr.name="recurrence" attr.type="string" />
+  <key id="d19" for="node" attr.name="tagType" attr.type="string" />
+  <key id="d18" for="node" attr.name="verified" attr.type="boolean" />
+  <key id="d17" for="node" attr.name="ruleNumber" attr.type="long" />
+  <key id="d16" for="node" attr.name="pageCount" attr.type="long" />
+  <key id="d15" for="node" attr.name="dateRevised" attr.type="string" />
+  <key id="d14" for="node" attr.name="dateAdopted" attr.type="string" />
+  <key id="d13" for="node" attr.name="floorLevel" attr.type="long" />
+  <key id="d12" for="node" attr.name="floorNumber" attr.type="string" />
+  <key id="d11" for="node" attr.name="locationText" attr.type="string" />
+  <key id="d10" for="node" attr.name="description" attr.type="string" />
+  <key id="d9" for="node" attr.name="foundedYear" attr.type="long" />
+  <key id="d8" for="node" attr.name="address" attr.type="string" />
+  <key id="d7" for="node" attr.name="phone" attr.type="string" />
+  <key id="d6" for="node" attr.name="title" attr.type="string" />
+  <key id="d5" for="node" attr.name="personId" attr.type="string" />
+  <key id="d4" for="node" attr.name="url" attr.type="string" />
+  <key id="d3" for="node" attr.name="nameZh" attr.type="string" />
+  <key id="d2" for="node" attr.name="name" attr.type="string" />
+  <key id="d1" for="node" attr.name="classes" attr.type="string" />
+  <key id="d0" for="node" attr.name="cls" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="TWISC_NTUST">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">TWISC@NTUST</data>
+      <data key="d3">國立臺灣科技大學資通安全研究與教學中心</data>
+    </node>
+    <node id="Web_twisc_ntust_members">
+      <data key="d0">Webpage</data>
+      <data key="d1">Document|Webpage</data>
+      <data key="d2">TWISC@NTUST members page</data>
+      <data key="d4">https://twisc-official.prlab.io/關於中心/中心成員</data>
+    </node>
+    <node id="NTUST">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">NTUST</data>
+    </node>
+    <node id="P01">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">查士朝</data>
+      <data key="d3">查士朝</data>
+      <data key="d5">P01</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="DeptIM">
+      <data key="d0">Department</data>
+      <data key="d1">Department|Organization</data>
+      <data key="d2">Dept. of Information Management</data>
+      <data key="d3">資訊管理系</data>
+      <data key="d7">02-27333141 ext. 7901</data>
+      <data key="d8">Management Building, 3rd floor, Room MA305, 43 Keelung Road, Section 4, Da'an District, Taipei.</data>
+    </node>
+    <node id="P02">
+      <data key="d0">DistinguishedProfessor</data>
+      <data key="d1">DistinguishedProfessor|FullProfessor|Person|Professor</data>
+      <data key="d2">賴源正</data>
+      <data key="d3">賴源正</data>
+      <data key="d5">P02</data>
+      <data key="d6">Distinguished Professor</data>
+    </node>
+    <node id="P03">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">楊傳凱</data>
+      <data key="d3">楊傳凱</data>
+      <data key="d5">P03</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="P04">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">鮑興國</data>
+      <data key="d3">鮑興國</data>
+      <data key="d5">P04</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="DeptCSIE">
+      <data key="d0">Department</data>
+      <data key="d1">Department|Organization</data>
+      <data key="d2">Dept. of Computer Science and Information Engineering</data>
+      <data key="d3">資訊工程系</data>
+    </node>
+    <node id="P05">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">羅乃維</data>
+      <data key="d3">羅乃維</data>
+      <data key="d5">P05</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="P06">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">鄧惟中</data>
+      <data key="d3">鄧惟中</data>
+      <data key="d5">P06</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="P07">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">鄭欣明</data>
+      <data key="d3">鄭欣明</data>
+      <data key="d5">P07</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="P08">
+      <data key="d0">FullProfessor</data>
+      <data key="d1">FullProfessor|Person|Professor</data>
+      <data key="d2">劉馨勤</data>
+      <data key="d3">劉馨勤</data>
+      <data key="d5">P08</data>
+      <data key="d6">Professor</data>
+    </node>
+    <node id="P09">
+      <data key="d0">AssociateProfessor</data>
+      <data key="d1">AssociateProfessor|Person|Professor</data>
+      <data key="d2">黃政嘉</data>
+      <data key="d3">黃政嘉</data>
+      <data key="d5">P09</data>
+      <data key="d6">Associate Professor</data>
+    </node>
+    <node id="P10">
+      <data key="d0">AssistantProfessor</data>
+      <data key="d1">AssistantProfessor|Person|Professor</data>
+      <data key="d2">王紹睿</data>
+      <data key="d3">王紹睿</data>
+      <data key="d5">P10</data>
+      <data key="d6">Assistant Professor</data>
+    </node>
+    <node id="P11">
+      <data key="d0">AssociateProfessor</data>
+      <data key="d1">AssociateProfessor|Person|Professor</data>
+      <data key="d2">林俊叡</data>
+      <data key="d3">林俊叡</data>
+      <data key="d5">P11</data>
+      <data key="d6">Associate Professor</data>
+    </node>
+    <node id="P12">
+      <data key="d0">AssistantProfessor</data>
+      <data key="d1">AssistantProfessor|Person|Professor</data>
+      <data key="d2">蔡明憲</data>
+      <data key="d3">蔡明憲</data>
+      <data key="d5">P12</data>
+      <data key="d6">Assistant Professor</data>
+    </node>
+    <node id="P13">
+      <data key="d0">AssistantProfessor</data>
+      <data key="d1">AssistantProfessor|Person|Professor</data>
+      <data key="d2">邱建樺</data>
+      <data key="d3">邱建樺</data>
+      <data key="d5">P13</data>
+      <data key="d6">Assistant Professor</data>
+    </node>
+    <node id="P14">
+      <data key="d0">Researcher</data>
+      <data key="d1">Person|Researcher</data>
+      <data key="d2">許絲晴</data>
+      <data key="d3">許絲晴</data>
+      <data key="d5">P14</data>
+      <data key="d6">Full-time Researcher</data>
+    </node>
+    <node id="TACC">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Taiwan Academic Cybersecurity Center</data>
+      <data key="d9">2023</data>
+      <data key="d10">Four-year NSTC program in two-year phases; Phase 1 2023-06-01 to 2025-05-31</data>
+      <data key="d7">(02) 2737-7992</data>
+      <data key="d8">106 Sec. 2, Heping E. Rd., Taipei 10622</data>
+      <data key="d3">臺灣資安科技研究中心</data>
+    </node>
+    <node id="NSTC">
+      <data key="d0">GovernmentAgency</data>
+      <data key="d1">GovernmentAgency|Organization</data>
+      <data key="d2">National Science and Technology Council</data>
+    </node>
+    <node id="Web_tacc_about">
+      <data key="d0">Webpage</data>
+      <data key="d1">Document|Webpage</data>
+      <data key="d2">TACC About page</data>
+      <data key="d4">https://www.tacc.tw/about</data>
+    </node>
+    <node id="Academia_Sinica">
+      <data key="d0">Organization</data>
+      <data key="d1">Organization</data>
+      <data key="d2">Academia Sinica</data>
+    </node>
+    <node id="NTU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Taiwan University</data>
+    </node>
+    <node id="NSYSU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Sun Yat-sen University</data>
+    </node>
+    <node id="NYCU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Yang Ming Chiao Tung University</data>
+    </node>
+    <node id="NCHU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Chung Hsing University</data>
+    </node>
+    <node id="NTUT">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Taipei University of Technology</data>
+    </node>
+    <node id="NCCU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Chengchi University</data>
+    </node>
+    <node id="NCKU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">National Cheng Kung University</data>
+    </node>
+    <node id="Prog_Taiwan_Cybersecurity_Excellence">
+      <data key="d0">FundingProgram</data>
+      <data key="d1">FundingProgram|Program</data>
+      <data key="d2">Taiwan Cybersecurity Excellence</data>
+    </node>
+    <node id="Prog_Cybersecurity_Excellence_Industry_Development_Plan">
+      <data key="d0">FundingProgram</data>
+      <data key="d1">FundingProgram|Program</data>
+      <data key="d2">Cybersecurity Excellence Industry Development Plan</data>
+    </node>
+    <node id="Prog_Sixth_National_Cybersecurity_Development_Program">
+      <data key="d0">FundingProgram</data>
+      <data key="d1">FundingProgram|Program</data>
+      <data key="d2">Sixth National Cybersecurity Development Program</data>
+    </node>
+    <node id="Web_tacc_index">
+      <data key="d0">Webpage</data>
+      <data key="d1">Document|Webpage</data>
+      <data key="d2">TACC home page</data>
+      <data key="d4">https://www.tacc.tw/Index</data>
+    </node>
+    <node id="Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi">
+      <data key="d0">AcademicEvent</data>
+      <data key="d1">AcademicEvent|Event</data>
+      <data key="d2">2026 DST-NSTC Cyber Security Bilateral Workshop with India</data>
+      <data key="d10">TACC news of 2026-11-12: registration open for the 2026 DST-NSTC Cyber Security Bilateral Workshop with India</data>
+    </node>
+    <node id="Topic_Cybersecurity">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Cybersecurity</data>
+    </node>
+    <node id="Event_2026_Frontier_AI_Security_Forum">
+      <data key="d0">AcademicEvent</data>
+      <data key="d1">AcademicEvent|Event</data>
+      <data key="d2">2026 Frontier AI Security Forum</data>
+      <data key="d10">TACC news of 2026-11-11: registration open for the 2026 Frontier AI Security Forum</data>
+    </node>
+    <node id="Topic_AISecurity">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">AI and security</data>
+    </node>
+    <node id="Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_">
+      <data key="d0">AcademicEvent</data>
+      <data key="d1">AcademicEvent|Event</data>
+      <data key="d2">Taiwan-France Cybersecurity and AI Joint Research Workshop</data>
+      <data key="d10">TACC news of 2026-10-27: Taiwan-France Cybersecurity and AI Joint Research Workshop, Nov 5-6, at Academia Sinica</data>
+      <data key="d11">Academia Sinica</data>
+    </node>
+    <node id="Event_Taiwan_France_cybersecurity_workshop_in_Paris">
+      <data key="d0">AcademicEvent</data>
+      <data key="d1">AcademicEvent|Event</data>
+      <data key="d2">Taiwan-France cybersecurity workshop in Paris</data>
+      <data key="d10">TACC news of 2026-04-09: Taiwan-France cybersecurity workshop in Paris (April 2026); TACC plans to attend the 2nd France-Taiwan Technology Conference</data>
+      <data key="d11">Paris</data>
+    </node>
+    <node id="Academia_Sinica_Research_Center_for_IT_Innovation">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Research Center for IT Innovation, Academia Sinica</data>
+    </node>
+    <node id="Project_TACC_1">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Next-generation AI and post-quantum cryptography security; international cooperation</data>
+      <data key="d10">TACC integrated project team: Academia Sinica, Research Center for IT Innovation: next-generation AI and post-quantum cryptography security; international cooperation</data>
+    </node>
+    <node id="Topic_PostQuantumCryptography">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Post-quantum cryptography</data>
+    </node>
+    <node id="NTU_Cybersecurity_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Cybersecurity Research Center, National Taiwan University</data>
+    </node>
+    <node id="Project_TACC_2">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Intelligent zero-trust architecture and secure chips</data>
+      <data key="d10">TACC integrated project team: National Taiwan University, Cybersecurity Research Center: intelligent zero-trust architecture and secure chips</data>
+    </node>
+    <node id="Topic_ZeroTrust">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Zero trust</data>
+    </node>
+    <node id="Topic_SecureChips">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Secure chips</data>
+    </node>
+    <node id="NSYSU_Information_Security_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Information Security Research Center, National Sun Yat-sen University</data>
+    </node>
+    <node id="Project_TACC_3">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Digital identity and sovereignty; security-native, context-aware zero trust</data>
+      <data key="d10">TACC integrated project team: National Sun Yat-sen University, Information Security Research Center: digital identity and sovereignty; security-native, context-aware zero trust</data>
+    </node>
+    <node id="Topic_DigitalIdentity">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Digital identity and sovereignty</data>
+    </node>
+    <node id="Project_TACC_4">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Trustworthy zero-trust architecture for critical infrastructure</data>
+      <data key="d10">TACC integrated project team: NTUST, Dept. of Information Management: trustworthy zero-trust architecture for critical infrastructure</data>
+    </node>
+    <node id="Topic_CriticalInfrastructure">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Critical infrastructure</data>
+    </node>
+    <node id="NYCU_Dept_of_Computer_Science">
+      <data key="d0">Department</data>
+      <data key="d1">Department|Organization</data>
+      <data key="d2">Dept. of Computer Science, National Yang Ming Chiao Tung University</data>
+    </node>
+    <node id="Project_TACC_5">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Multi-level ICT security hardening</data>
+      <data key="d10">TACC integrated project team: National Yang Ming Chiao Tung University, Dept. of Computer Science: multi-level ICT security hardening</data>
+    </node>
+    <node id="Topic_ICTSecurityHardening">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">ICT security hardening</data>
+    </node>
+    <node id="NCKU_Dept_of_Electrical_Engineering">
+      <data key="d0">Department</data>
+      <data key="d1">Department|Organization</data>
+      <data key="d2">Dept. of Electrical Engineering, National Cheng Kung University</data>
+    </node>
+    <node id="NTUT_Cybersecurity_R_D_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Cybersecurity R&amp;D Center, National Taipei University of Technology</data>
+    </node>
+    <node id="TWISC">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Taiwan Information Security Center</data>
+      <data key="d10">National information security research and teaching center</data>
+      <data key="d9">2005</data>
+      <data key="d7">02 2782 2120</data>
+      <data key="d8">Information Technology Innovation Research Center, No. 128, Sec. 2, Academia Road, Nangang District, Taipei 11529</data>
+    </node>
+    <node id="Web_twisc_home">
+      <data key="d0">Webpage</data>
+      <data key="d1">Document|Webpage</data>
+      <data key="d2">TWISC home page</data>
+      <data key="d4">https://www.twisc.org/tw/</data>
+    </node>
+    <node id="NSC">
+      <data key="d0">GovernmentAgency</data>
+      <data key="d1">GovernmentAgency|Organization</data>
+      <data key="d2">National Science Council</data>
+    </node>
+    <node id="Prog_IS_Talent">
+      <data key="d0">FundingProgram</data>
+      <data key="d1">FundingProgram|Program</data>
+      <data key="d2">Information security talent development program</data>
+    </node>
+    <node id="NTHU">
+      <data key="d0">University</data>
+      <data key="d1">Organization|University</data>
+      <data key="d2">NTHU</data>
+    </node>
+    <node id="Project_TWISC_Article_provenance_platform">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Article provenance platform</data>
+      <data key="d3">文章履歷平台</data>
+      <data key="d10">machine-learning project collecting data from mainstream digital media to help users judge the credibility of suspicious messages (links to ai4trustreader.org.tw)</data>
+    </node>
+    <node id="Topic_InformationCredibility">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Information credibility</data>
+    </node>
+    <node id="Project_TWISC_Information_security_public_opinion_platform">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Information security public opinion platform</data>
+      <data key="d3">資安輿情平台</data>
+      <data key="d10">listed, no description</data>
+    </node>
+    <node id="Topic_SecurityPublicOpinion">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Security public opinion</data>
+    </node>
+    <node id="Project_TWISC_Industrial_development">
+      <data key="d0">Project</data>
+      <data key="d1">Project</data>
+      <data key="d2">Industrial development</data>
+      <data key="d3">產業發展</data>
+      <data key="d10">listed, no details</data>
+    </node>
+    <node id="Web_ntust_im_dept_home">
+      <data key="d0">Webpage</data>
+      <data key="d1">Document|Webpage</data>
+      <data key="d2">Dept. of Information Management home page</data>
+      <data key="d4">https://www.cs.ntust.edu.tw/</data>
+      <data key="d10">NOTE: the URL says 'cs' but the content is the IM department</data>
+    </node>
+    <node id="Prog_IM_undergraduate">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM undergraduate program</data>
+    </node>
+    <node id="Prog_IM_master_s">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM master's program</data>
+    </node>
+    <node id="Prog_IM_doctoral">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM doctoral program</data>
+    </node>
+    <node id="Prog_IM_EMBA">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM EMBA program</data>
+    </node>
+    <node id="Prog_IM_dual_degree_program">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM dual-degree program</data>
+    </node>
+    <node id="Prog_IM_information_security_certificate_program">
+      <data key="d0">AcademicProgram</data>
+      <data key="d1">AcademicProgram|Program</data>
+      <data key="d2">IM information security certificate program</data>
+      <data key="d3">資訊安全學程</data>
+    </node>
+    <node id="MgmtBuilding">
+      <data key="d0">Building</data>
+      <data key="d1">Building|Place</data>
+      <data key="d2">Management Building</data>
+    </node>
+    <node id="MgmtBuilding_3F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">Management Building 3F</data>
+      <data key="d12">3F</data>
+      <data key="d13">3</data>
+    </node>
+    <node id="Room_MA305">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Room MA305</data>
+    </node>
+    <node id="NTUST_ISP">
+      <data key="d0">Policy</data>
+      <data key="d1">Document|Policy</data>
+      <data key="d2">NTUST Information Security Policy</data>
+      <data key="d3">國立臺灣科技大學資訊安全政策</data>
+      <data key="d4">https://www.ntust.edu.tw/var/file/0/1000/img/3/231377521.pdf</data>
+      <data key="d14">2011-04-08</data>
+      <data key="d15">2013-10-25; 2022-07-21</data>
+      <data key="d16">2</data>
+    </node>
+    <node id="ISC">
+      <data key="d0">Committee</data>
+      <data key="d1">Committee|Organization</data>
+      <data key="d2">Information Security Committee</data>
+      <data key="d3">資訊安全委員會</data>
+    </node>
+    <node id="CIC">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Computer and Information Center</data>
+      <data key="d3">電子計算機中心</data>
+    </node>
+    <node id="Role_NTUST_President">
+      <data key="d0">Role</data>
+      <data key="d1">Role</data>
+      <data key="d2">President of NTUST</data>
+      <data key="d3">校長</data>
+    </node>
+    <node id="ISP_Rule01">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 1: committee reviews and manages</data>
+      <data key="d17">1</data>
+      <data key="d10">committee reviews and manages</data>
+    </node>
+    <node id="Topic_SecurityGovernance">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Security governance</data>
+    </node>
+    <node id="ISP_Rule02">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 2: the Center supports technical controls</data>
+      <data key="d17">2</data>
+      <data key="d10">the Center supports technical controls</data>
+    </node>
+    <node id="Topic_TechnicalControls">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Technical controls</data>
+    </node>
+    <node id="ISP_Rule03">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act</data>
+      <data key="d17">3</data>
+      <data key="d10">comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act</data>
+    </node>
+    <node id="Topic_PersonalData">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Personal data protection</data>
+    </node>
+    <node id="Topic_LegalCompliance">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Legal compliance</data>
+    </node>
+    <node id="Law_Cyber_Security_Management_Act">
+      <data key="d0">Law</data>
+      <data key="d1">Document|Law</data>
+      <data key="d2">Cyber Security Management Act</data>
+    </node>
+    <node id="Law_Personal_Data_Protection_Act">
+      <data key="d0">Law</data>
+      <data key="d1">Document|Law</data>
+      <data key="d2">Personal Data Protection Act</data>
+    </node>
+    <node id="Law_Electronic_Signatures_Act">
+      <data key="d0">Law</data>
+      <data key="d1">Document|Law</data>
+      <data key="d2">Electronic Signatures Act</data>
+    </node>
+    <node id="Law_Copyright_Act">
+      <data key="d0">Law</data>
+      <data key="d1">Document|Law</data>
+      <data key="d2">Copyright Act</data>
+    </node>
+    <node id="ISP_Rule04">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 4: appropriate use of resources</data>
+      <data key="d17">4</data>
+      <data key="d10">appropriate use of resources</data>
+    </node>
+    <node id="Topic_AcceptableUse">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Appropriate use of resources</data>
+    </node>
+    <node id="ISP_Rule05">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 5: outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work</data>
+      <data key="d17">5</data>
+      <data key="d10">outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work</data>
+    </node>
+    <node id="Topic_Outsourcing">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Outsourcing security</data>
+    </node>
+    <node id="ISP_Rule06">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 6: role-based security training</data>
+      <data key="d17">6</data>
+      <data key="d10">role-based security training</data>
+    </node>
+    <node id="Topic_SecurityTraining">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Security training</data>
+    </node>
+    <node id="ISP_Rule07">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 7: careful handling of personal data</data>
+      <data key="d17">7</data>
+      <data key="d10">careful handling of personal data</data>
+    </node>
+    <node id="ISP_Rule08">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 8: licensed software, avoid unknown downloads</data>
+      <data key="d17">8</data>
+      <data key="d10">licensed software, avoid unknown downloads</data>
+    </node>
+    <node id="Topic_SoftwareLicensing">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Licensed software</data>
+    </node>
+    <node id="ISP_Rule09">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 9: set own password, never share</data>
+      <data key="d17">9</data>
+      <data key="d10">set own password, never share</data>
+    </node>
+    <node id="Topic_Passwords">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Passwords</data>
+    </node>
+    <node id="ISP_Rule10">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 10: antivirus, report unremovable viruses to the Center</data>
+      <data key="d17">10</data>
+      <data key="d10">antivirus, report unremovable viruses to the Center</data>
+    </node>
+    <node id="Topic_Antivirus">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Antivirus / malware</data>
+    </node>
+    <node id="ISP_Rule11">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 11: incident reporting and response procedures</data>
+      <data key="d17">11</data>
+      <data key="d10">incident reporting and response procedures</data>
+    </node>
+    <node id="Topic_IncidentResponse">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Incident response</data>
+    </node>
+    <node id="ISP_Rule12">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 12: continuity plans for core systems tested at least yearly</data>
+      <data key="d17">12</data>
+      <data key="d10">continuity plans for core systems tested at least yearly</data>
+    </node>
+    <node id="Topic_BusinessContinuity">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Business continuity</data>
+    </node>
+    <node id="ISP_Rule13">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 13: back up critical systems at least yearly, keep logs at least six months</data>
+      <data key="d17">13</data>
+      <data key="d10">back up critical systems at least yearly, keep logs at least six months</data>
+    </node>
+    <node id="Topic_Backup">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Backup</data>
+    </node>
+    <node id="ISP_Rule14">
+      <data key="d0">PolicyRule</data>
+      <data key="d1">Document|PolicyRule</data>
+      <data key="d2">ISP rule 14: violations handled under law or school discipline</data>
+      <data key="d17">14</data>
+      <data key="d10">violations handled under law or school discipline</data>
+    </node>
+    <node id="Topic_ViolationHandling">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Handling of violations</data>
+    </node>
+    <node id="IA_Building">
+      <data key="d0">Building</data>
+      <data key="d1">Building|Place</data>
+      <data key="d2">IA Building</data>
+      <data key="d3">醫揚大樓</data>
+    </node>
+    <node id="IA_FloorDirectory">
+      <data key="d0">Signage</data>
+      <data key="d1">Document|Signage</data>
+      <data key="d2">IA Building Floor Plan (floor directory sign)</data>
+      <data key="d3">醫揚大樓 樓層總表</data>
+    </node>
+    <node id="IA_11F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 11F</data>
+      <data key="d12">11F</data>
+      <data key="d13">11</data>
+    </node>
+    <node id="Advanced_Membrane_Materials_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Advanced Membrane Materials Research Center</data>
+      <data key="d3">尖端薄膜材料研究中心</data>
+    </node>
+    <node id="IA_10F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 10F</data>
+      <data key="d12">10F</data>
+      <data key="d13">10</data>
+    </node>
+    <node id="Office_of_Bilingual_Education_Initiatives">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Office of Bilingual Education Initiatives</data>
+      <data key="d3">雙語教育推動辦公室</data>
+    </node>
+    <node id="IA_10F_TeachersOffice">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Teachers' Research Office (10F)</data>
+      <data key="d3">教師研究室</data>
+    </node>
+    <node id="IA_9F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 9F</data>
+      <data key="d12">9F</data>
+      <data key="d13">9</data>
+    </node>
+    <node id="IA_9F_TeachersOffice">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Teachers' Research Office (9F)</data>
+      <data key="d3">教師研究室</data>
+    </node>
+    <node id="IA_8F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 8F</data>
+      <data key="d12">8F</data>
+      <data key="d13">8</data>
+    </node>
+    <node id="IA_7F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 7F</data>
+      <data key="d12">7F</data>
+      <data key="d13">7</data>
+    </node>
+    <node id="Onyx_Healthcare_Inc">
+      <data key="d0">Company</data>
+      <data key="d1">Company|Organization</data>
+      <data key="d2">Onyx Healthcare Inc.</data>
+      <data key="d3">醫揚科技股份有限公司</data>
+    </node>
+    <node id="IA_6F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 6F</data>
+      <data key="d12">6F</data>
+      <data key="d13">6</data>
+    </node>
+    <node id="IGS_NTUST_AI_GAME_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">IGS &amp; NTUST AI GAME Research Center</data>
+      <data key="d3">鈊象臺科AI遊戲研發中心</data>
+    </node>
+    <node id="Digital_Development_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Digital Development Research Center</data>
+      <data key="d3">數位發展研究中心</data>
+    </node>
+    <node id="IA_5F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 5F</data>
+      <data key="d12">5F</data>
+      <data key="d13">5</data>
+    </node>
+    <node id="Center_for_General_Education">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Center for General Education</data>
+      <data key="d3">通識教育中心</data>
+    </node>
+    <node id="Taiwan_Tech_Alumni_Association">
+      <data key="d0">Association</data>
+      <data key="d1">Association|Organization</data>
+      <data key="d2">Taiwan Tech Alumni Association</data>
+      <data key="d3">國立臺灣科技大學校友總會</data>
+    </node>
+    <node id="IA_5F_TeachersOffice">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Teachers' Research Office (5F)</data>
+      <data key="d3">教師研究室</data>
+    </node>
+    <node id="IA_4F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 4F</data>
+      <data key="d12">4F</data>
+      <data key="d13">4</data>
+    </node>
+    <node id="Office_of_Industry_Academia_Collaboration">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Office of Industry-Academia Collaboration</data>
+      <data key="d3">產學營運處</data>
+    </node>
+    <node id="Taiwan_Tech_Innovation_Incubator_TII">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Taiwan Tech Innovation Incubator (TII)</data>
+      <data key="d3">創新育成中心</data>
+    </node>
+    <node id="Enterprise_Service_Center">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Enterprise Service Center</data>
+      <data key="d3">企業服務中心</data>
+    </node>
+    <node id="Intellectual_Property_and_Technology_Transfer_Center">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Intellectual Property and Technology Transfer Center</data>
+      <data key="d3">智財技轉中心</data>
+    </node>
+    <node id="Taiwan_Tech_GLORIA">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Taiwan Tech GLORIA</data>
+      <data key="d3">國際產學聯盟推動辦公室</data>
+    </node>
+    <node id="IA_3F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 3F</data>
+      <data key="d12">3F</data>
+      <data key="d13">3</data>
+    </node>
+    <node id="Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center">
+      <data key="d0">ResearchCenter</data>
+      <data key="d1">Organization|ResearchCenter</data>
+      <data key="d2">Wireless Communication and Electromagnetic Compatibility Research Center</data>
+      <data key="d3">無線通訊與電磁相容技術研發中心</data>
+    </node>
+    <node id="Center_for_IoT_Innovation_CITI">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Center for IoT Innovation (CITI)</data>
+      <data key="d3">物聯網創新中心</data>
+    </node>
+    <node id="Center_for_Sustainability_Development_and_Institutional_Research">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">Center for Sustainability Development and Institutional Research</data>
+      <data key="d3">永續發展與校務研究中心</data>
+    </node>
+    <node id="EMI_Teaching_and_Learning_Center">
+      <data key="d0">AdministrativeUnit</data>
+      <data key="d1">AdministrativeUnit|Organization</data>
+      <data key="d2">EMI Teaching and Learning Center</data>
+      <data key="d3">EMI教學資源中心</data>
+    </node>
+    <node id="IA_2F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 2F</data>
+      <data key="d12">2F</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="IA_1F">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building 1F</data>
+      <data key="d12">1F</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="IA_Cafeteria">
+      <data key="d0">Facility</data>
+      <data key="d1">Facility|Place</data>
+      <data key="d2">IA Cafeteria</data>
+      <data key="d3">醫揚餐廳</data>
+    </node>
+    <node id="IA_B1">
+      <data key="d0">Floor</data>
+      <data key="d1">Floor|Place</data>
+      <data key="d2">IA Building B1</data>
+      <data key="d12">B1</data>
+      <data key="d13">-1</data>
+    </node>
+    <node id="IA_B1_TeachersOffice">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Teachers' Research Office (B1)</data>
+      <data key="d3">教師研究室</data>
+    </node>
+    <node id="IA_Tour">
+      <data key="d0">VRTour</data>
+      <data key="d1">VRTour</data>
+      <data key="d2">VR tour 'Final Project'</data>
+      <data key="d4">https://livetour.istaging.com/9369e4ab-f11a-40d5-a7d4-9ddd2ae29cc9</data>
+    </node>
+    <node id="R1">
+      <data key="d0">VRPanorama</data>
+      <data key="d1">VRPanorama</data>
+      <data key="d2">R1 IA Building entrance</data>
+      <data key="d10">Building entrance, plaza, outdoor courts, OUISA Coffee next to entrance</data>
+      <data key="d18">True</data>
+      <data key="d3">醫陽大樓入口</data>
+    </node>
+    <node id="IA_Entrance">
+      <data key="d0">Place</data>
+      <data key="d1">Place</data>
+      <data key="d2">IA Building entrance</data>
+      <data key="d3">醫陽大樓入口</data>
+    </node>
+    <node id="OUISA_Coffee">
+      <data key="d0">Facility</data>
+      <data key="d1">Facility|Place</data>
+      <data key="d2">OUISA Coffee</data>
+    </node>
+    <node id="R2">
+      <data key="d0">VRPanorama</data>
+      <data key="d1">VRPanorama</data>
+      <data key="d2">R2 IA Building elevator lobby</data>
+      <data key="d10">Elevator lobby with floor directory (樓層總表)</data>
+      <data key="d18">True</data>
+      <data key="d3">電梯入口</data>
+    </node>
+    <node id="IA_ElevatorLobby">
+      <data key="d0">Place</data>
+      <data key="d1">Place</data>
+      <data key="d2">IA Building elevator lobby</data>
+      <data key="d3">電梯入口</data>
+    </node>
+    <node id="R3">
+      <data key="d0">VRPanorama</data>
+      <data key="d1">VRPanorama</data>
+      <data key="d2">R3 Lab entrance</data>
+      <data key="d10">Lab door with plaque (TWISC)</data>
+      <data key="d18">True</data>
+      <data key="d3">實驗室入口</data>
+    </node>
+    <node id="Lab_Entrance">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Lab entrance</data>
+      <data key="d3">實驗室入口</data>
+    </node>
+    <node id="R4">
+      <data key="d0">VRPanorama</data>
+      <data key="d1">VRPanorama</data>
+      <data key="d2">R4 Lab (open office)</data>
+      <data key="d10">Open lab office with desks</data>
+      <data key="d18">True</data>
+      <data key="d3">實驗室</data>
+    </node>
+    <node id="Lab_Office">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Lab (open office)</data>
+      <data key="d3">實驗室</data>
+    </node>
+    <node id="R5">
+      <data key="d0">VRPanorama</data>
+      <data key="d1">VRPanorama</data>
+      <data key="d2">R5 Meeting room</data>
+      <data key="d10">Meeting room with projector screen, gym equipment in the corner</data>
+      <data key="d18">True</data>
+      <data key="d3">會議室</data>
+    </node>
+    <node id="Lab_MeetingRoom">
+      <data key="d0">Room</data>
+      <data key="d1">Place|Room</data>
+      <data key="d2">Meeting room</data>
+      <data key="d3">會議室</data>
+    </node>
+    <node id="T1">
+      <data key="d0">SingleTag</data>
+      <data key="d1">SingleTag|VRTag</data>
+      <data key="d2">T1 Single tag: 醫陽大樓入口</data>
+      <data key="d19">Single</data>
+      <data key="d10">the building entrance (category label: 校園建築), has a "了解更多" button. Status: [VERIFIED] button target not opened</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="T2">
+      <data key="d0">VideoTag</data>
+      <data key="d1">VRTag|VideoTag</data>
+      <data key="d2">T2 Video tag: news video about Cloudflare outage (embedded, plays inside scene)</data>
+      <data key="d19">Video</data>
+      <data key="d10">cybersecurity topic. Status: [VERIFIED] seen as in-scene video</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="Topic_CloudflareOutage">
+      <data key="d0">Topic</data>
+      <data key="d1">Topic</data>
+      <data key="d2">Cloudflare outage</data>
+    </node>
+    <node id="T3">
+      <data key="d0">WebTag</data>
+      <data key="d1">VRTag|WebTag</data>
+      <data key="d2">T3 Web tag: 臺灣資安科技研究中心網站</data>
+      <data key="d19">Web</data>
+      <data key="d10">Taiwan Academic Cybersecurity Center website, https://www.tacc.tw/Index (embed mode). Status: [VERIFIED] the page shows a broken/blank frame when opened</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="T4">
+      <data key="d0">ImageTag</data>
+      <data key="d1">ImageTag|VRTag</data>
+      <data key="d2">T4 Image tag: 每周三會開實驗室例行會議</data>
+      <data key="d19">Image</data>
+      <data key="d10">weekly lab meeting, photo of members and projector. Status: [VERIFIED]</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="Event_WeeklyLabMeeting">
+      <data key="d0">Meeting</data>
+      <data key="d1">Event|Meeting</data>
+      <data key="d2">Weekly lab meeting</data>
+      <data key="d20">weekly on Wednesday</data>
+    </node>
+    <node id="T5">
+      <data key="d0">PDFTag</data>
+      <data key="d1">PDFTag|VRTag</data>
+      <data key="d2">T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages</data>
+      <data key="d19">PDF</data>
+      <data key="d10">NTUST information security policy. Status: [VERIFIED]</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="T6">
+      <data key="d0">MultiTag</data>
+      <data key="d1">MultiTag|VRTag</data>
+      <data key="d2">T6 Multi tag: outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read)</data>
+      <data key="d19">Multi</data>
+      <data key="d10">campus sports facilities next to the building. Status: [VERIFIED] tag icon beside the trees</data>
+      <data key="d18">True</data>
+    </node>
+    <node id="BasketballCourt">
+      <data key="d0">Facility</data>
+      <data key="d1">Facility|Place</data>
+      <data key="d2">Basketball court</data>
+    </node>
+    <node id="VolleyballCourt">
+      <data key="d0">Facility</data>
+      <data key="d1">Facility|Place</data>
+      <data key="d2">Volleyball court</data>
+    </node>
+    <edge source="TWISC_NTUST" target="Web_twisc_ntust_members" id="hasWebsite">
+      <data key="d21">hasWebsite</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="TWISC" id="partnerCenterOf">
+      <data key="d21">partnerCenterOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">TWISC_NTUST partnerCenterOf TWISC</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="IA_2F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P02" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P02 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P03" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P03 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P04" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P04 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P05" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P05 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P06" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P06 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P07" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P07 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P08" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P08 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P09" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P09 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P10" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P10 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P11" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P11 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P12" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P12 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P13" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P13 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P14" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P14 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">TWISC_NTUST locatedIn IA_2F &amp; IA_2F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="TWISC_NTUST" target="P01" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P01 memberOf TWISC_NTUST</data>
+    </edge>
+    <edge source="NTUST" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="P01" target="TWISC_NTUST" id="directs">
+      <data key="d21">directs</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Director'</data>
+    </edge>
+    <edge source="P01" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">P01 directs TWISC_NTUST</data>
+    </edge>
+    <edge source="P01" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P01" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P01 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="DeptIM" target="NTUST" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'..., NTUST' after the department</data>
+    </edge>
+    <edge source="DeptIM" target="NTUST" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="DeptIM" target="Web_ntust_im_dept_home" id="hasWebsite">
+      <data key="d21">hasWebsite</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_undergraduate" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_master_s" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_doctoral" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_EMBA" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_dual_degree_program" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Prog_IM_information_security_certificate_program" id="offersProgram">
+      <data key="d21">offersProgram</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="Room_MA305" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="DeptIM" target="P01" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P01 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P02" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P02 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P03" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P03 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P05" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P05 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P09" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P09 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P11" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P11 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P12" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P12 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="P13" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P13 memberOf DeptIM</data>
+    </edge>
+    <edge source="DeptIM" target="MgmtBuilding_3F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">DeptIM locatedIn Room_MA305 &amp; Room_MA305 containedInPlace MgmtBuilding_3F</data>
+    </edge>
+    <edge source="DeptIM" target="MgmtBuilding" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">DeptIM locatedIn Room_MA305 &amp; Room_MA305 containedInPlace MgmtBuilding</data>
+    </edge>
+    <edge source="P02" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P02" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P02" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P02 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P03" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P03" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P03" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P03 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P04" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P04" target="DeptCSIE" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P04" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P04 memberOf DeptCSIE &amp; DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="DeptCSIE" target="NTUST" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'..., NTUST' after the department</data>
+    </edge>
+    <edge source="DeptCSIE" target="NTUST" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="DeptCSIE" target="P04" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P04 memberOf DeptCSIE</data>
+    </edge>
+    <edge source="DeptCSIE" target="P06" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P06 memberOf DeptCSIE</data>
+    </edge>
+    <edge source="DeptCSIE" target="P07" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P07 memberOf DeptCSIE</data>
+    </edge>
+    <edge source="DeptCSIE" target="P08" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P08 memberOf DeptCSIE</data>
+    </edge>
+    <edge source="DeptCSIE" target="P10" id="hasMember">
+      <data key="d21">hasMember</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">P10 memberOf DeptCSIE</data>
+    </edge>
+    <edge source="P05" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P05" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P05" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P05 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P06" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P06" target="DeptCSIE" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P06" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P06 memberOf DeptCSIE &amp; DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P07" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P07" target="DeptCSIE" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P07" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P07 memberOf DeptCSIE &amp; DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P08" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P08" target="DeptCSIE" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P08" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P08 memberOf DeptCSIE &amp; DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P09" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P09" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P09" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P09 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P10" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P10" target="DeptCSIE" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P10" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P10 memberOf DeptCSIE &amp; DeptCSIE subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P11" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P11" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P11" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P11 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P12" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P12" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P12" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P12 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P13" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Center Researchers'</data>
+    </edge>
+    <edge source="P13" target="DeptIM" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="P13" target="NTUST" id="affiliatedWith">
+      <data key="d21">affiliatedWith</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R3</data>
+      <data key="d25">P13 memberOf DeptIM &amp; DeptIM subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="P14" target="TWISC_NTUST" id="memberOf">
+      <data key="d21">memberOf</data>
+      <data key="d22">twisc_ntust_members.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">section 'Full-time Researcher'</data>
+    </edge>
+    <edge source="TACC" target="Web_tacc_about" id="hasWebsite">
+      <data key="d21">hasWebsite</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="NSTC" id="establishedBy">
+      <data key="d21">establishedBy</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="NSTC" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'a research center under NSTC'</data>
+    </edge>
+    <edge source="TACC" target="NSTC" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">TACC subOrganizationOf NSTC</data>
+    </edge>
+    <edge source="TACC" target="Prog_Taiwan_Cybersecurity_Excellence" id="linkedProgram">
+      <data key="d21">linkedProgram</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="Prog_Cybersecurity_Excellence_Industry_Development_Plan" id="linkedProgram">
+      <data key="d21">linkedProgram</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="Prog_Sixth_National_Cybersecurity_Development_Program" id="linkedProgram">
+      <data key="d21">linkedProgram</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="Web_tacc_index" id="hasWebsite">
+      <data key="d21">hasWebsite</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="IA_2F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TACC" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">TACC locatedIn IA_2F &amp; IA_2F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Academia_Sinica" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NTU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NTU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NTU</data>
+    </edge>
+    <edge source="NSYSU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NSYSU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NSYSU</data>
+    </edge>
+    <edge source="NYCU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NYCU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NYCU</data>
+    </edge>
+    <edge source="NCHU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NCHU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NCHU</data>
+    </edge>
+    <edge source="NTUT" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NCCU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NCKU" target="TACC" id="memberInstitutionOf">
+      <data key="d21">memberInstitutionOf</data>
+      <data key="d22">tacc_about.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'Member institutions' 2023-2024</data>
+    </edge>
+    <edge source="NCKU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NCKU</data>
+    </edge>
+    <edge source="Web_tacc_index" target="Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Web_tacc_index" target="Event_2026_Frontier_AI_Security_Forum" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Web_tacc_index" target="Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Web_tacc_index" target="Event_Taiwan_France_cybersecurity_workshop_in_Paris" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Web_tacc_index" target="DeptIM" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">team logo</data>
+    </edge>
+    <edge source="Web_tacc_index" target="NCKU_Dept_of_Electrical_Engineering" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">team logo</data>
+    </edge>
+    <edge source="Web_tacc_index" target="NTUT_Cybersecurity_R_D_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">team logo</data>
+    </edge>
+    <edge source="Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi" target="Topic_Cybersecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /cyber ?security|information security/</data>
+    </edge>
+    <edge source="Event_2026_Frontier_AI_Security_Forum" target="Topic_AISecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /\bAI\b/</data>
+    </edge>
+    <edge source="Topic_AISecurity" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_" target="Topic_AISecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /\bAI\b/</data>
+    </edge>
+    <edge source="Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_" target="Topic_Cybersecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /cyber ?security|information security/</data>
+    </edge>
+    <edge source="Event_Taiwan_France_cybersecurity_workshop_in_Paris" target="Topic_Cybersecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /cyber ?security|information security/</data>
+    </edge>
+    <edge source="Academia_Sinica_Research_Center_for_IT_Innovation" target="Academia_Sinica" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Academia_Sinica_Research_Center_for_IT_Innovation" target="Academia_Sinica" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">Academia_Sinica_Research_Center_for_IT_Innovation subOrganizationOf Academia_Sinica</data>
+    </edge>
+    <edge source="Project_TACC_1" target="Academia_Sinica_Research_Center_for_IT_Innovation" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TACC_1" target="TACC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects</data>
+    </edge>
+    <edge source="Project_TACC_1" target="Topic_PostQuantumCryptography" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /post-quantum/</data>
+    </edge>
+    <edge source="Project_TACC_1" target="Topic_AISecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /\bAI\b/</data>
+    </edge>
+    <edge source="Topic_PostQuantumCryptography" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="NTU_Cybersecurity_Research_Center" target="NTU" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="NTU_Cybersecurity_Research_Center" target="NTU" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">NTU_Cybersecurity_Research_Center subOrganizationOf NTU</data>
+    </edge>
+    <edge source="Project_TACC_2" target="NTU_Cybersecurity_Research_Center" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TACC_2" target="TACC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects</data>
+    </edge>
+    <edge source="Project_TACC_2" target="Topic_ZeroTrust" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /zero[- ]trust/</data>
+    </edge>
+    <edge source="Project_TACC_2" target="Topic_SecureChips" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /secure chips/</data>
+    </edge>
+    <edge source="Topic_ZeroTrust" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Topic_SecureChips" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="NSYSU_Information_Security_Research_Center" target="NSYSU" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="NSYSU_Information_Security_Research_Center" target="NSYSU" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">NSYSU_Information_Security_Research_Center subOrganizationOf NSYSU</data>
+    </edge>
+    <edge source="Project_TACC_3" target="NSYSU_Information_Security_Research_Center" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TACC_3" target="TACC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects</data>
+    </edge>
+    <edge source="Project_TACC_3" target="Topic_ZeroTrust" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /zero[- ]trust/</data>
+    </edge>
+    <edge source="Project_TACC_3" target="Topic_DigitalIdentity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /digital identity/</data>
+    </edge>
+    <edge source="Topic_DigitalIdentity" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Project_TACC_4" target="DeptIM" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TACC_4" target="TACC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects</data>
+    </edge>
+    <edge source="Project_TACC_4" target="Topic_ZeroTrust" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /zero[- ]trust/</data>
+    </edge>
+    <edge source="Project_TACC_4" target="Topic_CriticalInfrastructure" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /critical infrastructure/</data>
+    </edge>
+    <edge source="Topic_CriticalInfrastructure" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="NYCU_Dept_of_Computer_Science" target="NYCU" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="NYCU_Dept_of_Computer_Science" target="NYCU" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">NYCU_Dept_of_Computer_Science subOrganizationOf NYCU</data>
+    </edge>
+    <edge source="Project_TACC_5" target="NYCU_Dept_of_Computer_Science" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TACC_5" target="TACC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects</data>
+    </edge>
+    <edge source="Project_TACC_5" target="Topic_ICTSecurityHardening" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /ICT security hardening/</data>
+    </edge>
+    <edge source="Topic_ICTSecurityHardening" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="NCKU_Dept_of_Electrical_Engineering" target="NCKU" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="NCKU_Dept_of_Electrical_Engineering" target="NCKU" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">NCKU_Dept_of_Electrical_Engineering subOrganizationOf NCKU</data>
+    </edge>
+    <edge source="NTUT_Cybersecurity_R_D_Center" target="NTUT" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="NTUT_Cybersecurity_R_D_Center" target="NTUT" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tacc_index.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">NTUT_Cybersecurity_R_D_Center subOrganizationOf NTUT</data>
+    </edge>
+    <edge source="TWISC" target="Web_twisc_home" id="hasWebsite">
+      <data key="d21">hasWebsite</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TWISC" target="Prog_IS_Talent" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="TWISC" target="NYCU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="NCKU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="NTU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="NCHU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="NSYSU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="NTHU" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the university's partner center is meant; its name is not given</data>
+    </edge>
+    <edge source="TWISC" target="TWISC_NTUST" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC_NTUST partnerOf TWISC</data>
+    </edge>
+    <edge source="Prog_IS_Talent" target="NSC" id="fundedBy">
+      <data key="d21">fundedBy</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'the National Science Council's ... program'</data>
+    </edge>
+    <edge source="NTHU" target="TWISC" id="partnerOf">
+      <data key="d21">partnerOf</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">TWISC partnerOf NTHU</data>
+    </edge>
+    <edge source="Project_TWISC_Article_provenance_platform" target="TWISC" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TWISC_Article_provenance_platform" target="Topic_InformationCredibility" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /credibility/</data>
+    </edge>
+    <edge source="Topic_InformationCredibility" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Project_TWISC_Information_security_public_opinion_platform" target="TWISC" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Project_TWISC_Information_security_public_opinion_platform" target="Topic_SecurityPublicOpinion" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /public opinion/</data>
+    </edge>
+    <edge source="Project_TWISC_Information_security_public_opinion_platform" target="Topic_Cybersecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /cyber ?security|information security/</data>
+    </edge>
+    <edge source="Topic_SecurityPublicOpinion" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Project_TWISC_Industrial_development" target="TWISC" id="conductedBy">
+      <data key="d21">conductedBy</data>
+      <data key="d22">twisc_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="MgmtBuilding_3F" target="MgmtBuilding" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="MgmtBuilding_3F" target="MgmtBuilding" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">MgmtBuilding_3F containedInPlace MgmtBuilding</data>
+    </edge>
+    <edge source="Room_MA305" target="MgmtBuilding_3F" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Room_MA305" target="MgmtBuilding_3F" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">Room_MA305 containedInPlace MgmtBuilding_3F</data>
+    </edge>
+    <edge source="Room_MA305" target="MgmtBuilding" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">Room_MA305 partOf MgmtBuilding_3F &amp; MgmtBuilding_3F partOf MgmtBuilding</data>
+    </edge>
+    <edge source="Room_MA305" target="MgmtBuilding" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">Room_MA305 containedInPlace MgmtBuilding_3F &amp; MgmtBuilding_3F containedInPlace MgmtBuilding</data>
+    </edge>
+    <edge source="NTUST_ISP" target="NTUST" id="governs">
+      <data key="d21">governs</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'strengthen NTUST's information security framework'</data>
+    </edge>
+    <edge source="ISC" target="NTUST" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">unit named as a role in NTUST's own policy</data>
+    </edge>
+    <edge source="ISC" target="NTUST" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISC subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="ISC" target="NTUST_ISP" id="reviews">
+      <data key="d21">reviews</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISC" target="ISP_Rule01" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">rule 1: 'committee reviews and manages'</data>
+    </edge>
+    <edge source="CIC" target="NTUST" id="subOrganizationOf">
+      <data key="d21">subOrganizationOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">unit named as a role in NTUST's own policy</data>
+    </edge>
+    <edge source="CIC" target="NTUST" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">CIC subOrganizationOf NTUST</data>
+    </edge>
+    <edge source="CIC" target="ISP_Rule02" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">MANUAL MAPPING: role text 'technical controls' matched by hand to rule 2</data>
+    </edge>
+    <edge source="CIC" target="ISP_Rule11" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">MANUAL MAPPING: role text 'incident support' matched by hand to rule 11</data>
+    </edge>
+    <edge source="CIC" target="ISP_Rule12" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">MANUAL MAPPING: role text 'continuity plans' matched by hand to rule 12</data>
+    </edge>
+    <edge source="CIC" target="ISP_Rule13" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">MANUAL MAPPING: role text 'backups' matched by hand to rule 13</data>
+    </edge>
+    <edge source="CIC" target="ISP_Rule10" id="responsibleFor">
+      <data key="d21">responsibleFor</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">MANUAL MAPPING: rule 10 says 'report unremovable viruses to the Center'</data>
+    </edge>
+    <edge source="Role_NTUST_President" target="NTUST_ISP" id="approves">
+      <data key="d21">approves</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">approves after committee review</data>
+    </edge>
+    <edge source="Role_NTUST_President" target="NTUST" id="roleIn">
+      <data key="d21">roleIn</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule01" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule01" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule01 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule01" target="Topic_SecurityGovernance" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /committee reviews/</data>
+    </edge>
+    <edge source="Topic_SecurityGovernance" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule02" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule02" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule02 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule02" target="Topic_TechnicalControls" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /technical controls/</data>
+    </edge>
+    <edge source="Topic_TechnicalControls" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule03" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule03" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule03 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Topic_PersonalData" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /personal data/</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Topic_LegalCompliance" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /comply with/</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Topic_Cybersecurity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /cyber ?security|information security/</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Law_Cyber_Security_Management_Act" id="compliesWith">
+      <data key="d21">compliesWith</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Law_Personal_Data_Protection_Act" id="compliesWith">
+      <data key="d21">compliesWith</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Law_Electronic_Signatures_Act" id="compliesWith">
+      <data key="d21">compliesWith</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule03" target="Law_Copyright_Act" id="compliesWith">
+      <data key="d21">compliesWith</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Topic_PersonalData" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="Topic_LegalCompliance" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule04" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule04" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule04 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule04" target="Topic_AcceptableUse" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /appropriate use/</data>
+    </edge>
+    <edge source="Topic_AcceptableUse" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule05" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule05" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule05 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule05" target="Topic_Outsourcing" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /outsourc/</data>
+    </edge>
+    <edge source="Topic_Outsourcing" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule06" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule06" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule06 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule06" target="Topic_SecurityTraining" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /training/</data>
+    </edge>
+    <edge source="Topic_SecurityTraining" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule07" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule07" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule07 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule07" target="Topic_PersonalData" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /personal data/</data>
+    </edge>
+    <edge source="ISP_Rule08" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule08" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule08 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule08" target="Topic_SoftwareLicensing" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /licensed software/</data>
+    </edge>
+    <edge source="Topic_SoftwareLicensing" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule09" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule09" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule09 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule09" target="Topic_Passwords" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /password/</data>
+    </edge>
+    <edge source="Topic_Passwords" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule10" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule10" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule10 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule10" target="Topic_Antivirus" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /virus/</data>
+    </edge>
+    <edge source="Topic_Antivirus" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule11" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule11" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule11 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule11" target="Topic_IncidentResponse" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /incident/</data>
+    </edge>
+    <edge source="Topic_IncidentResponse" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule12" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule12" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule12 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule12" target="Topic_BusinessContinuity" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /continuity/</data>
+    </edge>
+    <edge source="Topic_BusinessContinuity" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule13" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule13" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule13 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule13" target="Topic_Backup" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /back(?:s)? ?up|backups/</data>
+    </edge>
+    <edge source="Topic_Backup" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="ISP_Rule14" target="NTUST_ISP" id="ruleOf">
+      <data key="d21">ruleOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="ISP_Rule14" target="NTUST_ISP" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">ISP_Rule14 ruleOf NTUST_ISP</data>
+    </edge>
+    <edge source="ISP_Rule14" target="Topic_ViolationHandling" id="hasTopic">
+      <data key="d21">hasTopic</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">keyword /violations/</data>
+    </edge>
+    <edge source="Topic_ViolationHandling" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">ntust_information_security_policy.txt</data>
+      <data key="d23">rule</data>
+      <data key="d26">every topic in this KG comes from a cybersecurity source</data>
+    </edge>
+    <edge source="IA_Building" target="BasketballCourt" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">BasketballCourt nextTo IA_Building</data>
+    </edge>
+    <edge source="IA_Building" target="VolleyballCourt" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">VolleyballCourt nextTo IA_Building</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_Building" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan_NOTE.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Advanced_Membrane_Materials_Research_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Office_of_Bilingual_Education_Initiatives" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_10F_TeachersOffice" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_9F_TeachersOffice" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Onyx_Healthcare_Inc" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IGS_NTUST_AI_GAME_Research_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Digital_Development_Research_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Center_for_General_Education" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Taiwan_Tech_Alumni_Association" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_5F_TeachersOffice" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Office_of_Industry_Academia_Collaboration" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Taiwan_Tech_Innovation_Incubator_TII" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Enterprise_Service_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Intellectual_Property_and_Technology_Transfer_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Taiwan_Tech_GLORIA" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Center_for_IoT_Innovation_CITI" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="Center_for_Sustainability_Development_and_Institutional_Research" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="EMI_Teaching_and_Learning_Center" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="TACC" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="TWISC_NTUST" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_Cafeteria" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_FloorDirectory" target="IA_B1_TeachersOffice" id="mentions">
+      <data key="d21">mentions</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_11F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_11F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_11F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Advanced_Membrane_Materials_Research_Center" target="IA_11F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Advanced_Membrane_Materials_Research_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Advanced_Membrane_Materials_Research_Center locatedIn IA_11F &amp; IA_11F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_10F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_10F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_10F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Office_of_Bilingual_Education_Initiatives" target="IA_10F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Office_of_Bilingual_Education_Initiatives" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Office_of_Bilingual_Education_Initiatives locatedIn IA_10F &amp; IA_10F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_10F_TeachersOffice" target="IA_10F" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_10F_TeachersOffice" target="IA_10F" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_10F_TeachersOffice containedInPlace IA_10F</data>
+    </edge>
+    <edge source="IA_10F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_10F_TeachersOffice partOf IA_10F &amp; IA_10F partOf IA_Building</data>
+    </edge>
+    <edge source="IA_10F_TeachersOffice" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_10F_TeachersOffice containedInPlace IA_10F &amp; IA_10F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_9F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_9F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_9F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_9F_TeachersOffice" target="IA_9F" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_9F_TeachersOffice" target="IA_9F" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_9F_TeachersOffice containedInPlace IA_9F</data>
+    </edge>
+    <edge source="IA_9F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_9F_TeachersOffice partOf IA_9F &amp; IA_9F partOf IA_Building</data>
+    </edge>
+    <edge source="IA_9F_TeachersOffice" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_9F_TeachersOffice containedInPlace IA_9F &amp; IA_9F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_8F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_8F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_8F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_7F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_7F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_7F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Onyx_Healthcare_Inc" target="IA_8F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Onyx_Healthcare_Inc" target="IA_7F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Onyx_Healthcare_Inc" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Onyx_Healthcare_Inc locatedIn IA_8F &amp; IA_8F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_6F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_6F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_6F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IGS_NTUST_AI_GAME_Research_Center" target="IA_6F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IGS_NTUST_AI_GAME_Research_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">IGS_NTUST_AI_GAME_Research_Center locatedIn IA_6F &amp; IA_6F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Digital_Development_Research_Center" target="IA_6F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Digital_Development_Research_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Digital_Development_Research_Center locatedIn IA_6F &amp; IA_6F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_5F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_5F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_5F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Center_for_General_Education" target="IA_5F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Center_for_General_Education" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Center_for_General_Education locatedIn IA_5F &amp; IA_5F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Taiwan_Tech_Alumni_Association" target="IA_5F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Taiwan_Tech_Alumni_Association" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Taiwan_Tech_Alumni_Association locatedIn IA_5F &amp; IA_5F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_5F_TeachersOffice" target="IA_5F" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_5F_TeachersOffice" target="IA_5F" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_5F_TeachersOffice containedInPlace IA_5F</data>
+    </edge>
+    <edge source="IA_5F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_5F_TeachersOffice partOf IA_5F &amp; IA_5F partOf IA_Building</data>
+    </edge>
+    <edge source="IA_5F_TeachersOffice" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_5F_TeachersOffice containedInPlace IA_5F &amp; IA_5F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_4F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_4F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Office_of_Industry_Academia_Collaboration" target="IA_4F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Office_of_Industry_Academia_Collaboration" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Office_of_Industry_Academia_Collaboration locatedIn IA_4F &amp; IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Taiwan_Tech_Innovation_Incubator_TII" target="IA_4F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Taiwan_Tech_Innovation_Incubator_TII" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Taiwan_Tech_Innovation_Incubator_TII locatedIn IA_4F &amp; IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Enterprise_Service_Center" target="IA_4F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Enterprise_Service_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Enterprise_Service_Center locatedIn IA_4F &amp; IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Intellectual_Property_and_Technology_Transfer_Center" target="IA_4F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Intellectual_Property_and_Technology_Transfer_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Intellectual_Property_and_Technology_Transfer_Center locatedIn IA_4F &amp; IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Taiwan_Tech_GLORIA" target="IA_4F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Taiwan_Tech_GLORIA" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Taiwan_Tech_GLORIA locatedIn IA_4F &amp; IA_4F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_3F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_3F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_3F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center" target="IA_3F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center locatedIn IA_3F &amp; IA_3F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Center_for_IoT_Innovation_CITI" target="IA_3F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Center_for_IoT_Innovation_CITI" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Center_for_IoT_Innovation_CITI locatedIn IA_3F &amp; IA_3F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="Center_for_Sustainability_Development_and_Institutional_Research" target="IA_3F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Center_for_Sustainability_Development_and_Institutional_Research" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">Center_for_Sustainability_Development_and_Institutional_Research locatedIn IA_3F &amp; IA_3F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="EMI_Teaching_and_Learning_Center" target="IA_3F" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="EMI_Teaching_and_Learning_Center" target="IA_Building" id="locatedIn">
+      <data key="d21">locatedIn</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R4</data>
+      <data key="d25">EMI_Teaching_and_Learning_Center locatedIn IA_3F &amp; IA_3F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_2F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_2F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_2F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_1F" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_1F" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_1F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_Cafeteria" target="IA_1F" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_Cafeteria" target="IA_1F" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_Cafeteria containedInPlace IA_1F</data>
+    </edge>
+    <edge source="IA_Cafeteria" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_Cafeteria partOf IA_1F &amp; IA_1F partOf IA_Building</data>
+    </edge>
+    <edge source="IA_Cafeteria" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_Cafeteria containedInPlace IA_1F &amp; IA_1F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_B1" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">rule</data>
+      <data key="d26">every floor on the sign belongs to the building named on the sign</data>
+    </edge>
+    <edge source="IA_B1" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_B1 containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_B1_TeachersOffice" target="IA_B1" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_B1_TeachersOffice" target="IA_B1" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_B1_TeachersOffice containedInPlace IA_B1</data>
+    </edge>
+    <edge source="IA_B1_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_B1_TeachersOffice partOf IA_B1 &amp; IA_B1 partOf IA_Building</data>
+    </edge>
+    <edge source="IA_B1_TeachersOffice" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_B1_TeachersOffice containedInPlace IA_B1 &amp; IA_B1 containedInPlace IA_Building</data>
+    </edge>
+    <edge source="R1" target="IA_Tour" id="panoramaInTour">
+      <data key="d21">panoramaInTour</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R1" target="IA_Tour" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">R1 panoramaInTour IA_Tour</data>
+    </edge>
+    <edge source="R1" target="IA_Entrance" id="panoramaOf">
+      <data key="d21">panoramaOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R1" target="R2" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">left arrow near the coffee shop</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R1" target="T1" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R1" target="T6" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="IA_Entrance" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">tour header 'Building: IA Building'</data>
+    </edge>
+    <edge source="IA_Entrance" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_Entrance containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_Entrance" target="OUISA_Coffee" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R6</data>
+      <data key="d25">OUISA_Coffee nextTo IA_Entrance</data>
+    </edge>
+    <edge source="OUISA_Coffee" target="IA_Entrance" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R2" target="IA_Tour" id="panoramaInTour">
+      <data key="d21">panoramaInTour</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R2" target="IA_Tour" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">R2 panoramaInTour IA_Tour</data>
+    </edge>
+    <edge source="R2" target="IA_ElevatorLobby" id="panoramaOf">
+      <data key="d21">panoramaOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R2" target="IA_FloorDirectory" id="depicts">
+      <data key="d21">depicts</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">the sign is visible in the panorama (not a tag)</data>
+    </edge>
+    <edge source="R2" target="R1" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">circular icon beside the glass door</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R2" target="R3" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">up arrow in front of the elevators</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="IA_ElevatorLobby" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">tour header 'Building: IA Building'</data>
+    </edge>
+    <edge source="IA_ElevatorLobby" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">IA_ElevatorLobby containedInPlace IA_Building</data>
+    </edge>
+    <edge source="R3" target="IA_Tour" id="panoramaInTour">
+      <data key="d21">panoramaInTour</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R3" target="IA_Tour" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">R3 panoramaInTour IA_Tour</data>
+    </edge>
+    <edge source="R3" target="Lab_Entrance" id="panoramaOf">
+      <data key="d21">panoramaOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R3" target="TWISC_NTUST" id="depicts">
+      <data key="d21">depicts</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">plaque in the panorama, not a tag; header: 'TWISC (Taiwan Information Security Center at NTUST)'</data>
+    </edge>
+    <edge source="R3" target="R2" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">circular icon next to the red cabinet</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R3" target="R4" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">up arrow at the lab front door</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R3" target="R5" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">up arrow at the side door</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R3" target="T2" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Lab_Entrance" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">tour header 'Building: IA Building'</data>
+    </edge>
+    <edge source="Lab_Entrance" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">Lab_Entrance containedInPlace IA_Building</data>
+    </edge>
+    <edge source="R4" target="IA_Tour" id="panoramaInTour">
+      <data key="d21">panoramaInTour</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R4" target="IA_Tour" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">R4 panoramaInTour IA_Tour</data>
+    </edge>
+    <edge source="R4" target="Lab_Office" id="panoramaOf">
+      <data key="d21">panoramaOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R4" target="R3" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">circular icon at the end of the corridor</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R4" target="R5" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">circular icon at the door by the boxes</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R4" target="T3" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Lab_Office" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">tour header 'Building: IA Building'</data>
+    </edge>
+    <edge source="Lab_Office" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">Lab_Office containedInPlace IA_Building</data>
+    </edge>
+    <edge source="R5" target="IA_Tour" id="panoramaInTour">
+      <data key="d21">panoramaInTour</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R5" target="IA_Tour" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">R5 panoramaInTour IA_Tour</data>
+    </edge>
+    <edge source="R5" target="Lab_MeetingRoom" id="panoramaOf">
+      <data key="d21">panoramaOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R5" target="R3" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">circular icon on the far wall</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R5" target="R4" id="leadsTo">
+      <data key="d21">leadsTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d27">up arrow near the mirror shelves</data>
+      <data key="d28">True</data>
+    </edge>
+    <edge source="R5" target="T4" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="R5" target="T5" id="hasTag">
+      <data key="d21">hasTag</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="Lab_MeetingRoom" target="IA_Building" id="containedInPlace">
+      <data key="d21">containedInPlace</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">tour header 'Building: IA Building'</data>
+    </edge>
+    <edge source="Lab_MeetingRoom" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R5</data>
+      <data key="d25">Lab_MeetingRoom containedInPlace IA_Building</data>
+    </edge>
+    <edge source="T1" target="IA_Entrance" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T1" target="R1" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R1 hasTag T1</data>
+    </edge>
+    <edge source="T2" target="Topic_CloudflareOutage" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T2" target="R3" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R3 hasTag T2</data>
+    </edge>
+    <edge source="Topic_CloudflareOutage" target="Topic_Cybersecurity" id="broader">
+      <data key="d21">broader</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'cybersecurity topic'</data>
+    </edge>
+    <edge source="T3" target="TACC" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T3" target="Web_tacc_index" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T3" target="R4" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R4 hasTag T3</data>
+    </edge>
+    <edge source="T4" target="Event_WeeklyLabMeeting" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T4" target="R5" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R5 hasTag T4</data>
+    </edge>
+    <edge source="T5" target="NTUST_ISP" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T5" target="R5" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R5 hasTag T5</data>
+    </edge>
+    <edge source="T6" target="BasketballCourt" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T6" target="VolleyballCourt" id="talksAbout">
+      <data key="d21">talksAbout</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+    </edge>
+    <edge source="T6" target="R1" id="tagIn">
+      <data key="d21">tagIn</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R2</data>
+      <data key="d25">R1 hasTag T6</data>
+    </edge>
+    <edge source="BasketballCourt" target="IA_Building" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'campus sports facilities next to the building'</data>
+    </edge>
+    <edge source="VolleyballCourt" target="IA_Building" id="nextTo">
+      <data key="d21">nextTo</data>
+      <data key="d22">tour.txt</data>
+      <data key="d23">extraction</data>
+      <data key="d26">'campus sports facilities next to the building'</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,19 @@
+# Triples refused by the ontology check (reasoner.check_triple, constraint C3)
+# count: 14
+(Academia_Sinica memberOf TACC)  source=tacc_about.txt  REASON: domain: Academia_Sinica ['Organization'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NTU memberOf TACC)  source=tacc_about.txt  REASON: domain: NTU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NTUST memberOf TACC)  source=tacc_about.txt  REASON: domain: NTUST ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NSYSU memberOf TACC)  source=tacc_about.txt  REASON: domain: NSYSU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NYCU memberOf TACC)  source=tacc_about.txt  REASON: domain: NYCU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NCHU memberOf TACC)  source=tacc_about.txt  REASON: domain: NCHU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NTUT memberOf TACC)  source=tacc_about.txt  REASON: domain: NTUT ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NCCU memberOf TACC)  source=tacc_about.txt  REASON: domain: NCCU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(NCKU memberOf TACC)  source=tacc_about.txt  REASON: domain: NCKU ['Organization', 'University'] is not one of ['Person']  -> fallback to 'memberInstitutionOf'
+(IA_10F_TeachersOffice locatedIn IA_10F)  source=floor_plan.csv  REASON: domain: IA_10F_TeachersOffice ['Place', 'Room'] is not one of ['Organization', 'Event']  -> fallback to 'containedInPlace'
+(IA_9F_TeachersOffice locatedIn IA_9F)  source=floor_plan.csv  REASON: domain: IA_9F_TeachersOffice ['Place', 'Room'] is not one of ['Organization', 'Event']  -> fallback to 'containedInPlace'
+(IA_5F_TeachersOffice locatedIn IA_5F)  source=floor_plan.csv  REASON: domain: IA_5F_TeachersOffice ['Place', 'Room'] is not one of ['Organization', 'Event']  -> fallback to 'containedInPlace'
+(IA_Cafeteria locatedIn IA_1F)  source=floor_plan.csv  REASON: domain: IA_Cafeteria ['Facility', 'Place'] is not one of ['Organization', 'Event']  -> fallback to 'containedInPlace'
+(IA_B1_TeachersOffice locatedIn IA_B1)  source=floor_plan.csv  REASON: domain: IA_B1_TeachersOffice ['Place', 'Room'] is not one of ['Organization', 'Event']  -> fallback to 'containedInPlace'
+
+# Whole-graph constraint check after inference (C1 disjoint, C2 cardinality, C3, C4)
+# violations: 0

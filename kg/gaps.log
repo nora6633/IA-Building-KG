@@ -1,0 +1,22 @@
+# What the sources do NOT say (therefore the KG does not say it either)
+[twisc_ntust_members.txt] P14 許絲晴: no department given (affiliated with TWISC@NTUST (no department given))
+[twisc_ntust_members.txt] No research interests, expertise, labs or projects are given for any member.
+[tacc_about.txt] 'Academia Sinica' is only typed Organization: the source gives no finer type.
+[tacc_about.txt] TACC Phase 2 dates are not given; no individual researchers or projects are named on the About page.
+[tacc_index.txt] Event '2026 DST-NSTC Cyber Security Bilateral Workshop with India': organizer not stated.
+[tacc_index.txt] Event '2026 Frontier AI Security Forum': organizer not stated.
+[tacc_index.txt] Event 'Taiwan-France Cybersecurity and AI Joint Research Workshop': organizer not stated.
+[tacc_index.txt] Event 'Taiwan-France cybersecurity workshop in Paris': organizer not stated.
+[tacc_index.txt] TACC services, individual projects and project leaders are not listed (empty on the page).
+[twisc_home.txt] Partner 'NTHU': only the abbreviation is given; the full name is in no source.
+[twisc_home.txt] TWISC page names no people and no course titles.
+[ntust_im_dept_home.txt] No faculty names, research areas or labs on the department home page.
+[floor_plan.csv] The sign does not say which units belong to NTUST, so no unit is linked to NTUST from the floor plan.
+[tour.txt] R3 Lab entrance: floor and owning organization are not stated.
+[tour.txt] R4 Lab (open office): floor and owning organization are not stated.
+[tour.txt] R5 Meeting room: floor and owning organization are not stated.
+[tour.txt] Zenith/floor of each panorama not checked for hidden hotspots.
+[tour.txt] T1 '了解更多' button target not opened.
+[tour.txt] T3 web tag opens a blank frame in the published tour.
+[tour.txt] T4 weekly lab meeting: which lab/organization holds it is not stated.
+[tour.txt] T6 item descriptions are small text and were not re-read.

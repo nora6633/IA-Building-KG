@@ -1,0 +1,21 @@
+SOURCE: https://www.tacc.tw/Index   (read 2026-12-14; this is an AI-extracted summary of the page, not a verbatim copy)
+
+TACC (臺灣資安科技研究中心), a research center under Taiwan's National Science and Technology Council (NSTC).
+Address: 106 Heping E. Rd., Sec. 2, Taipei 10622; phone (02) 2737-7992.
+Mission: deepen key frontier cybersecurity technologies, pursue top academic results, build an international cybersecurity research cooperation platform, make Taiwan a global benchmark.
+Sections: News (最新消息), About TACC, Teams (團隊介紹), International Cooperation (國際合作).
+
+Recent news (2026):
+- 2026-11-12: registration open for the 2026 DST-NSTC Cyber Security Bilateral Workshop with India
+- 2026-11-11: registration open for the 2026 Frontier AI Security Forum
+- 2026-10-27: Taiwan-France Cybersecurity and AI Joint Research Workshop, Nov 5-6, at Academia Sinica
+- 2026-04-09: Taiwan-France cybersecurity workshop in Paris (April 2026); TACC plans to attend the 2nd France-Taiwan Technology Conference
+
+Integrated project teams (整合型計畫團隊):
+- Academia Sinica, Research Center for IT Innovation: next-generation AI and post-quantum cryptography security; international cooperation
+- National Taiwan University, Cybersecurity Research Center: intelligent zero-trust architecture and secure chips
+- National Sun Yat-sen University, Information Security Research Center: digital identity and sovereignty; security-native, context-aware zero trust
+- NTUST, Dept. of Information Management: trustworthy zero-trust architecture for critical infrastructure
+- National Yang Ming Chiao Tung University, Dept. of Computer Science: multi-level ICT security hardening
+Also shown as team logos: NTUST Dept. of Information Management; NCKU Dept. of Electrical Engineering; NTUT Cybersecurity R&D Center.
+Gaps: services are not listed; the individual-projects table is empty; project-leader column is blank.

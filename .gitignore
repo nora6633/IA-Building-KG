@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# course material and the AI task prompt: kept locally, not published
+data/rubric.txt
+CLAUDE_CODE_PROMPT.md

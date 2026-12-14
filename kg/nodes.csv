@@ -1,0 +1,171 @@
+id,class,all_classes,name,nameZh,aliases,data_properties
+Academia_Sinica,Organization,Organization,Academia Sinica,,Academia Sinica,{}
+Academia_Sinica_Research_Center_for_IT_Innovation,ResearchCenter,Organization|ResearchCenter,"Research Center for IT Innovation, Academia Sinica",,"Academia_Sinica|Research Center for IT Innovation | Research Center for IT Innovation, Academia Sinica",{}
+Advanced_Membrane_Materials_Research_Center,ResearchCenter,Organization|ResearchCenter,Advanced Membrane Materials Research Center,尖端薄膜材料研究中心,Advanced Membrane Materials Research Center | 尖端薄膜材料研究中心,{}
+BasketballCourt,Facility,Facility|Place,Basketball court,,Basketball court,{}
+CIC,AdministrativeUnit,AdministrativeUnit|Organization,Computer and Information Center,電子計算機中心,Computer and Information Center | the Center | 電子計算機中心,{}
+Center_for_General_Education,AdministrativeUnit,AdministrativeUnit|Organization,Center for General Education,通識教育中心,Center for General Education | 通識教育中心,{}
+Center_for_IoT_Innovation_CITI,AdministrativeUnit,AdministrativeUnit|Organization,Center for IoT Innovation (CITI),物聯網創新中心,Center for IoT Innovation (CITI) | 物聯網創新中心,{}
+Center_for_Sustainability_Development_and_Institutional_Research,AdministrativeUnit,AdministrativeUnit|Organization,Center for Sustainability Development and Institutional Research,永續發展與校務研究中心,Center for Sustainability Development and Institutional Research | 永續發展與校務研究中心,{}
+DeptCSIE,Department,Department|Organization,Dept. of Computer Science and Information Engineering,資訊工程系,Department of Computer Science and Information Engineering | Dept. of Computer Science and Information Engineering | NTUST Dept. of Computer Science and Information Engineering | NTUST|Dept. of Computer Science and Information Engineering | 資訊工程系,{}
+DeptIM,Department,Department|Organization,Dept. of Information Management,資訊管理系,"Department of Information Management | Dept. of Information Management | NTUST Dept. of Information Management | NTUST, Dept. of Information Management | NTUST|Dept. of Information Management | 資訊管理系","{""phone"": ""02-27333141 ext. 7901"", ""address"": ""Management Building, 3rd floor, Room MA305, 43 Keelung Road, Section 4, Da'an District, Taipei.""}"
+Digital_Development_Research_Center,ResearchCenter,Organization|ResearchCenter,Digital Development Research Center,數位發展研究中心,Digital Development Research Center | 數位發展研究中心,{}
+EMI_Teaching_and_Learning_Center,AdministrativeUnit,AdministrativeUnit|Organization,EMI Teaching and Learning Center,EMI教學資源中心,EMI Teaching and Learning Center | EMI教學資源中心,{}
+Enterprise_Service_Center,AdministrativeUnit,AdministrativeUnit|Organization,Enterprise Service Center,企業服務中心,Enterprise Service Center | 企業服務中心,{}
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,AcademicEvent,AcademicEvent|Event,2026 DST-NSTC Cyber Security Bilateral Workshop with India,,2026 DST-NSTC Cyber Security Bilateral Workshop with India,"{""description"": ""TACC news of 2026-11-12: registration open for the 2026 DST-NSTC Cyber Security Bilateral Workshop with India""}"
+Event_2026_Frontier_AI_Security_Forum,AcademicEvent,AcademicEvent|Event,2026 Frontier AI Security Forum,,2026 Frontier AI Security Forum,"{""description"": ""TACC news of 2026-11-11: registration open for the 2026 Frontier AI Security Forum""}"
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,AcademicEvent,AcademicEvent|Event,Taiwan-France Cybersecurity and AI Joint Research Workshop,,Taiwan-France Cybersecurity and AI Joint Research Workshop,"{""description"": ""TACC news of 2026-10-27: Taiwan-France Cybersecurity and AI Joint Research Workshop, Nov 5-6, at Academia Sinica"", ""locationText"": ""Academia Sinica""}"
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,AcademicEvent,AcademicEvent|Event,Taiwan-France cybersecurity workshop in Paris,,Taiwan-France cybersecurity workshop in Paris,"{""description"": ""TACC news of 2026-04-09: Taiwan-France cybersecurity workshop in Paris (April 2026); TACC plans to attend the 2nd France-Taiwan Technology Conference"", ""locationText"": ""Paris""}"
+Event_WeeklyLabMeeting,Meeting,Event|Meeting,Weekly lab meeting,,Weekly lab meeting,"{""recurrence"": ""weekly on Wednesday""}"
+IA_10F,Floor,Floor|Place,IA Building 10F,,IA Building 10F,"{""floorNumber"": ""10F"", ""floorLevel"": 10}"
+IA_10F_TeachersOffice,Room,Place|Room,Teachers' Research Office (10F),教師研究室,Teachers' Research Office (10F),{}
+IA_11F,Floor,Floor|Place,IA Building 11F,,IA Building 11F,"{""floorNumber"": ""11F"", ""floorLevel"": 11}"
+IA_1F,Floor,Floor|Place,IA Building 1F,,IA Building 1F,"{""floorNumber"": ""1F"", ""floorLevel"": 1}"
+IA_2F,Floor,Floor|Place,IA Building 2F,,IA Building 2F,"{""floorNumber"": ""2F"", ""floorLevel"": 2}"
+IA_3F,Floor,Floor|Place,IA Building 3F,,IA Building 3F,"{""floorNumber"": ""3F"", ""floorLevel"": 3}"
+IA_4F,Floor,Floor|Place,IA Building 4F,,IA Building 4F,"{""floorNumber"": ""4F"", ""floorLevel"": 4}"
+IA_5F,Floor,Floor|Place,IA Building 5F,,IA Building 5F,"{""floorNumber"": ""5F"", ""floorLevel"": 5}"
+IA_5F_TeachersOffice,Room,Place|Room,Teachers' Research Office (5F),教師研究室,Teachers' Research Office (5F),{}
+IA_6F,Floor,Floor|Place,IA Building 6F,,IA Building 6F,"{""floorNumber"": ""6F"", ""floorLevel"": 6}"
+IA_7F,Floor,Floor|Place,IA Building 7F,,IA Building 7F,"{""floorNumber"": ""7F"", ""floorLevel"": 7}"
+IA_8F,Floor,Floor|Place,IA Building 8F,,IA Building 8F,"{""floorNumber"": ""8F"", ""floorLevel"": 8}"
+IA_9F,Floor,Floor|Place,IA Building 9F,,IA Building 9F,"{""floorNumber"": ""9F"", ""floorLevel"": 9}"
+IA_9F_TeachersOffice,Room,Place|Room,Teachers' Research Office (9F),教師研究室,Teachers' Research Office (9F),{}
+IA_B1,Floor,Floor|Place,IA Building B1,,IA Building B1,"{""floorNumber"": ""B1"", ""floorLevel"": -1}"
+IA_B1_TeachersOffice,Room,Place|Room,Teachers' Research Office (B1),教師研究室,Teachers' Research Office (B1),{}
+IA_Building,Building,Building|Place,IA Building,醫揚大樓,IA Building | IA Building (醫揚大樓) | 醫揚大樓 | 醫陽大樓,{}
+IA_Cafeteria,Facility,Facility|Place,IA Cafeteria,醫揚餐廳,IA Cafeteria | 醫揚餐廳,{}
+IA_ElevatorLobby,Place,Place,IA Building elevator lobby,電梯入口,IA Building elevator lobby | 電梯入口,{}
+IA_Entrance,Place,Place,IA Building entrance,醫陽大樓入口,IA Building entrance | 醫陽大樓入口,{}
+IA_FloorDirectory,Signage,Document|Signage,IA Building Floor Plan (floor directory sign),醫揚大樓 樓層總表,IA Building Floor Plan (floor directory sign) | floor directory | 樓層總表 | 醫揚大樓 樓層總表,{}
+IA_Tour,VRTour,VRTour,VR tour 'Final Project',,VR tour 'Final Project',"{""url"": ""https://livetour.istaging.com/9369e4ab-f11a-40d5-a7d4-9ddd2ae29cc9""}"
+IGS_NTUST_AI_GAME_Research_Center,ResearchCenter,Organization|ResearchCenter,IGS & NTUST AI GAME Research Center,鈊象臺科AI遊戲研發中心,IGS & NTUST AI GAME Research Center | 鈊象臺科AI遊戲研發中心,{}
+ISC,Committee,Committee|Organization,Information Security Committee,資訊安全委員會,Information Security Committee | 資訊安全委員會,{}
+ISP_Rule01,PolicyRule,Document|PolicyRule,ISP rule 1: committee reviews and manages,,ISP rule 1: committee reviews and manages,"{""ruleNumber"": 1, ""description"": ""committee reviews and manages""}"
+ISP_Rule02,PolicyRule,Document|PolicyRule,ISP rule 2: the Center supports technical controls,,ISP rule 2: the Center supports technical controls,"{""ruleNumber"": 2, ""description"": ""the Center supports technical controls""}"
+ISP_Rule03,PolicyRule,Document|PolicyRule,"ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act",,"ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act","{""ruleNumber"": 3, ""description"": ""comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act""}"
+ISP_Rule04,PolicyRule,Document|PolicyRule,ISP rule 4: appropriate use of resources,,ISP rule 4: appropriate use of resources,"{""ruleNumber"": 4, ""description"": ""appropriate use of resources""}"
+ISP_Rule05,PolicyRule,Document|PolicyRule,"ISP rule 5: outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work",,"ISP rule 5: outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work","{""ruleNumber"": 5, ""description"": ""outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work""}"
+ISP_Rule06,PolicyRule,Document|PolicyRule,ISP rule 6: role-based security training,,ISP rule 6: role-based security training,"{""ruleNumber"": 6, ""description"": ""role-based security training""}"
+ISP_Rule07,PolicyRule,Document|PolicyRule,ISP rule 7: careful handling of personal data,,ISP rule 7: careful handling of personal data,"{""ruleNumber"": 7, ""description"": ""careful handling of personal data""}"
+ISP_Rule08,PolicyRule,Document|PolicyRule,"ISP rule 8: licensed software, avoid unknown downloads",,"ISP rule 8: licensed software, avoid unknown downloads","{""ruleNumber"": 8, ""description"": ""licensed software, avoid unknown downloads""}"
+ISP_Rule09,PolicyRule,Document|PolicyRule,"ISP rule 9: set own password, never share",,"ISP rule 9: set own password, never share","{""ruleNumber"": 9, ""description"": ""set own password, never share""}"
+ISP_Rule10,PolicyRule,Document|PolicyRule,"ISP rule 10: antivirus, report unremovable viruses to the Center",,"ISP rule 10: antivirus, report unremovable viruses to the Center","{""ruleNumber"": 10, ""description"": ""antivirus, report unremovable viruses to the Center""}"
+ISP_Rule11,PolicyRule,Document|PolicyRule,ISP rule 11: incident reporting and response procedures,,ISP rule 11: incident reporting and response procedures,"{""ruleNumber"": 11, ""description"": ""incident reporting and response procedures""}"
+ISP_Rule12,PolicyRule,Document|PolicyRule,ISP rule 12: continuity plans for core systems tested at least yearly,,ISP rule 12: continuity plans for core systems tested at least yearly,"{""ruleNumber"": 12, ""description"": ""continuity plans for core systems tested at least yearly""}"
+ISP_Rule13,PolicyRule,Document|PolicyRule,"ISP rule 13: back up critical systems at least yearly, keep logs at least six months",,"ISP rule 13: back up critical systems at least yearly, keep logs at least six months","{""ruleNumber"": 13, ""description"": ""back up critical systems at least yearly, keep logs at least six months""}"
+ISP_Rule14,PolicyRule,Document|PolicyRule,ISP rule 14: violations handled under law or school discipline,,ISP rule 14: violations handled under law or school discipline,"{""ruleNumber"": 14, ""description"": ""violations handled under law or school discipline""}"
+Intellectual_Property_and_Technology_Transfer_Center,AdministrativeUnit,AdministrativeUnit|Organization,Intellectual Property and Technology Transfer Center,智財技轉中心,Intellectual Property and Technology Transfer Center | 智財技轉中心,{}
+Lab_Entrance,Room,Place|Room,Lab entrance,實驗室入口,Lab entrance | 實驗室入口,{}
+Lab_MeetingRoom,Room,Place|Room,Meeting room,會議室,Meeting room | 會議室,{}
+Lab_Office,Room,Place|Room,Lab (open office),實驗室,Lab (open office) | 實驗室,{}
+Law_Copyright_Act,Law,Document|Law,Copyright Act,,Copyright Act,{}
+Law_Cyber_Security_Management_Act,Law,Document|Law,Cyber Security Management Act,,Cyber Security Management Act,{}
+Law_Electronic_Signatures_Act,Law,Document|Law,Electronic Signatures Act,,Electronic Signatures Act,{}
+Law_Personal_Data_Protection_Act,Law,Document|Law,Personal Data Protection Act,,Personal Data Protection Act,{}
+MgmtBuilding,Building,Building|Place,Management Building,,Management Building,{}
+MgmtBuilding_3F,Floor,Floor|Place,Management Building 3F,,Management Building 3F,"{""floorNumber"": ""3F"", ""floorLevel"": 3}"
+NCCU,University,Organization|University,National Chengchi University,,National Chengchi University,{}
+NCHU,University,Organization|University,National Chung Hsing University,,National Chung Hsing University,{}
+NCKU,University,Organization|University,National Cheng Kung University,,National Cheng Kung University,{}
+NCKU_Dept_of_Electrical_Engineering,Department,Department|Organization,"Dept. of Electrical Engineering, National Cheng Kung University",,"Dept. of Electrical Engineering, National Cheng Kung University | NCKU Dept. of Electrical Engineering | NCKU|Dept. of Electrical Engineering",{}
+NSC,GovernmentAgency,GovernmentAgency|Organization,National Science Council,,National Science Council,{}
+NSTC,GovernmentAgency,GovernmentAgency|Organization,National Science and Technology Council,,National Science and Technology Council,{}
+NSYSU,University,Organization|University,National Sun Yat-sen University,,National Sun Yat-sen University,{}
+NSYSU_Information_Security_Research_Center,ResearchCenter,Organization|ResearchCenter,"Information Security Research Center, National Sun Yat-sen University",,"Information Security Research Center, National Sun Yat-sen University | NSYSU|Information Security Research Center",{}
+NTHU,University,Organization|University,NTHU,,,{}
+NTU,University,Organization|University,National Taiwan University,,National Taiwan University,{}
+NTUST,University,Organization|University,NTUST,,National Taiwan University of Science and Technology | Taiwan Tech | 國立臺灣科技大學 | 臺灣科大,{}
+NTUST_ISP,Policy,Document|Policy,NTUST Information Security Policy,國立臺灣科技大學資訊安全政策,Information Security Policy | NTUST Information Security Policy | NTUST 資訊安全政策 | 國立臺灣科技大學資訊安全政策 | 資訊安全政策,"{""url"": ""https://www.ntust.edu.tw/var/file/0/1000/img/3/231377521.pdf"", ""dateAdopted"": ""2011-04-08"", ""dateRevised"": ""2013-10-25; 2022-07-21"", ""pageCount"": 2}"
+NTUT,University,Organization|University,National Taipei University of Technology,,National Taipei University of Technology,{}
+NTUT_Cybersecurity_R_D_Center,ResearchCenter,Organization|ResearchCenter,"Cybersecurity R&D Center, National Taipei University of Technology",,"Cybersecurity R&D Center, National Taipei University of Technology | NTUT Cybersecurity R&D Center | NTUT|Cybersecurity R&D Center",{}
+NTU_Cybersecurity_Research_Center,ResearchCenter,Organization|ResearchCenter,"Cybersecurity Research Center, National Taiwan University",,"Cybersecurity Research Center, National Taiwan University | NTU|Cybersecurity Research Center",{}
+NYCU,University,Organization|University,National Yang Ming Chiao Tung University,,National Yang Ming Chiao Tung University,{}
+NYCU_Dept_of_Computer_Science,Department,Department|Organization,"Dept. of Computer Science, National Yang Ming Chiao Tung University",,"Dept. of Computer Science, National Yang Ming Chiao Tung University | NYCU|Dept. of Computer Science",{}
+OUISA_Coffee,Facility,Facility|Place,OUISA Coffee,,OUISA Coffee,{}
+Office_of_Bilingual_Education_Initiatives,AdministrativeUnit,AdministrativeUnit|Organization,Office of Bilingual Education Initiatives,雙語教育推動辦公室,Office of Bilingual Education Initiatives | 雙語教育推動辦公室,{}
+Office_of_Industry_Academia_Collaboration,AdministrativeUnit,AdministrativeUnit|Organization,Office of Industry-Academia Collaboration,產學營運處,Office of Industry-Academia Collaboration | 產學營運處,{}
+Onyx_Healthcare_Inc,Company,Company|Organization,Onyx Healthcare Inc.,醫揚科技股份有限公司,Onyx Healthcare Inc. | 醫揚科技股份有限公司,{}
+P01,FullProfessor,FullProfessor|Person|Professor,查士朝,查士朝,查士朝,"{""personId"": ""P01"", ""title"": ""Professor""}"
+P02,DistinguishedProfessor,DistinguishedProfessor|FullProfessor|Person|Professor,賴源正,賴源正,賴源正,"{""personId"": ""P02"", ""title"": ""Distinguished Professor""}"
+P03,FullProfessor,FullProfessor|Person|Professor,楊傳凱,楊傳凱,楊傳凱,"{""personId"": ""P03"", ""title"": ""Professor""}"
+P04,FullProfessor,FullProfessor|Person|Professor,鮑興國,鮑興國,鮑興國,"{""personId"": ""P04"", ""title"": ""Professor""}"
+P05,FullProfessor,FullProfessor|Person|Professor,羅乃維,羅乃維,羅乃維,"{""personId"": ""P05"", ""title"": ""Professor""}"
+P06,FullProfessor,FullProfessor|Person|Professor,鄧惟中,鄧惟中,鄧惟中,"{""personId"": ""P06"", ""title"": ""Professor""}"
+P07,FullProfessor,FullProfessor|Person|Professor,鄭欣明,鄭欣明,鄭欣明,"{""personId"": ""P07"", ""title"": ""Professor""}"
+P08,FullProfessor,FullProfessor|Person|Professor,劉馨勤,劉馨勤,劉馨勤,"{""personId"": ""P08"", ""title"": ""Professor""}"
+P09,AssociateProfessor,AssociateProfessor|Person|Professor,黃政嘉,黃政嘉,黃政嘉,"{""personId"": ""P09"", ""title"": ""Associate Professor""}"
+P10,AssistantProfessor,AssistantProfessor|Person|Professor,王紹睿,王紹睿,王紹睿,"{""personId"": ""P10"", ""title"": ""Assistant Professor""}"
+P11,AssociateProfessor,AssociateProfessor|Person|Professor,林俊叡,林俊叡,林俊叡,"{""personId"": ""P11"", ""title"": ""Associate Professor""}"
+P12,AssistantProfessor,AssistantProfessor|Person|Professor,蔡明憲,蔡明憲,蔡明憲,"{""personId"": ""P12"", ""title"": ""Assistant Professor""}"
+P13,AssistantProfessor,AssistantProfessor|Person|Professor,邱建樺,邱建樺,邱建樺,"{""personId"": ""P13"", ""title"": ""Assistant Professor""}"
+P14,Researcher,Person|Researcher,許絲晴,許絲晴,許絲晴,"{""personId"": ""P14"", ""title"": ""Full-time Researcher""}"
+Prog_Cybersecurity_Excellence_Industry_Development_Plan,FundingProgram,FundingProgram|Program,Cybersecurity Excellence Industry Development Plan,,Cybersecurity Excellence Industry Development Plan,{}
+Prog_IM_EMBA,AcademicProgram,AcademicProgram|Program,IM EMBA program,,IM EMBA program,{}
+Prog_IM_doctoral,AcademicProgram,AcademicProgram|Program,IM doctoral program,,IM doctoral program,{}
+Prog_IM_dual_degree_program,AcademicProgram,AcademicProgram|Program,IM dual-degree program,,IM dual-degree program,{}
+Prog_IM_information_security_certificate_program,AcademicProgram,AcademicProgram|Program,IM information security certificate program,資訊安全學程,IM information security certificate program | 資訊安全學程,{}
+Prog_IM_master_s,AcademicProgram,AcademicProgram|Program,IM master's program,,IM master's program,{}
+Prog_IM_undergraduate,AcademicProgram,AcademicProgram|Program,IM undergraduate program,,IM undergraduate program,{}
+Prog_IS_Talent,FundingProgram,FundingProgram|Program,Information security talent development program,,Information security talent development program,{}
+Prog_Sixth_National_Cybersecurity_Development_Program,FundingProgram,FundingProgram|Program,Sixth National Cybersecurity Development Program,,Sixth National Cybersecurity Development Program,{}
+Prog_Taiwan_Cybersecurity_Excellence,FundingProgram,FundingProgram|Program,Taiwan Cybersecurity Excellence,,Taiwan Cybersecurity Excellence,{}
+Project_TACC_1,Project,Project,Next-generation AI and post-quantum cryptography security; international cooperation,,Next-generation AI and post-quantum cryptography security; international cooperation,"{""description"": ""TACC integrated project team: Academia Sinica, Research Center for IT Innovation: next-generation AI and post-quantum cryptography security; international cooperation""}"
+Project_TACC_2,Project,Project,Intelligent zero-trust architecture and secure chips,,Intelligent zero-trust architecture and secure chips,"{""description"": ""TACC integrated project team: National Taiwan University, Cybersecurity Research Center: intelligent zero-trust architecture and secure chips""}"
+Project_TACC_3,Project,Project,"Digital identity and sovereignty; security-native, context-aware zero trust",,"Digital identity and sovereignty; security-native, context-aware zero trust","{""description"": ""TACC integrated project team: National Sun Yat-sen University, Information Security Research Center: digital identity and sovereignty; security-native, context-aware zero trust""}"
+Project_TACC_4,Project,Project,Trustworthy zero-trust architecture for critical infrastructure,,Trustworthy zero-trust architecture for critical infrastructure,"{""description"": ""TACC integrated project team: NTUST, Dept. of Information Management: trustworthy zero-trust architecture for critical infrastructure""}"
+Project_TACC_5,Project,Project,Multi-level ICT security hardening,,Multi-level ICT security hardening,"{""description"": ""TACC integrated project team: National Yang Ming Chiao Tung University, Dept. of Computer Science: multi-level ICT security hardening""}"
+Project_TWISC_Article_provenance_platform,Project,Project,Article provenance platform,文章履歷平台,Article provenance platform | 文章履歷平台,"{""description"": ""machine-learning project collecting data from mainstream digital media to help users judge the credibility of suspicious messages (links to ai4trustreader.org.tw)""}"
+Project_TWISC_Industrial_development,Project,Project,Industrial development,產業發展,Industrial development | 產業發展,"{""description"": ""listed, no details""}"
+Project_TWISC_Information_security_public_opinion_platform,Project,Project,Information security public opinion platform,資安輿情平台,Information security public opinion platform | 資安輿情平台,"{""description"": ""listed, no description""}"
+R1,VRPanorama,VRPanorama,R1 IA Building entrance,醫陽大樓入口,R1 IA Building entrance,"{""description"": ""Building entrance, plaza, outdoor courts, OUISA Coffee next to entrance"", ""verified"": true}"
+R2,VRPanorama,VRPanorama,R2 IA Building elevator lobby,電梯入口,R2 IA Building elevator lobby,"{""description"": ""Elevator lobby with floor directory (樓層總表)"", ""verified"": true}"
+R3,VRPanorama,VRPanorama,R3 Lab entrance,實驗室入口,R3 Lab entrance,"{""description"": ""Lab door with plaque (TWISC)"", ""verified"": true}"
+R4,VRPanorama,VRPanorama,R4 Lab (open office),實驗室,R4 Lab (open office),"{""description"": ""Open lab office with desks"", ""verified"": true}"
+R5,VRPanorama,VRPanorama,R5 Meeting room,會議室,R5 Meeting room,"{""description"": ""Meeting room with projector screen, gym equipment in the corner"", ""verified"": true}"
+Role_NTUST_President,Role,Role,President of NTUST,校長,President of NTUST | 校長,{}
+Room_MA305,Room,Place|Room,Room MA305,,Room MA305,{}
+T1,SingleTag,SingleTag|VRTag,T1 Single tag: 醫陽大樓入口,,T1 Single tag: 醫陽大樓入口,"{""tagType"": ""Single"", ""description"": ""the building entrance (category label: 校園建築), has a \""了解更多\"" button. Status: [VERIFIED] button target not opened"", ""verified"": true}"
+T2,VideoTag,VRTag|VideoTag,"T2 Video tag: news video about Cloudflare outage (embedded, plays inside scene)",,"T2 Video tag: news video about Cloudflare outage (embedded, plays inside scene)","{""tagType"": ""Video"", ""description"": ""cybersecurity topic. Status: [VERIFIED] seen as in-scene video"", ""verified"": true}"
+T3,WebTag,VRTag|WebTag,T3 Web tag: 臺灣資安科技研究中心網站,,T3 Web tag: 臺灣資安科技研究中心網站,"{""tagType"": ""Web"", ""description"": ""Taiwan Academic Cybersecurity Center website, https://www.tacc.tw/Index (embed mode). Status: [VERIFIED] the page shows a broken/blank frame when opened"", ""verified"": true}"
+T4,ImageTag,ImageTag|VRTag,T4 Image tag: 每周三會開實驗室例行會議,,T4 Image tag: 每周三會開實驗室例行會議,"{""tagType"": ""Image"", ""description"": ""weekly lab meeting, photo of members and projector. Status: [VERIFIED]"", ""verified"": true}"
+T5,PDFTag,PDFTag|VRTag,"T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",,"T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages","{""tagType"": ""PDF"", ""description"": ""NTUST information security policy. Status: [VERIFIED]"", ""verified"": true}"
+T6,MultiTag,MultiTag|VRTag,"T6 Multi tag: outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read)",,"T6 Multi tag: outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read)","{""tagType"": ""Multi"", ""description"": ""campus sports facilities next to the building. Status: [VERIFIED] tag icon beside the trees"", ""verified"": true}"
+TACC,ResearchCenter,Organization|ResearchCenter,Taiwan Academic Cybersecurity Center,臺灣資安科技研究中心,Taiwan Academic Cybersecurity Center | 臺灣資安科技研究中心,"{""foundedYear"": 2023, ""description"": ""Four-year NSTC program in two-year phases; Phase 1 2023-06-01 to 2025-05-31"", ""phone"": ""(02) 2737-7992"", ""address"": ""106 Sec. 2, Heping E. Rd., Taipei 10622""}"
+TWISC,ResearchCenter,Organization|ResearchCenter,Taiwan Information Security Center,,Taiwan Information Security Center,"{""description"": ""National information security research and teaching center"", ""foundedYear"": 2005, ""phone"": ""02 2782 2120"", ""address"": ""Information Technology Innovation Research Center, No. 128, Sec. 2, Academia Road, Nangang District, Taipei 11529""}"
+TWISC_NTUST,ResearchCenter,Organization|ResearchCenter,TWISC@NTUST,國立臺灣科技大學資通安全研究與教學中心,TWISC@NTUST | 國立臺灣科技大學資通安全研究與教學中心 | 資通安全研究與教學中心,{}
+Taiwan_Tech_Alumni_Association,Association,Association|Organization,Taiwan Tech Alumni Association,國立臺灣科技大學校友總會,Taiwan Tech Alumni Association | 國立臺灣科技大學校友總會,{}
+Taiwan_Tech_GLORIA,AdministrativeUnit,AdministrativeUnit|Organization,Taiwan Tech GLORIA,國際產學聯盟推動辦公室,Taiwan Tech GLORIA | 國際產學聯盟推動辦公室,{}
+Taiwan_Tech_Innovation_Incubator_TII,AdministrativeUnit,AdministrativeUnit|Organization,Taiwan Tech Innovation Incubator (TII),創新育成中心,Taiwan Tech Innovation Incubator (TII) | 創新育成中心,{}
+Topic_AISecurity,Topic,Topic,AI and security,,AI and security,{}
+Topic_AcceptableUse,Topic,Topic,Appropriate use of resources,,Appropriate use of resources,{}
+Topic_Antivirus,Topic,Topic,Antivirus / malware,,Antivirus / malware,{}
+Topic_Backup,Topic,Topic,Backup,,Backup,{}
+Topic_BusinessContinuity,Topic,Topic,Business continuity,,Business continuity,{}
+Topic_CloudflareOutage,Topic,Topic,Cloudflare outage,,Cloudflare outage,{}
+Topic_CriticalInfrastructure,Topic,Topic,Critical infrastructure,,Critical infrastructure,{}
+Topic_Cybersecurity,Topic,Topic,Cybersecurity,,Cybersecurity,{}
+Topic_DigitalIdentity,Topic,Topic,Digital identity and sovereignty,,Digital identity and sovereignty,{}
+Topic_ICTSecurityHardening,Topic,Topic,ICT security hardening,,ICT security hardening,{}
+Topic_IncidentResponse,Topic,Topic,Incident response,,Incident response,{}
+Topic_InformationCredibility,Topic,Topic,Information credibility,,Information credibility,{}
+Topic_LegalCompliance,Topic,Topic,Legal compliance,,Legal compliance,{}
+Topic_Outsourcing,Topic,Topic,Outsourcing security,,Outsourcing security,{}
+Topic_Passwords,Topic,Topic,Passwords,,Passwords,{}
+Topic_PersonalData,Topic,Topic,Personal data protection,,Personal data protection,{}
+Topic_PostQuantumCryptography,Topic,Topic,Post-quantum cryptography,,Post-quantum cryptography,{}
+Topic_SecureChips,Topic,Topic,Secure chips,,Secure chips,{}
+Topic_SecurityGovernance,Topic,Topic,Security governance,,Security governance,{}
+Topic_SecurityPublicOpinion,Topic,Topic,Security public opinion,,Security public opinion,{}
+Topic_SecurityTraining,Topic,Topic,Security training,,Security training,{}
+Topic_SoftwareLicensing,Topic,Topic,Licensed software,,Licensed software,{}
+Topic_TechnicalControls,Topic,Topic,Technical controls,,Technical controls,{}
+Topic_ViolationHandling,Topic,Topic,Handling of violations,,Handling of violations,{}
+Topic_ZeroTrust,Topic,Topic,Zero trust,,Zero trust,{}
+VolleyballCourt,Facility,Facility|Place,Volleyball court,,Volleyball court,{}
+Web_ntust_im_dept_home,Webpage,Document|Webpage,Dept. of Information Management home page,,Dept. of Information Management home page,"{""url"": ""https://www.cs.ntust.edu.tw/"", ""description"": ""NOTE: the URL says 'cs' but the content is the IM department""}"
+Web_tacc_about,Webpage,Document|Webpage,TACC About page,,TACC About page,"{""url"": ""https://www.tacc.tw/about""}"
+Web_tacc_index,Webpage,Document|Webpage,TACC home page,,TACC home page | 臺灣資安科技研究中心網站,"{""url"": ""https://www.tacc.tw/Index""}"
+Web_twisc_home,Webpage,Document|Webpage,TWISC home page,,TWISC home page,"{""url"": ""https://www.twisc.org/tw/""}"
+Web_twisc_ntust_members,Webpage,Document|Webpage,TWISC@NTUST members page,,TWISC@NTUST members page,"{""url"": ""https://twisc-official.prlab.io/關於中心/中心成員""}"
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,ResearchCenter,Organization|ResearchCenter,Wireless Communication and Electromagnetic Compatibility Research Center,無線通訊與電磁相容技術研發中心,Wireless Communication and Electromagnetic Compatibility Research Center | 無線通訊與電磁相容技術研發中心,{}

@@ -1,0 +1,1305 @@
+[
+ {
+  "id": "Q1",
+  "question": "Who directs TWISC@NTUST, and which department and university is the director affiliated with?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "twisc_ntust_members.txt#34",
+     "source": "twisc_ntust_members.txt",
+     "text": "- 林俊叡: Associate Professor, Dept. of Information Management, NTUST\n- 蔡明憲: Assistant Professor, Dept. of Information Management, NTUST\n- 邱建樺: Assistant Professor, Dept. of Information Management, NTUST\nFull-time Researcher (專任研究員)\n- 許絲晴: affiliated with TWISC@NTUST (no department given)\nSite sections mentioned (not member groups): 衍生計畫 (spin-off projects), 技術報告 (technical reports). No labs or projects are named for members.",
+     "score": 0.2196226990788654
+    },
+    {
+     "id": "twisc_ntust_members.txt#31",
+     "source": "twisc_ntust_members.txt",
+     "text": "SOURCE: https://twisc-official.prlab.io/關於中心/中心成員 - 國立臺灣科技大學資通安全研究與教學中心.html   (read 2026-12-14; AI-extracted summary, not verbatim)\nMembers of TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心). The page gives no research interests or expertise.\nCenter Director (中心主任)\n- 查士朝: Professor, Dept. of Information Management (資訊管理系), NTUST\nCenter Researchers (中心研究員)\n- 賴源正: Distinguished Professor, Dept. of Information Management, NTUST\n- 楊傳凱: Professor, Dept. of Information Management, NTUST",
+     "score": 0.13106060846969933
+    },
+    {
+     "id": "tacc_about.txt#15",
+     "source": "tacc_about.txt",
+     "text": "Academia Sinica; National Taiwan University; National Taiwan University of Science and Technology (NTUST);\nNational Sun Yat-sen University; National Yang Ming Chiao Tung University; National Chung Hsing University;\nNational Taipei University of Technology; National Chengchi University; National Cheng Kung University.",
+     "score": 0.08608565301961456
+    }
+   ],
+   "answer": "- 許絲晴: affiliated with TWISC@NTUST (no department given) [twisc_ntust_members.txt] ... Members of TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心). [twisc_ntust_members.txt] ... Center Director (中心主任) [twisc_ntust_members.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "TWISC_NTUST",
+      "TWISC@NTUST",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "Department",
+     "University"
+    ]
+   },
+   "relations": [
+    "affiliatedWith",
+    "directs",
+    "memberOf",
+    "subOrganizationOf"
+   ],
+   "pattern": "who-directs",
+   "subgraph": [
+    20,
+    45
+   ],
+   "paths": [
+    [
+     "TWISC@NTUST",
+     "<-directs-",
+     "查士朝",
+     "-memberOf->",
+     "Dept. of Information Management",
+     "-subOrganizationOf->",
+     "NTUST"
+    ],
+    [
+     "查士朝",
+     "-affiliatedWith->",
+     "NTUST",
+     "   (inferred by R3)"
+    ]
+   ],
+   "path_ids": [
+    [
+     "TWISC_NTUST",
+     "<-directs-",
+     "P01",
+     "-memberOf->",
+     "DeptIM",
+     "-subOrganizationOf->",
+     "NTUST"
+    ],
+    [
+     "P01",
+     "-affiliatedWith->",
+     "NTUST",
+     "   (inferred by R3)"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "P01",
+     "p": "directs",
+     "o": "TWISC_NTUST",
+     "s_name": "查士朝",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P01",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "查士朝",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "DeptIM",
+     "p": "subOrganizationOf",
+     "o": "NTUST",
+     "s_name": "Dept. of Information Management (資訊管理系)",
+     "o_name": "NTUST",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P01",
+     "p": "affiliatedWith",
+     "o": "NTUST",
+     "s_name": "查士朝",
+     "o_name": "NTUST",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R3"
+    }
+   ],
+   "answer": "查士朝 (Professor) directs TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心). Department: Dept. of Information Management (資訊管理系); university: NTUST (affiliatedWith is inferred by rule R3: memberOf + subOrganizationOf)."
+  }
+ },
+ {
+  "id": "Q2",
+  "question": "How many TWISC@NTUST members belong to the Department of Information Management, and how many to the Department of Computer Science and Information Engineering?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "twisc_ntust_members.txt#32",
+     "source": "twisc_ntust_members.txt",
+     "text": "- 楊傳凱: Professor, Dept. of Information Management, NTUST\n- 鮑興國: Professor, Dept. of Computer Science and Information Engineering (資訊工程系), NTUST\n- 羅乃維: Professor, Dept. of Information Management, NTUST\n- 鄧惟中: Professor, Dept. of Computer Science and Information Engineering, NTUST\n- 鄭欣明: Professor, Dept. of Computer Science and Information Engineering, NTUST",
+     "score": 0.44434023098505504
+    },
+    {
+     "id": "twisc_ntust_members.txt#33",
+     "source": "twisc_ntust_members.txt",
+     "text": "- 鄭欣明: Professor, Dept. of Computer Science and Information Engineering, NTUST\n- 劉馨勤: Professor, Dept. of Computer Science and Information Engineering, NTUST\n- 黃政嘉: Associate Professor, Dept. of Information Management, NTUST\n- 王紹睿: Assistant Professor, Dept. of Computer Science and Information Engineering, NTUST\n- 林俊叡: Associate Professor, Dept. of Information Management, NTUST",
+     "score": 0.42786382898162634
+    },
+    {
+     "id": "twisc_ntust_members.txt#34",
+     "source": "twisc_ntust_members.txt",
+     "text": "- 林俊叡: Associate Professor, Dept. of Information Management, NTUST\n- 蔡明憲: Assistant Professor, Dept. of Information Management, NTUST\n- 邱建樺: Assistant Professor, Dept. of Information Management, NTUST\nFull-time Researcher (專任研究員)\n- 許絲晴: affiliated with TWISC@NTUST (no department given)\nSite sections mentioned (not member groups): 衍生計畫 (spin-off projects), 技術報告 (technical reports). No labs or projects are named for members.",
+     "score": 0.21412783630514204
+    }
+   ],
+   "answer": "- 鄧惟中: Professor, Dept. of Computer Science and Information Engineering, NTUST [twisc_ntust_members.txt] ... - 鄭欣明: Professor, Dept. of Computer Science and Information Engineering, NTUST [twisc_ntust_members.txt] ... - 劉馨勤: Professor, Dept. of Computer Science and Information Engineering, NTUST [twisc_ntust_members.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "DeptCSIE",
+      "Department of Computer Science and Information Engineering",
+      "alias"
+     ],
+     [
+      "DeptIM",
+      "Department of Information Management",
+      "alias"
+     ],
+     [
+      "TWISC_NTUST",
+      "TWISC@NTUST",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "Department",
+     "Person"
+    ]
+   },
+   "relations": [
+    "affiliatedWith",
+    "hasMember",
+    "memberOf",
+    "subOrganizationOf"
+   ],
+   "pattern": "count-members",
+   "subgraph": [
+    20,
+    71
+   ],
+   "paths": [
+    [
+     "TWISC@NTUST",
+     "-hasMember->",
+     "5 Persons",
+     "-memberOf->",
+     "Dept. of Computer Science and Information Engineering"
+    ],
+    [
+     "TWISC@NTUST",
+     "-hasMember->",
+     "8 Persons",
+     "-memberOf->",
+     "Dept. of Information Management"
+    ]
+   ],
+   "path_ids": [
+    [
+     "TWISC_NTUST",
+     "-hasMember->",
+     "5 Persons",
+     "-memberOf->",
+     "DeptCSIE"
+    ],
+    [
+     "TWISC_NTUST",
+     "-hasMember->",
+     "8 Persons",
+     "-memberOf->",
+     "DeptIM"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P01",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "查士朝",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P01",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "查士朝",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P02",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "賴源正",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P02",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "賴源正",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P03",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "楊傳凱",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P03",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "楊傳凱",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P04",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "鮑興國",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P04",
+     "p": "memberOf",
+     "o": "DeptCSIE",
+     "s_name": "鮑興國",
+     "o_name": "Dept. of Computer Science and Information Engineering (資訊工程系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P05",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "羅乃維",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P05",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "羅乃維",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P06",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "鄧惟中",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P06",
+     "p": "memberOf",
+     "o": "DeptCSIE",
+     "s_name": "鄧惟中",
+     "o_name": "Dept. of Computer Science and Information Engineering (資訊工程系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P07",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "鄭欣明",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P07",
+     "p": "memberOf",
+     "o": "DeptCSIE",
+     "s_name": "鄭欣明",
+     "o_name": "Dept. of Computer Science and Information Engineering (資訊工程系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P08",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "劉馨勤",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P08",
+     "p": "memberOf",
+     "o": "DeptCSIE",
+     "s_name": "劉馨勤",
+     "o_name": "Dept. of Computer Science and Information Engineering (資訊工程系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P09",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "黃政嘉",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P09",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "黃政嘉",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P10",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "王紹睿",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P10",
+     "p": "memberOf",
+     "o": "DeptCSIE",
+     "s_name": "王紹睿",
+     "o_name": "Dept. of Computer Science and Information Engineering (資訊工程系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P11",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "林俊叡",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P11",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "林俊叡",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P12",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "蔡明憲",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P12",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "蔡明憲",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P13",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "邱建樺",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "P13",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "邱建樺",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TWISC_NTUST",
+     "p": "hasMember",
+     "o": "P14",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "許絲晴",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R2"
+    }
+   ],
+   "answer": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心) has 14 members (hasMember, inverse of memberOf, rule R2). Dept. of Computer Science and Information Engineering (資訊工程系): 5 (鮑興國, 鄧惟中, 鄭欣明, 劉馨勤, 王紹睿) Dept. of Information Management (資訊管理系): 8 (查士朝, 賴源正, 楊傳凱, 羅乃維, 黃政嘉, 林俊叡, 蔡明憲, 邱建樺) no department listed: 1 (許絲晴) By class (class hierarchy): AssistantProfessor 3, AssociateProfessor 2, DistinguishedProfessor 1, FullProfessor 7, Researcher 1"
+  }
+ },
+ {
+  "id": "Q3",
+  "question": "Which NTUST department is listed among the TACC integrated project teams, and how many TWISC@NTUST members belong to it?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "tacc_index.txt#22",
+     "source": "tacc_index.txt",
+     "text": "- 2026-04-09: Taiwan-France cybersecurity workshop in Paris (April 2026); TACC plans to attend the 2nd France-Taiwan Technology Conference\nIntegrated project teams (整合型計畫團隊):\n- Academia Sinica, Research Center for IT Innovation: next-generation AI and post-quantum cryptography security; international cooperation\n- National Taiwan University, Cybersecurity Research Center: intelligent zero-trust architecture and secure chips",
+     "score": 0.1779029371656175
+    },
+    {
+     "id": "twisc_ntust_members.txt#34",
+     "source": "twisc_ntust_members.txt",
+     "text": "- 林俊叡: Associate Professor, Dept. of Information Management, NTUST\n- 蔡明憲: Assistant Professor, Dept. of Information Management, NTUST\n- 邱建樺: Assistant Professor, Dept. of Information Management, NTUST\nFull-time Researcher (專任研究員)\n- 許絲晴: affiliated with TWISC@NTUST (no department given)\nSite sections mentioned (not member groups): 衍生計畫 (spin-off projects), 技術報告 (technical reports). No labs or projects are named for members.",
+     "score": 0.16745774441770248
+    },
+    {
+     "id": "twisc_ntust_members.txt#31",
+     "source": "twisc_ntust_members.txt",
+     "text": "SOURCE: https://twisc-official.prlab.io/關於中心/中心成員 - 國立臺灣科技大學資通安全研究與教學中心.html   (read 2026-12-14; AI-extracted summary, not verbatim)\nMembers of TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心). The page gives no research interests or expertise.\nCenter Director (中心主任)\n- 查士朝: Professor, Dept. of Information Management (資訊管理系), NTUST\nCenter Researchers (中心研究員)\n- 賴源正: Distinguished Professor, Dept. of Information Management, NTUST\n- 楊傳凱: Professor, Dept. of Information Management, NTUST",
+     "score": 0.09859681110138653
+    }
+   ],
+   "answer": "Integrated project teams (整合型計畫團隊): [tacc_index.txt] ... - 許絲晴: affiliated with TWISC@NTUST (no department given) [twisc_ntust_members.txt] ... Members of TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心). [twisc_ntust_members.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "TWISC_NTUST",
+      "TWISC@NTUST",
+      "alias"
+     ],
+     [
+      "NTUST",
+      "NTUST",
+      "alias"
+     ],
+     [
+      "TACC",
+      "TACC",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "Department",
+     "Person",
+     "Project"
+    ]
+   },
+   "relations": [
+    "affiliatedWith",
+    "conductedBy",
+    "fundedBy",
+    "hasMember",
+    "memberOf",
+    "subOrganizationOf"
+   ],
+   "pattern": "project-chain",
+   "subgraph": [
+    35,
+    86
+   ],
+   "paths": [
+    [
+     "Taiwan Academic Cybersecurity Center",
+     "<-fundedBy-",
+     "Trustworthy zero-trust architecture for critical infrastructure",
+     "-conductedBy->",
+     "Dept. of Information Management",
+     "<-memberOf-",
+     "8 Persons",
+     "-memberOf->",
+     "TWISC@NTUST"
+    ]
+   ],
+   "path_ids": [
+    [
+     "TACC",
+     "<-fundedBy-",
+     "Project_TACC_4",
+     "-conductedBy->",
+     "DeptIM",
+     "<-memberOf-",
+     "8 Persons",
+     "-memberOf->",
+     "TWISC_NTUST"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "Project_TACC_4",
+     "p": "fundedBy",
+     "o": "TACC",
+     "s_name": "Trustworthy zero-trust architecture for critical infrastructure",
+     "o_name": "Taiwan Academic Cybersecurity Center (臺灣資安科技研究中心)",
+     "source": "tacc_index.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "Project_TACC_4",
+     "p": "conductedBy",
+     "o": "DeptIM",
+     "s_name": "Trustworthy zero-trust architecture for critical infrastructure",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "tacc_index.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "DeptIM",
+     "p": "subOrganizationOf",
+     "o": "NTUST",
+     "s_name": "Dept. of Information Management (資訊管理系)",
+     "o_name": "NTUST",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P01",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "查士朝",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P01",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "查士朝",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "inferred",
+     "rule": "R5"
+    },
+    {
+     "s": "P02",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "賴源正",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P02",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "賴源正",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P03",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "楊傳凱",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P03",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "楊傳凱",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P05",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "羅乃維",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P05",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "羅乃維",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P09",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "黃政嘉",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P09",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "黃政嘉",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P11",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "林俊叡",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P11",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "林俊叡",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P12",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "蔡明憲",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P12",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "蔡明憲",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P13",
+     "p": "memberOf",
+     "o": "DeptIM",
+     "s_name": "邱建樺",
+     "o_name": "Dept. of Information Management (資訊管理系)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "P13",
+     "p": "memberOf",
+     "o": "TWISC_NTUST",
+     "s_name": "邱建樺",
+     "o_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "source": "twisc_ntust_members.txt",
+     "method": "extraction",
+     "rule": ""
+    }
+   ],
+   "answer": "Dept. of Information Management (資訊管理系) runs the Taiwan Academic Cybersecurity Center (臺灣資安科技研究中心) project 'Trustworthy zero-trust architecture for critical infrastructure'. 8 TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心) members belong to it: 查士朝, 賴源正, 楊傳凱, 羅乃維, 黃政嘉, 林俊叡, 蔡明憲, 邱建樺. Note: 'fundedBy' is a rule-based link (the sources list the project as a TACC integrated project but do not name the funder directly)."
+  }
+ },
+ {
+  "id": "Q4",
+  "question": "In the NTUST Information Security Policy, which unit supports technical controls and backups, and who approves the policy?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "ntust_information_security_policy.txt#8",
+     "source": "ntust_information_security_policy.txt",
+     "text": "Roles/units: Information Security Committee (資訊安全委員會) reviews the policy and runs the security management system; Computer and Information Center (電子計算機中心) handles technical controls, incident support, continuity plans, backups; President (校長) approves the policy after committee review.",
+     "score": 0.3366434684818471
+    },
+    {
+     "id": "tour.txt#56",
+     "source": "tour.txt",
+     "text": "# NTUST information security policy, TWISC lab, weekly lab meeting, IA Building entrance",
+     "score": 0.2350026836151803
+    },
+    {
+     "id": "tour.txt#53",
+     "source": "tour.txt",
+     "text": "T4 | R5 | Image | 每周三會開實驗室例行會議 | weekly lab meeting, photo of members and projector | [VERIFIED]\nT5 | R5 | PDF | NTUST 資訊安全政策 (Information Security Policy), 2 pages | NTUST information security policy | [VERIFIED]",
+     "score": 0.22608163154120098
+    }
+   ],
+   "answer": "Computer and Information Center (電子計算機中心) handles technical controls, incident support, continuity plans, backups; [ntust_information_security_policy.txt] ... President (校長) approves the policy after committee review. [ntust_information_security_policy.txt] ... T5 | R5 | PDF | NTUST 資訊安全政策 (Information Security Policy), 2 pages | NTUST information security policy | [VERIFIED] [tour.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "NTUST_ISP",
+      "NTUST Information Security Policy",
+      "alias"
+     ],
+     [
+      "Topic_TechnicalControls",
+      "technical controls",
+      "alias"
+     ],
+     [
+      "Topic_Backup",
+      "backups",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "Organization",
+     "Policy"
+    ]
+   },
+   "relations": [
+    "approves",
+    "hasTopic",
+    "responsibleFor",
+    "reviews",
+    "ruleOf"
+   ],
+   "pattern": "policy-roles",
+   "subgraph": [
+    39,
+    44
+   ],
+   "paths": [
+    [
+     "Technical controls",
+     "<-hasTopic-",
+     "ISP rule 2: the Center supports technical controls",
+     "-ruleOf->",
+     "NTUST Information Security Policy",
+     "  and  ",
+     "Computer and Information Center",
+     "-responsibleFor->",
+     "ISP rule 2: the Center supports technical controls"
+    ],
+    [
+     "Backup",
+     "<-hasTopic-",
+     "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "-ruleOf->",
+     "NTUST Information Security Policy",
+     "  and  ",
+     "Computer and Information Center",
+     "-responsibleFor->",
+     "ISP rule 13: back up critical systems at least yearly, keep logs at least six months"
+    ],
+    [
+     "President of NTUST",
+     "-approves->",
+     "NTUST Information Security Policy"
+    ]
+   ],
+   "path_ids": [
+    [
+     "Topic_TechnicalControls",
+     "<-hasTopic-",
+     "ISP_Rule02",
+     "-ruleOf->",
+     "NTUST_ISP",
+     "  and  ",
+     "CIC",
+     "-responsibleFor->",
+     "ISP_Rule02"
+    ],
+    [
+     "Topic_Backup",
+     "<-hasTopic-",
+     "ISP_Rule13",
+     "-ruleOf->",
+     "NTUST_ISP",
+     "  and  ",
+     "CIC",
+     "-responsibleFor->",
+     "ISP_Rule13"
+    ],
+    [
+     "Role_NTUST_President",
+     "-approves->",
+     "NTUST_ISP"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "ISP_Rule02",
+     "p": "ruleOf",
+     "o": "NTUST_ISP",
+     "s_name": "ISP rule 2: the Center supports technical controls",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "ntust_information_security_policy.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "ISP_Rule02",
+     "p": "hasTopic",
+     "o": "Topic_TechnicalControls",
+     "s_name": "ISP rule 2: the Center supports technical controls",
+     "o_name": "Technical controls",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "CIC",
+     "p": "responsibleFor",
+     "o": "ISP_Rule02",
+     "s_name": "Computer and Information Center (電子計算機中心)",
+     "o_name": "ISP rule 2: the Center supports technical controls",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "ISP_Rule13",
+     "p": "ruleOf",
+     "o": "NTUST_ISP",
+     "s_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "ntust_information_security_policy.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "ISP_Rule13",
+     "p": "hasTopic",
+     "o": "Topic_Backup",
+     "s_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "o_name": "Backup",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "CIC",
+     "p": "responsibleFor",
+     "o": "ISP_Rule13",
+     "s_name": "Computer and Information Center (電子計算機中心)",
+     "o_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "Role_NTUST_President",
+     "p": "approves",
+     "o": "NTUST_ISP",
+     "s_name": "President of NTUST (校長)",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "ntust_information_security_policy.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "ISC",
+     "p": "reviews",
+     "o": "NTUST_ISP",
+     "s_name": "Information Security Committee (資訊安全委員會)",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "ntust_information_security_policy.txt",
+     "method": "extraction",
+     "rule": ""
+    }
+   ],
+   "answer": "Rule 2 ('the Center supports technical controls', topic Technical controls) -> responsible unit: Computer and Information Center (電子計算機中心). Rule 13 ('back up critical systems at least yearly, keep logs at least six months', topic Backup) -> responsible unit: Computer and Information Center (電子計算機中心). President of NTUST (校長) approves NTUST Information Security Policy (國立臺灣科技大學資訊安全政策). Information Security Committee (資訊安全委員會) reviews it first. Note: unit -> rule-number links are a MANUAL MAPPING (method=rule)."
+  }
+ },
+ {
+  "id": "Q5",
+  "question": "Which VR tour room has a tag for the document that assigns backups to a university unit, and how many clicks from the entrance does it take to reach it?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "tour.txt#42",
+     "source": "tour.txt",
+     "text": "# VR TOUR LIST - \"Final Project\"\n# Read from the published tour on 2026-12-14. Items marked [VERIFIED] were opened/clicked;\n# items marked [TO CHECK] were seen as icons but not confirmed. Please confirm with the tour author.\n# Building: IA Building (醫陽大樓), NTUST. Lab on the plaque in R3: TWISC (Taiwan Information Security Center at NTUST)",
+     "score": 0.15379263348428532
+    },
+    {
+     "id": "ntust_information_security_policy.txt#4",
+     "source": "ntust_information_security_policy.txt",
+     "text": "SOURCE: https://www.ntust.edu.tw/var/file/0/1000/img/3/231377521.pdf   (read 2026-12-14; AI-extracted summary, not verbatim)\nThis is the PDF that matches the PDF tag in the VR tour (NTUST Information Security Policy, 國立臺灣科技大學資訊安全政策).\nHistory: adopted by the Information Security Committee 2011-04-08; revised 2013-10-25 and 2022-07-21.\nStructure: 壹 Purpose; 貳 Security principles (14 numbered rules + goals and scope); 參 Review and promotion; 肆 Promulgation and amendment.",
+     "score": 0.12028842128156424
+    },
+    {
+     "id": "tour.txt#49",
+     "source": "tour.txt",
+     "text": "# tag id | room | type | title | what it talks about | content\nT1 | R1 | Single | 醫陽大樓入口 | the building entrance (category label: 校園建築), has a \"了解更多\" button | [VERIFIED] button target not opened",
+     "score": 0.11727194229792066
+    }
+   ],
+   "answer": "# VR TOUR LIST - \"Final Project\" [tour.txt] ... This is the PDF that matches the PDF tag in the VR tour (NTUST Information Security Policy, 國立臺灣科技大學資訊安全政策). [ntust_information_security_policy.txt] ... # tag id | room | type | title | what it talks about | content [tour.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "Topic_Backup",
+      "backups",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "University",
+     "Organization",
+     "VRPanorama",
+     "VRTag",
+     "Document"
+    ]
+   },
+   "relations": [
+    "affiliatedWith",
+    "depicts",
+    "hasTag",
+    "hasTopic",
+    "leadsTo",
+    "memberOf",
+    "panoramaOf",
+    "responsibleFor",
+    "ruleOf",
+    "subOrganizationOf",
+    "tagIn",
+    "talksAbout"
+   ],
+   "pattern": "tour-path",
+   "subgraph": [
+    50,
+    56
+   ],
+   "paths": [
+    [
+     "Backup",
+     "<-hasTopic-",
+     "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "-ruleOf->",
+     "NTUST Information Security Policy",
+     "  and  ",
+     "Computer and Information Center",
+     "-responsibleFor->",
+     "ISP rule 13: back up critical systems at least yearly, keep logs at least six months"
+    ],
+    [
+     "R5 Meeting room",
+     "-hasTag->",
+     "T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",
+     "-talksAbout->",
+     "NTUST Information Security Policy"
+    ],
+    [
+     "R1 IA Building entrance",
+     "-leadsTo->",
+     "R2 IA Building elevator lobby",
+     "-leadsTo->",
+     "R3 Lab entrance",
+     "-leadsTo->",
+     "R5 Meeting room"
+    ]
+   ],
+   "path_ids": [
+    [
+     "Topic_Backup",
+     "<-hasTopic-",
+     "ISP_Rule13",
+     "-ruleOf->",
+     "NTUST_ISP",
+     "  and  ",
+     "CIC",
+     "-responsibleFor->",
+     "ISP_Rule13"
+    ],
+    [
+     "R5",
+     "-hasTag->",
+     "T5",
+     "-talksAbout->",
+     "NTUST_ISP"
+    ],
+    [
+     "R1",
+     "-leadsTo->",
+     "R2",
+     "-leadsTo->",
+     "R3",
+     "-leadsTo->",
+     "R5"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "ISP_Rule13",
+     "p": "hasTopic",
+     "o": "Topic_Backup",
+     "s_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "o_name": "Backup",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "ISP_Rule13",
+     "p": "ruleOf",
+     "o": "NTUST_ISP",
+     "s_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "ntust_information_security_policy.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "CIC",
+     "p": "responsibleFor",
+     "o": "ISP_Rule13",
+     "s_name": "Computer and Information Center (電子計算機中心)",
+     "o_name": "ISP rule 13: back up critical systems at least yearly, keep logs at least six months",
+     "source": "ntust_information_security_policy.txt",
+     "method": "rule",
+     "rule": ""
+    },
+    {
+     "s": "T5",
+     "p": "talksAbout",
+     "o": "NTUST_ISP",
+     "s_name": "T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",
+     "o_name": "NTUST Information Security Policy (國立臺灣科技大學資訊安全政策)",
+     "source": "tour.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "T5",
+     "p": "tagIn",
+     "o": "R5",
+     "s_name": "T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",
+     "o_name": "R5 Meeting room (會議室)",
+     "source": "tour.txt",
+     "method": "inferred",
+     "rule": "R2"
+    },
+    {
+     "s": "R1",
+     "p": "leadsTo",
+     "o": "R2",
+     "s_name": "R1 IA Building entrance (醫陽大樓入口)",
+     "o_name": "R2 IA Building elevator lobby (電梯入口)",
+     "source": "tour.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "R2",
+     "p": "leadsTo",
+     "o": "R3",
+     "s_name": "R2 IA Building elevator lobby (電梯入口)",
+     "o_name": "R3 Lab entrance (實驗室入口)",
+     "source": "tour.txt",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "R3",
+     "p": "leadsTo",
+     "o": "R5",
+     "s_name": "R3 Lab entrance (實驗室入口)",
+     "o_name": "R5 Meeting room (會議室)",
+     "source": "tour.txt",
+     "method": "extraction",
+     "rule": ""
+    }
+   ],
+   "answer": "R5 Meeting room (會議室) shows NTUST Information Security Policy (國立臺灣科技大學資訊安全政策) through tag T5 (PDF). From the entrance panorama R1 it takes 3 clicks: R1 -> R2 -> R3 -> R5."
+  }
+ },
+ {
+  "id": "Spare",
+  "question": "On which floor is TWISC@NTUST, and which other cybersecurity unit shares that floor?",
+  "text_rag": {
+   "method": "Traditional RAG (TF-IDF)",
+   "evidence": [
+    {
+     "id": "floor_plan_NOTE.txt#41",
+     "source": "floor_plan_NOTE.txt",
+     "text": "Floor grouping follows the blue floor bars on the sign; please double-check against the photo.",
+     "score": 0.2052344037688728
+    },
+    {
+     "id": "floor_plan_NOTE.txt#40",
+     "source": "floor_plan_NOTE.txt",
+     "text": "Transcribed by hand from floor_plan.jpg (IA Building floor directory, \"醫揚大樓 樓層總表\").\nFloor grouping follows the blue floor bars on the sign; please double-check against the photo.",
+     "score": 0.17229237551804694
+    },
+    {
+     "id": "tour.txt#43",
+     "source": "tour.txt",
+     "text": "# Building: IA Building (醫陽大樓), NTUST. Lab on the plaque in R3: TWISC (Taiwan Information Security Center at NTUST)\n## ROOMS (one per panorama, in tour order)\nR1 | 醫陽大樓入口 | Building entrance, plaza, outdoor courts, OUISA Coffee next to entrance\nR2 | 電梯入口 | Elevator lobby with floor directory (樓層總表)\nR3 | 實驗室入口 | Lab door with plaque (TWISC)",
+     "score": 0.1330905139075308
+    }
+   ],
+   "answer": "Floor grouping follows the blue floor bars on the sign; [floor_plan_NOTE.txt] ... Lab on the plaque in R3: TWISC (Taiwan Information Security Center at NTUST) [tour.txt] ... R2 | 電梯入口 | Elevator lobby with floor directory (樓層總表) [tour.txt]"
+  },
+  "graphrag": {
+   "method": "GraphRAG (ontology-guided KG)",
+   "linking": {
+    "entities": [
+     [
+      "Topic_Cybersecurity",
+      "cybersecurity",
+      "alias"
+     ],
+     [
+      "TWISC_NTUST",
+      "TWISC@NTUST",
+      "alias"
+     ]
+    ],
+    "classes": [
+     "Organization",
+     "Floor"
+    ]
+   },
+   "relations": [
+    "containedInPlace",
+    "locatedIn",
+    "responsibleFor"
+   ],
+   "pattern": "floor",
+   "subgraph": [
+    42,
+    64
+   ],
+   "paths": [
+    [
+     "TWISC@NTUST",
+     "-locatedIn->",
+     "IA Building 2F",
+     "<-locatedIn-",
+     "Taiwan Academic Cybersecurity Center"
+    ]
+   ],
+   "path_ids": [
+    [
+     "TWISC_NTUST",
+     "-locatedIn->",
+     "IA_2F",
+     "<-locatedIn-",
+     "TACC"
+    ]
+   ],
+   "evidence": [
+    {
+     "s": "TWISC_NTUST",
+     "p": "locatedIn",
+     "o": "IA_2F",
+     "s_name": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心)",
+     "o_name": "IA Building 2F",
+     "source": "floor_plan.csv",
+     "method": "extraction",
+     "rule": ""
+    },
+    {
+     "s": "TACC",
+     "p": "locatedIn",
+     "o": "IA_2F",
+     "s_name": "Taiwan Academic Cybersecurity Center (臺灣資安科技研究中心)",
+     "o_name": "IA Building 2F",
+     "source": "floor_plan.csv",
+     "method": "extraction",
+     "rule": ""
+    }
+   ],
+   "answer": "TWISC@NTUST (國立臺灣科技大學資通安全研究與教學中心) is on IA Building 2F; also on that floor: Taiwan Academic Cybersecurity Center (臺灣資安科技研究中心)."
+  }
+ }
+]

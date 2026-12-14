@@ -1,0 +1,171 @@
+node,class,name,degree,degree_centrality,betweenness,vr_to_org_bridge_share,community
+TACC,ResearchCenter,Taiwan Academic Cybersecurity Center,23,0.1361,0.4352,0.2856,1
+IA_FloorDirectory,Signage,IA Building Floor Plan (floor directory sign),25,0.1479,0.3318,0.4186,0
+NTUST_ISP,Policy,NTUST Information Security Policy,18,0.1065,0.2874,0.0641,2
+NTUST,University,NTUST,7,0.0414,0.2845,0.0655,2
+TWISC_NTUST,ResearchCenter,TWISC@NTUST,19,0.1124,0.2044,0.4015,3
+DeptIM,Department,Dept. of Information Management,19,0.1124,0.1662,0.0213,3
+IA_Building,Building,IA Building,20,0.1183,0.1545,0.1428,0
+TWISC,ResearchCenter,Taiwan Information Security Center,12,0.0710,0.1158,0.0762,1
+ISP_Rule03,PolicyRule,"ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act",8,0.0473,0.0805,0.0000,6
+Web_tacc_index,Webpage,TACC home page,9,0.0533,0.0733,0.0449,5
+R5,VRPanorama,R5 Meeting room,6,0.0355,0.0681,,4
+IA_2F,Floor,IA Building 2F,3,0.0178,0.0595,0.0432,0
+R3,VRPanorama,R3 Lab entrance,7,0.0414,0.0556,,4
+T5,PDFTag,"T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",2,0.0118,0.0465,,4
+CIC,AdministrativeUnit,Computer and Information Center,6,0.0355,0.0396,0.0000,2
+Project_TACC_4,Project,Trustworthy zero-trust architecture for critical infrastructure,4,0.0237,0.0298,0.0003,1
+Topic_Cybersecurity,Topic,Cybersecurity,5,0.0296,0.0294,0.0000,5
+Project_TACC_1,Project,Next-generation AI and post-quantum cryptography security; international cooperation,4,0.0237,0.0258,0.0091,5
+Project_TWISC_Information_security_public_opinion_platform,Project,Information security public opinion platform,3,0.0178,0.0257,0.0000,1
+R2,VRPanorama,R2 IA Building elevator lobby,5,0.0296,0.0245,,4
+Room_MA305,Room,Room MA305,2,0.0118,0.0235,0.0000,3
+R4,VRPanorama,R4 Lab (open office),5,0.0296,0.0198,,4
+Project_TACC_2,Project,Intelligent zero-trust architecture and secure chips,4,0.0237,0.0195,0.0069,1
+Project_TACC_3,Project,"Digital identity and sovereignty; security-native, context-aware zero trust",4,0.0237,0.0195,0.0069,1
+DeptCSIE,Department,Dept. of Computer Science and Information Engineering,6,0.0355,0.0190,0.0072,3
+T3,WebTag,T3 Web tag: 臺灣資安科技研究中心網站,3,0.0178,0.0185,,4
+IA_Entrance,Place,IA Building entrance,4,0.0237,0.0182,0.0472,4
+Project_TACC_5,Project,Multi-level ICT security hardening,3,0.0178,0.0164,0.0069,1
+IA_Tour,VRTour,VR tour 'Final Project',5,0.0296,0.0154,,4
+Lab_MeetingRoom,Room,Meeting room,2,0.0118,0.0148,0.0279,4
+R1,VRPanorama,R1 IA Building entrance,5,0.0296,0.0141,,4
+NYCU,University,National Yang Ming Chiao Tung University,3,0.0178,0.0137,0.0122,1
+NTU,University,National Taiwan University,3,0.0178,0.0136,0.0122,1
+NSYSU,University,National Sun Yat-sen University,3,0.0178,0.0136,0.0122,1
+ISP_Rule02,PolicyRule,ISP rule 2: the Center supports technical controls,3,0.0178,0.0122,0.0011,2
+ISP_Rule10,PolicyRule,"ISP rule 10: antivirus, report unremovable viruses to the Center",3,0.0178,0.0122,0.0011,2
+ISP_Rule11,PolicyRule,ISP rule 11: incident reporting and response procedures,3,0.0178,0.0122,0.0011,2
+ISP_Rule12,PolicyRule,ISP rule 12: continuity plans for core systems tested at least yearly,3,0.0178,0.0122,0.0011,2
+ISP_Rule13,PolicyRule,"ISP rule 13: back up critical systems at least yearly, keep logs at least six months",3,0.0178,0.0122,0.0011,2
+Prog_IS_Talent,FundingProgram,Information security talent development program,2,0.0118,0.0118,0.0182,1
+Project_TWISC_Article_provenance_platform,Project,Article provenance platform,2,0.0118,0.0118,0.0000,1
+MgmtBuilding_3F,Floor,Management Building 3F,2,0.0118,0.0118,0.0000,3
+ISP_Rule01,PolicyRule,ISP rule 1: committee reviews and manages,3,0.0178,0.0118,0.0000,2
+ISP_Rule04,PolicyRule,ISP rule 4: appropriate use of resources,2,0.0118,0.0118,0.0000,2
+ISP_Rule05,PolicyRule,"ISP rule 5: outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work",2,0.0118,0.0118,0.0000,2
+ISP_Rule06,PolicyRule,ISP rule 6: role-based security training,2,0.0118,0.0118,0.0000,2
+ISP_Rule08,PolicyRule,"ISP rule 8: licensed software, avoid unknown downloads",2,0.0118,0.0118,0.0000,2
+ISP_Rule09,PolicyRule,"ISP rule 9: set own password, never share",2,0.0118,0.0118,0.0000,2
+ISP_Rule14,PolicyRule,ISP rule 14: violations handled under law or school discipline,2,0.0118,0.0118,0.0000,2
+T2,VideoTag,"T2 Video tag: news video about Cloudflare outage (embedded, plays inside scene)",2,0.0118,0.0118,,4
+T4,ImageTag,T4 Image tag: 每周三會開實驗室例行會議,2,0.0118,0.0118,,4
+NCKU,University,National Cheng Kung University,3,0.0178,0.0113,0.0054,1
+ISC,Committee,Information Security Committee,3,0.0178,0.0077,0.0000,2
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,AcademicEvent,Taiwan-France Cybersecurity and AI Joint Research Workshop,3,0.0178,0.0065,0.0000,5
+P01,FullProfessor,查士朝,2,0.0118,0.0064,0.0018,3
+P02,DistinguishedProfessor,賴源正,2,0.0118,0.0064,0.0018,3
+P03,FullProfessor,楊傳凱,2,0.0118,0.0064,0.0018,3
+P05,FullProfessor,羅乃維,2,0.0118,0.0064,0.0018,3
+P09,AssociateProfessor,黃政嘉,2,0.0118,0.0064,0.0018,3
+P11,AssociateProfessor,林俊叡,2,0.0118,0.0064,0.0018,3
+P12,AssistantProfessor,蔡明憲,2,0.0118,0.0064,0.0018,3
+P13,AssistantProfessor,邱建樺,2,0.0118,0.0064,0.0018,3
+NCHU,University,National Chung Hsing University,2,0.0118,0.0063,0.0009,1
+Onyx_Healthcare_Inc,Company,Onyx Healthcare Inc.,3,0.0178,0.0061,0.0000,0
+Academia_Sinica,Organization,Academia Sinica,2,0.0118,0.0056,0.0091,5
+ISP_Rule07,PolicyRule,ISP rule 7: careful handling of personal data,2,0.0118,0.0048,0.0000,6
+NTUT,University,National Taipei University of Technology,2,0.0118,0.0036,0.0030,5
+IA_4F,Floor,IA Building 4F,6,0.0355,0.0036,0.0111,0
+Lab_Entrance,Room,Lab entrance,2,0.0118,0.0032,0.0000,0
+BasketballCourt,Facility,Basketball court,2,0.0118,0.0031,0.0298,0
+VolleyballCourt,Facility,Volleyball court,2,0.0118,0.0031,0.0298,0
+IA_Cafeteria,Facility,IA Cafeteria,2,0.0118,0.0030,0.0000,0
+IA_B1_TeachersOffice,Room,Teachers' Research Office (B1),2,0.0118,0.0030,0.0000,0
+IA_9F_TeachersOffice,Room,Teachers' Research Office (9F),2,0.0118,0.0030,0.0000,0
+Advanced_Membrane_Materials_Research_Center,ResearchCenter,Advanced Membrane Materials Research Center,2,0.0118,0.0030,0.0000,0
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,AcademicEvent,2026 DST-NSTC Cyber Security Bilateral Workshop with India,2,0.0118,0.0028,0.0000,5
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,AcademicEvent,Taiwan-France cybersecurity workshop in Paris,2,0.0118,0.0028,0.0000,5
+IA_3F,Floor,IA Building 3F,5,0.0296,0.0028,0.0089,0
+Office_of_Bilingual_Education_Initiatives,AdministrativeUnit,Office of Bilingual Education Initiatives,2,0.0118,0.0023,0.0000,0
+IA_10F_TeachersOffice,Room,Teachers' Research Office (10F),2,0.0118,0.0023,0.0000,0
+IGS_NTUST_AI_GAME_Research_Center,ResearchCenter,IGS & NTUST AI GAME Research Center,2,0.0118,0.0023,0.0000,0
+Digital_Development_Research_Center,ResearchCenter,Digital Development Research Center,2,0.0118,0.0023,0.0000,0
+IA_5F,Floor,IA Building 5F,4,0.0237,0.0020,0.0044,0
+Lab_Office,Room,Lab (open office),2,0.0118,0.0020,0.0082,4
+Topic_ZeroTrust,Topic,Zero trust,3,0.0178,0.0020,0.0000,1
+Center_for_General_Education,AdministrativeUnit,Center for General Education,2,0.0118,0.0018,0.0000,0
+Taiwan_Tech_Alumni_Association,Association,Taiwan Tech Alumni Association,2,0.0118,0.0018,0.0000,0
+IA_5F_TeachersOffice,Room,Teachers' Research Office (5F),2,0.0118,0.0018,0.0000,0
+Topic_AISecurity,Topic,AI and security,3,0.0178,0.0015,0.0000,5
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,ResearchCenter,Wireless Communication and Electromagnetic Compatibility Research Center,2,0.0118,0.0015,0.0000,0
+Center_for_IoT_Innovation_CITI,AdministrativeUnit,Center for IoT Innovation (CITI),2,0.0118,0.0015,0.0000,0
+Center_for_Sustainability_Development_and_Institutional_Research,AdministrativeUnit,Center for Sustainability Development and Institutional Research,2,0.0118,0.0015,0.0000,0
+EMI_Teaching_and_Learning_Center,AdministrativeUnit,EMI Teaching and Learning Center,2,0.0118,0.0015,0.0000,0
+P04,FullProfessor,鮑興國,2,0.0118,0.0014,0.0031,3
+P06,FullProfessor,鄧惟中,2,0.0118,0.0014,0.0031,3
+P07,FullProfessor,鄭欣明,2,0.0118,0.0014,0.0031,3
+P08,FullProfessor,劉馨勤,2,0.0118,0.0014,0.0031,3
+P10,AssistantProfessor,王紹睿,2,0.0118,0.0014,0.0031,3
+IA_10F,Floor,IA Building 10F,3,0.0178,0.0013,0.0022,0
+IA_6F,Floor,IA Building 6F,3,0.0178,0.0013,0.0044,0
+Office_of_Industry_Academia_Collaboration,AdministrativeUnit,Office of Industry-Academia Collaboration,2,0.0118,0.0013,0.0000,0
+Taiwan_Tech_Innovation_Incubator_TII,AdministrativeUnit,Taiwan Tech Innovation Incubator (TII),2,0.0118,0.0013,0.0000,0
+Enterprise_Service_Center,AdministrativeUnit,Enterprise Service Center,2,0.0118,0.0013,0.0000,0
+Intellectual_Property_and_Technology_Transfer_Center,AdministrativeUnit,Intellectual Property and Technology Transfer Center,2,0.0118,0.0013,0.0000,0
+Taiwan_Tech_GLORIA,AdministrativeUnit,Taiwan Tech GLORIA,2,0.0118,0.0013,0.0000,0
+Event_2026_Frontier_AI_Security_Forum,AcademicEvent,2026 Frontier AI Security Forum,2,0.0118,0.0010,0.0000,5
+NCKU_Dept_of_Electrical_Engineering,Department,"Dept. of Electrical Engineering, National Cheng Kung University",2,0.0118,0.0006,0.0000,1
+IA_11F,Floor,IA Building 11F,2,0.0118,0.0006,0.0022,0
+IA_9F,Floor,IA Building 9F,2,0.0118,0.0006,0.0000,0
+IA_1F,Floor,IA Building 1F,2,0.0118,0.0006,0.0000,0
+IA_B1,Floor,IA Building B1,2,0.0118,0.0006,0.0000,0
+Topic_PersonalData,Topic,Personal data protection,2,0.0118,0.0005,0.0000,6
+NTUT_Cybersecurity_R_D_Center,ResearchCenter,"Cybersecurity R&D Center, National Taipei University of Technology",2,0.0118,0.0005,0.0000,5
+IA_ElevatorLobby,Place,IA Building elevator lobby,2,0.0118,0.0005,0.0000,4
+IA_8F,Floor,IA Building 8F,2,0.0118,0.0004,0.0017,0
+IA_7F,Floor,IA Building 7F,2,0.0118,0.0004,0.0017,0
+T6,MultiTag,"T6 Multi tag: outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read)",3,0.0178,0.0004,,0
+NTU_Cybersecurity_Research_Center,ResearchCenter,"Cybersecurity Research Center, National Taiwan University",2,0.0118,0.0004,0.0000,1
+NSYSU_Information_Security_Research_Center,ResearchCenter,"Information Security Research Center, National Sun Yat-sen University",2,0.0118,0.0004,0.0000,1
+NYCU_Dept_of_Computer_Science,Department,"Dept. of Computer Science, National Yang Ming Chiao Tung University",2,0.0118,0.0003,0.0000,1
+Academia_Sinica_Research_Center_for_IT_Innovation,ResearchCenter,"Research Center for IT Innovation, Academia Sinica",2,0.0118,0.0001,0.0000,5
+Web_twisc_ntust_members,Webpage,TWISC@NTUST members page,1,0.0059,0.0000,0.0000,3
+P14,Researcher,許絲晴,1,0.0059,0.0000,0.0000,3
+NSTC,GovernmentAgency,National Science and Technology Council,1,0.0059,0.0000,0.0000,1
+Web_tacc_about,Webpage,TACC About page,1,0.0059,0.0000,0.0000,1
+NCCU,University,National Chengchi University,1,0.0059,0.0000,0.0000,1
+Prog_Taiwan_Cybersecurity_Excellence,FundingProgram,Taiwan Cybersecurity Excellence,1,0.0059,0.0000,0.0000,1
+Prog_Cybersecurity_Excellence_Industry_Development_Plan,FundingProgram,Cybersecurity Excellence Industry Development Plan,1,0.0059,0.0000,0.0000,1
+Prog_Sixth_National_Cybersecurity_Development_Program,FundingProgram,Sixth National Cybersecurity Development Program,1,0.0059,0.0000,0.0000,1
+Topic_PostQuantumCryptography,Topic,Post-quantum cryptography,1,0.0059,0.0000,0.0000,5
+Topic_SecureChips,Topic,Secure chips,1,0.0059,0.0000,0.0000,1
+Topic_DigitalIdentity,Topic,Digital identity and sovereignty,1,0.0059,0.0000,0.0000,1
+Topic_CriticalInfrastructure,Topic,Critical infrastructure,1,0.0059,0.0000,0.0000,1
+Topic_ICTSecurityHardening,Topic,ICT security hardening,1,0.0059,0.0000,0.0000,1
+Web_twisc_home,Webpage,TWISC home page,1,0.0059,0.0000,0.0000,1
+NSC,GovernmentAgency,National Science Council,1,0.0059,0.0000,0.0000,1
+NTHU,University,NTHU,1,0.0059,0.0000,0.0000,1
+Topic_InformationCredibility,Topic,Information credibility,1,0.0059,0.0000,0.0000,1
+Topic_SecurityPublicOpinion,Topic,Security public opinion,1,0.0059,0.0000,0.0000,1
+Project_TWISC_Industrial_development,Project,Industrial development,1,0.0059,0.0000,0.0000,1
+Web_ntust_im_dept_home,Webpage,Dept. of Information Management home page,1,0.0059,0.0000,0.0000,3
+Prog_IM_undergraduate,AcademicProgram,IM undergraduate program,1,0.0059,0.0000,0.0000,3
+Prog_IM_master_s,AcademicProgram,IM master's program,1,0.0059,0.0000,0.0000,3
+Prog_IM_doctoral,AcademicProgram,IM doctoral program,1,0.0059,0.0000,0.0000,3
+Prog_IM_EMBA,AcademicProgram,IM EMBA program,1,0.0059,0.0000,0.0000,3
+Prog_IM_dual_degree_program,AcademicProgram,IM dual-degree program,1,0.0059,0.0000,0.0000,3
+Prog_IM_information_security_certificate_program,AcademicProgram,IM information security certificate program,1,0.0059,0.0000,0.0000,3
+MgmtBuilding,Building,Management Building,1,0.0059,0.0000,0.0000,3
+Role_NTUST_President,Role,President of NTUST,2,0.0118,0.0000,0.0000,2
+Topic_SecurityGovernance,Topic,Security governance,1,0.0059,0.0000,0.0000,2
+Topic_TechnicalControls,Topic,Technical controls,1,0.0059,0.0000,0.0000,2
+Topic_LegalCompliance,Topic,Legal compliance,1,0.0059,0.0000,0.0000,6
+Law_Cyber_Security_Management_Act,Law,Cyber Security Management Act,1,0.0059,0.0000,0.0000,6
+Law_Personal_Data_Protection_Act,Law,Personal Data Protection Act,1,0.0059,0.0000,0.0000,6
+Law_Electronic_Signatures_Act,Law,Electronic Signatures Act,1,0.0059,0.0000,0.0000,6
+Law_Copyright_Act,Law,Copyright Act,1,0.0059,0.0000,0.0000,6
+Topic_AcceptableUse,Topic,Appropriate use of resources,1,0.0059,0.0000,0.0000,2
+Topic_Outsourcing,Topic,Outsourcing security,1,0.0059,0.0000,0.0000,2
+Topic_SecurityTraining,Topic,Security training,1,0.0059,0.0000,0.0000,2
+Topic_SoftwareLicensing,Topic,Licensed software,1,0.0059,0.0000,0.0000,2
+Topic_Passwords,Topic,Passwords,1,0.0059,0.0000,0.0000,2
+Topic_Antivirus,Topic,Antivirus / malware,1,0.0059,0.0000,0.0000,2
+Topic_IncidentResponse,Topic,Incident response,1,0.0059,0.0000,0.0000,2
+Topic_BusinessContinuity,Topic,Business continuity,1,0.0059,0.0000,0.0000,2
+Topic_Backup,Topic,Backup,1,0.0059,0.0000,0.0000,2
+Topic_ViolationHandling,Topic,Handling of violations,1,0.0059,0.0000,0.0000,2
+OUISA_Coffee,Facility,OUISA Coffee,1,0.0059,0.0000,0.0000,4
+T1,SingleTag,T1 Single tag: 醫陽大樓入口,2,0.0118,0.0000,,4
+Topic_CloudflareOutage,Topic,Cloudflare outage,1,0.0059,0.0000,0.0000,4
+Event_WeeklyLabMeeting,Meeting,Weekly lab meeting,1,0.0059,0.0000,0.0000,4

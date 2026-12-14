@@ -1,0 +1,79 @@
+source_file,raw_field_or_pattern,example_value,maps_to_kind,maps_to,method,note
+floor_plan_NOTE.txt / floor_plan.jpg,sign title,醫揚大樓 樓層總表 / IA Building Floor Plan,instance,IA_Building : Building (name='IA Building'; nameZh='醫揚大樓'),extraction,The sign itself becomes IA_FloorDirectory : Signage
+floor_plan_NOTE.txt / floor_plan.jpg,sign title,IA Building Floor Plan,instance,IA_FloorDirectory : Signage,extraction,R2 depicts this sign (see tour.txt rows)
+floor_plan.csv,floor,2F,instance,IA_<floor> : Floor (floorNumber='2F'),rule,One Floor instance per distinct floor label
+floor_plan.csv,floor,8F-7F,instance,IA_8F + IA_7F : Floor,rule,A range label is split into two floors; the unit is locatedIn both
+floor_plan.csv,floor,B1,data property,Floor.floorLevel = -1,rule,B1 -> -1; nF -> n (for sorting)
+floor_plan.csv,floor (every distinct value),2F,object property,IA_<floor> containedInPlace IA_Building,rule,Every floor listed on the sign belongs to the building named on the sign
+floor_plan.csv,unit_en,TWISC@NTUST,data property,<unit>.name,extraction,English name as printed on the sign
+floor_plan.csv,unit_zh,資通安全研究與教學中心,data property,<unit>.nameZh,extraction,Also used as an alias key for entity resolution
+floor_plan.csv,unit_en keyword,... Research Center / Cybersecurity Center / TWISC@NTUST,class,ResearchCenter,rule,KEYWORD RULE (not stated in the data): name contains 'Research Center' / 'Cybersecurity Center' / is TWISC@NTUST; dictionary in kg/build_kg.py
+floor_plan.csv,unit_en keyword,Inc.,class,Company,rule,Onyx Healthcare Inc.
+floor_plan.csv,unit_en keyword,Association,class,Association,rule,Taiwan Tech Alumni Association
+floor_plan.csv,unit_en keyword,Office / Incubator / Service Center / GLORIA / other Center,class,AdministrativeUnit,rule,KEYWORD RULE (not stated in the data): default class for a unit whose name does not contain 'Research Center'; e.g. Center for IoT Innovation and Center for Sustainability Development and Institutional Research
+floor_plan.csv,unit_en,Teachers' Research Office,class,Room,rule,A set of rooms (not an organization); one instance per floor (10F 9F 5F B1)
+floor_plan.csv,unit_en,IA Cafeteria,class,Facility,rule,A facility (not an organization)
+floor_plan.csv,row (unit is Organization),2F | TWISC@NTUST,object property,<unit> locatedIn IA_<floor>,extraction,
+floor_plan.csv,row (unit is Room/Facility),10F | Teachers' Research Office,object property,<room> containedInPlace IA_<floor>,extraction,
+floor_plan.csv,row,any,object property,IA_FloorDirectory mentions <unit>,extraction,Links the sign (seen in VR room R2) to every unit
+tour_url.txt,URL,https://livetour.istaging.com/9369e4ab-...,instance + data property,IA_Tour : VRTour (url),extraction,Tour title from tour.txt header
+tour.txt,header 'Building:',IA Building (醫陽大樓),object property,each panorama's place containedInPlace IA_Building,extraction,'醫陽' is a typo of '醫揚' -> stored as alias of IA_Building
+tour.txt,ROOMS id,R3,instance,R3 : VRPanorama,extraction,
+tour.txt,ROOMS title (zh),實驗室入口,data property,VRPanorama.nameZh,extraction,
+tour.txt,ROOMS description,Lab door with plaque (TWISC),data property,VRPanorama.description,extraction,
+tour.txt,ROOMS order,R1..R5,object property,R<n> panoramaInTour IA_Tour,extraction,
+tour.txt,ROOMS description,Building entrance ... / Elevator lobby ... / Lab door ... / Open lab office ... / Meeting room ...,object property,R<n> panoramaOf <place>,extraction,Places: IA_Entrance; IA_ElevatorLobby; Lab_Entrance; Lab_Office; Lab_MeetingRoom (Room/Place). Their FLOOR is not given -> no floor link
+tour.txt,ROOMS description R1,OUISA Coffee next to entrance,instance + object property,OUISA_Coffee : Facility; OUISA_Coffee nextTo IA_Entrance,extraction,
+tour.txt,ROOMS description R2,floor directory (樓層總表),object property,R2 depicts IA_FloorDirectory,extraction,Not a tag: the sign is visible in the panorama
+tour.txt,ROOMS description R3 + header 'Lab on the plaque',plaque (TWISC) = Taiwan Information Security Center at NTUST,object property,R3 depicts TWISC_NTUST,extraction,Not a tag. Header says the plaque means the NTUST center -> TWISC_NTUST (not the national TWISC)
+tour.txt,HOTSPOTS from -> to,R3 -> R5,object property,R3 leadsTo R5,extraction,Edge attributes: icon (text) and verified (status = [VERIFIED])
+tour.txt,TAGS id + type,T3 | Web,instance + class,T3 : WebTag (tagType='Web'),rule,Type -> subclass dictionary: Single/Multi/Video/Image/Web/PDF -> SingleTag/.../PDFTag; checked by C4
+tour.txt,TAGS room,R4,object property,R4 hasTag T3 (=> T3 tagIn R4 by R2),extraction,C2: exactly one room per tag
+tour.txt,TAGS title,臺灣資安科技研究中心網站,data property,VRTag.name / nameZh,extraction,
+tour.txt,TAGS what-it-talks-about T1,the building entrance,object property,T1 talksAbout IA_Entrance,extraction,
+tour.txt,TAGS what-it-talks-about T2,news video about Cloudflare outage; cybersecurity topic,object property,T2 talksAbout Topic_CloudflareOutage; Topic_CloudflareOutage broader Topic_Cybersecurity,extraction,
+tour.txt,TAGS what-it-talks-about T3,Taiwan Academic Cybersecurity Center website https://www.tacc.tw/Index,object property,T3 talksAbout TACC; T3 talksAbout Web_tacc_index,extraction,The URL equals the SOURCE URL of tacc_index.txt -> entity resolution by URL
+tour.txt,TAGS what-it-talks-about T4,weekly lab meeting (每周三),instance + object property,Event_WeeklyLabMeeting : Meeting (recurrence='weekly on Wednesday'); T4 talksAbout it,extraction,Which lab holds the meeting is NOT stated -> no organizer link
+tour.txt,TAGS what-it-talks-about T5,NTUST 資訊安全政策 2 pages,object property,T5 talksAbout NTUST_ISP; NTUST_ISP.pageCount = 2,extraction,
+tour.txt,TAGS what-it-talks-about T6,籃球場 + 排球場 next to the building,instance + object property,BasketballCourt / VolleyballCourt : Facility; T6 talksAbout both; both nextTo IA_Building,extraction,Item descriptions still need re-reading (tour.txt note)
+twisc_ntust_members.txt,page title,國立臺灣科技大學資通安全研究與教學中心,instance,TWISC_NTUST : ResearchCenter (name='TWISC@NTUST'),extraction,Merged with floor_plan.csv unit '資通安全研究與教學中心' / 'TWISC@NTUST'
+twisc_ntust_members.txt,SOURCE URL,https://twisc-official.prlab.io/...,object property,TWISC_NTUST hasWebsite Web_twisc_ntust_members,extraction,
+twisc_ntust_members.txt,person name,查士朝,instance + data property,P01 : Person (nameZh='查士朝'; personId='P01'; name='查士朝'),extraction,No English name in any source -> no romanization (decision 2026-12-14); IDs P01..P14 in page order
+twisc_ntust_members.txt,section 'Center Director',查士朝,object property,P01 directs TWISC_NTUST (=> memberOf by R5),extraction,
+twisc_ntust_members.txt,section 'Center Researchers' / 'Full-time Researcher',賴源正,object property,P<n> memberOf TWISC_NTUST,extraction,
+twisc_ntust_members.txt,title,Distinguished Professor / Professor / Associate Professor / Assistant Professor,class + data property,DistinguishedProfessor / FullProfessor / AssociateProfessor / AssistantProfessor; title=<as written>,rule,Title -> class dictionary
+twisc_ntust_members.txt,title (Full-time Researcher),專任研究員,class,Researcher,rule,
+twisc_ntust_members.txt,department,"Dept. of Information Management, NTUST",object property,P<n> memberOf DeptIM,extraction,No department -> no triple; logged as a gap (許絲晴)
+twisc_ntust_members.txt,department suffix 'NTUST',"Dept. of Computer Science and Information Engineering, NTUST",object property,DeptCSIE subOrganizationOf NTUST,extraction,
+tacc_about.txt / tacc_index.txt,name,Taiwan Academic Cybersecurity Center (TACC) / 臺灣資安科技研究中心,instance,TACC : ResearchCenter,extraction,tacc_index: 'a research center under NSTC'. Merged with floor_plan.csv 2F unit (same zh + en name)
+tacc_index.txt,'under NSTC',National Science and Technology Council (NSTC),object property,TACC subOrganizationOf NSTC (NSTC : GovernmentAgency),extraction,
+tacc_about.txt,History 'launched by NSTC in 2023',2023,object property + data property,TACC establishedBy NSTC; TACC.foundedYear = 2023,extraction,Phase 1 dates kept in TACC.description
+tacc_about.txt,member institutions,Academia Sinica; National Taiwan University; ...,object property,<institution> memberInstitutionOf TACC,extraction,Universities typed University; Academia Sinica typed Organization (no finer class is stated)
+tacc_about.txt,linked programs,Taiwan Cybersecurity Excellence; ...,instance + object property,<program> : FundingProgram; TACC linkedProgram <program>,extraction,
+tacc_about.txt / tacc_index.txt,Contact,(02) 2737-7992 / 106 Sec. 2 Heping E. Rd.,data property,TACC.phone / TACC.address,extraction,The IA Building 2F location comes only from floor_plan.csv
+tacc_index.txt,SOURCE URL,https://www.tacc.tw/Index,instance + object property,Web_tacc_index : Webpage; TACC hasWebsite Web_tacc_index,extraction,
+tacc_index.txt,integrated project team line,"NTUST, Dept. of Information Management: trustworthy zero-trust architecture for critical infrastructure",instance + object property,Project_<n> : Project; conductedBy DeptIM; fundedBy TACC; hasTopic Topic_ZeroTrust,extraction,Topic words from a hand-written topic dictionary (method=rule for hasTopic)
+tacc_index.txt,team organization,"Academia Sinica, Research Center for IT Innovation",object property,<center> subOrganizationOf <institution>,extraction,
+tacc_index.txt,team logos,NCKU Dept. of Electrical Engineering; NTUT Cybersecurity R&D Center,object property,Web_tacc_index mentions <org>,extraction,Shown as logos only; no project text
+tacc_index.txt,Recent news,2026-11-11: 2026 Frontier AI Security Forum,instance + object property,Event_<n> : AcademicEvent (startDate / locationText); Web_tacc_index mentions it,extraction,Organizer not stated -> no organizer link
+twisc_home.txt,name,TWISC (Taiwan Information Security Center),instance,TWISC : ResearchCenter,extraction,NOT merged with TWISC_NTUST (decision 2026-12-14)
+twisc_home.txt,founded,April 2005,data property,TWISC.foundedYear = 2005,extraction,
+twisc_home.txt,funded by,National Science Council's information security talent development program,instance + object property,Program_ISTalent : FundingProgram; TWISC fundedBy Program_ISTalent; Program_ISTalent fundedBy NSC (NSC : GovernmentAgency),extraction,NSC is NOT merged with NSTC: the sources never say they are the same body
+twisc_home.txt,partner university centers,TWISC@NTUST,object property,TWISC_NTUST partnerCenterOf TWISC,extraction,
+twisc_home.txt,partner university centers,"NYCU, NCKU, NTU, NCHU, NSYSU, NTHU",object property,TWISC partnerOf <University>,extraction,Only the university is named (not its center) -> link to the university
+twisc_home.txt,projects listed,Article provenance platform (文章履歷平台) ...,instance + object property,Project_<n> : Project; conductedBy TWISC; hasTopic <topic>,extraction,
+ntust_im_dept_home.txt,page,Department of Information Management (資訊管理系),instance,DeptIM : Department,extraction,URL in the summary says cs.ntust.edu.tw (likely mis-copied); content wins
+ntust_im_dept_home.txt,Programs,undergraduate; master's; doctoral; EMBA; dual-degree; information security certificate program,instance + object property,<program> : AcademicProgram; DeptIM offersProgram <program>,extraction,
+ntust_im_dept_home.txt,Contact,"Management Building, 3rd floor, Room MA305",instance + object property,Room_MA305 containedInPlace MB_3F containedInPlace Management_Building; DeptIM locatedIn Room_MA305,extraction,Shows R1 transitivity (MA305 -> Management Building)
+ntust_im_dept_home.txt,Contact phone,02-27333141 ext. 7901,data property,DeptIM.phone,extraction,
+ntust_information_security_policy.txt,title,NTUST Information Security Policy (國立臺灣科技大學資訊安全政策),instance,NTUST_ISP : Policy (url),extraction,
+ntust_information_security_policy.txt,History,2011-04-08; revised 2013-10-25 and 2022-07-21,data property,NTUST_ISP.dateAdopted / dateRevised,extraction,
+ntust_information_security_policy.txt,policy owner,NTUST,object property,NTUST_ISP governs NTUST,extraction,
+ntust_information_security_policy.txt,Rules 1-14,13 back up critical systems at least yearly ...,instance + object property,ISP_Rule13 : PolicyRule (ruleNumber=13; description); ISP_Rule13 ruleOf NTUST_ISP,extraction,
+ntust_information_security_policy.txt,Rules -> topics,13 -> backup,object property,ISP_Rule<n> hasTopic Topic_<x>,rule,Hand-written topic dictionary
+ntust_information_security_policy.txt,Roles: Information Security Committee,reviews the policy and runs the security management system,object property,ISC reviews NTUST_ISP; ISC responsibleFor ISP_Rule1,extraction,ISC : Committee
+ntust_information_security_policy.txt,Roles: Computer and Information Center,"technical controls, incident support, continuity plans, backups",object property,CIC responsibleFor ISP_Rule2 / Rule11 / Rule12 / Rule13 (and Rule10: report viruses to the Center),rule,MANUAL MAPPING: the rule numbers were matched to the role text by hand; the source does not list rule numbers for the Center. CIC : AdministrativeUnit
+ntust_information_security_policy.txt,Roles: President,approves the policy after committee review,instance + object property,Role_NTUST_President : Role; approves NTUST_ISP; roleIn NTUST,extraction,No person is named for the role
+ntust_information_security_policy.txt,units named in an NTUST policy,ISC; CIC,object property,ISC / CIC subOrganizationOf NTUST,rule,The policy is NTUST's own; its units are taken as NTUST units
+ntust_information_security_policy.txt,Rule 3 laws,Cyber Security Management Act; Personal Data Protection Act; Electronic Signatures Act; Copyright Act,instance + object property,<law> : Law; ISP_Rule3 compliesWith <law>,extraction,
+(all files),SOURCE line,https://...,instance + object property,Web_<file> : Webpage (url); every triple from the file has source=<file name>,extraction,Provenance: triples.csv columns source + method

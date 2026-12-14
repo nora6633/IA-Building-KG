@@ -1,0 +1,974 @@
+subject,predicate,object,source,method,rule,note
+TWISC_NTUST,rdf:type,ResearchCenter,twisc_ntust_members.txt,extraction,,
+TWISC_NTUST,name,TWISC@NTUST,twisc_ntust_members.txt,extraction,,
+TWISC_NTUST,nameZh,國立臺灣科技大學資通安全研究與教學中心,twisc_ntust_members.txt,extraction,,
+Web_twisc_ntust_members,rdf:type,Webpage,twisc_ntust_members.txt,extraction,,
+Web_twisc_ntust_members,name,TWISC@NTUST members page,twisc_ntust_members.txt,extraction,,
+Web_twisc_ntust_members,url,https://twisc-official.prlab.io/關於中心/中心成員,twisc_ntust_members.txt,extraction,,
+TWISC_NTUST,hasWebsite,Web_twisc_ntust_members,twisc_ntust_members.txt,extraction,,
+NTUST,rdf:type,University,twisc_ntust_members.txt,extraction,,
+NTUST,name,NTUST,twisc_ntust_members.txt,extraction,,
+P01,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P01,name,查士朝,twisc_ntust_members.txt,extraction,,
+P01,nameZh,查士朝,twisc_ntust_members.txt,extraction,,
+P01,personId,P01,twisc_ntust_members.txt,extraction,,
+P01,title,Professor,twisc_ntust_members.txt,extraction,,
+P01,directs,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Director'
+DeptIM,rdf:type,Department,twisc_ntust_members.txt,extraction,,
+DeptIM,name,Dept. of Information Management,twisc_ntust_members.txt,extraction,,
+DeptIM,nameZh,資訊管理系,twisc_ntust_members.txt,extraction,,
+DeptIM,subOrganizationOf,NTUST,twisc_ntust_members.txt,extraction,,"'..., NTUST' after the department"
+P01,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P02,rdf:type,DistinguishedProfessor,twisc_ntust_members.txt,rule,,
+P02,name,賴源正,twisc_ntust_members.txt,extraction,,
+P02,nameZh,賴源正,twisc_ntust_members.txt,extraction,,
+P02,personId,P02,twisc_ntust_members.txt,extraction,,
+P02,title,Distinguished Professor,twisc_ntust_members.txt,extraction,,
+P02,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P02,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P03,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P03,name,楊傳凱,twisc_ntust_members.txt,extraction,,
+P03,nameZh,楊傳凱,twisc_ntust_members.txt,extraction,,
+P03,personId,P03,twisc_ntust_members.txt,extraction,,
+P03,title,Professor,twisc_ntust_members.txt,extraction,,
+P03,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P03,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P04,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P04,name,鮑興國,twisc_ntust_members.txt,extraction,,
+P04,nameZh,鮑興國,twisc_ntust_members.txt,extraction,,
+P04,personId,P04,twisc_ntust_members.txt,extraction,,
+P04,title,Professor,twisc_ntust_members.txt,extraction,,
+P04,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+DeptCSIE,rdf:type,Department,twisc_ntust_members.txt,extraction,,
+DeptCSIE,name,Dept. of Computer Science and Information Engineering,twisc_ntust_members.txt,extraction,,
+DeptCSIE,nameZh,資訊工程系,twisc_ntust_members.txt,extraction,,
+DeptCSIE,subOrganizationOf,NTUST,twisc_ntust_members.txt,extraction,,"'..., NTUST' after the department"
+P04,memberOf,DeptCSIE,twisc_ntust_members.txt,extraction,,
+P05,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P05,name,羅乃維,twisc_ntust_members.txt,extraction,,
+P05,nameZh,羅乃維,twisc_ntust_members.txt,extraction,,
+P05,personId,P05,twisc_ntust_members.txt,extraction,,
+P05,title,Professor,twisc_ntust_members.txt,extraction,,
+P05,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P05,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P06,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P06,name,鄧惟中,twisc_ntust_members.txt,extraction,,
+P06,nameZh,鄧惟中,twisc_ntust_members.txt,extraction,,
+P06,personId,P06,twisc_ntust_members.txt,extraction,,
+P06,title,Professor,twisc_ntust_members.txt,extraction,,
+P06,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P06,memberOf,DeptCSIE,twisc_ntust_members.txt,extraction,,
+P07,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P07,name,鄭欣明,twisc_ntust_members.txt,extraction,,
+P07,nameZh,鄭欣明,twisc_ntust_members.txt,extraction,,
+P07,personId,P07,twisc_ntust_members.txt,extraction,,
+P07,title,Professor,twisc_ntust_members.txt,extraction,,
+P07,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P07,memberOf,DeptCSIE,twisc_ntust_members.txt,extraction,,
+P08,rdf:type,FullProfessor,twisc_ntust_members.txt,rule,,
+P08,name,劉馨勤,twisc_ntust_members.txt,extraction,,
+P08,nameZh,劉馨勤,twisc_ntust_members.txt,extraction,,
+P08,personId,P08,twisc_ntust_members.txt,extraction,,
+P08,title,Professor,twisc_ntust_members.txt,extraction,,
+P08,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P08,memberOf,DeptCSIE,twisc_ntust_members.txt,extraction,,
+P09,rdf:type,AssociateProfessor,twisc_ntust_members.txt,rule,,
+P09,name,黃政嘉,twisc_ntust_members.txt,extraction,,
+P09,nameZh,黃政嘉,twisc_ntust_members.txt,extraction,,
+P09,personId,P09,twisc_ntust_members.txt,extraction,,
+P09,title,Associate Professor,twisc_ntust_members.txt,extraction,,
+P09,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P09,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P10,rdf:type,AssistantProfessor,twisc_ntust_members.txt,rule,,
+P10,name,王紹睿,twisc_ntust_members.txt,extraction,,
+P10,nameZh,王紹睿,twisc_ntust_members.txt,extraction,,
+P10,personId,P10,twisc_ntust_members.txt,extraction,,
+P10,title,Assistant Professor,twisc_ntust_members.txt,extraction,,
+P10,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P10,memberOf,DeptCSIE,twisc_ntust_members.txt,extraction,,
+P11,rdf:type,AssociateProfessor,twisc_ntust_members.txt,rule,,
+P11,name,林俊叡,twisc_ntust_members.txt,extraction,,
+P11,nameZh,林俊叡,twisc_ntust_members.txt,extraction,,
+P11,personId,P11,twisc_ntust_members.txt,extraction,,
+P11,title,Associate Professor,twisc_ntust_members.txt,extraction,,
+P11,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P11,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P12,rdf:type,AssistantProfessor,twisc_ntust_members.txt,rule,,
+P12,name,蔡明憲,twisc_ntust_members.txt,extraction,,
+P12,nameZh,蔡明憲,twisc_ntust_members.txt,extraction,,
+P12,personId,P12,twisc_ntust_members.txt,extraction,,
+P12,title,Assistant Professor,twisc_ntust_members.txt,extraction,,
+P12,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P12,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P13,rdf:type,AssistantProfessor,twisc_ntust_members.txt,rule,,
+P13,name,邱建樺,twisc_ntust_members.txt,extraction,,
+P13,nameZh,邱建樺,twisc_ntust_members.txt,extraction,,
+P13,personId,P13,twisc_ntust_members.txt,extraction,,
+P13,title,Assistant Professor,twisc_ntust_members.txt,extraction,,
+P13,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Center Researchers'
+P13,memberOf,DeptIM,twisc_ntust_members.txt,extraction,,
+P14,rdf:type,Researcher,twisc_ntust_members.txt,rule,,
+P14,name,許絲晴,twisc_ntust_members.txt,extraction,,
+P14,nameZh,許絲晴,twisc_ntust_members.txt,extraction,,
+P14,personId,P14,twisc_ntust_members.txt,extraction,,
+P14,title,Full-time Researcher,twisc_ntust_members.txt,extraction,,
+P14,memberOf,TWISC_NTUST,twisc_ntust_members.txt,extraction,,section 'Full-time Researcher'
+TACC,rdf:type,ResearchCenter,tacc_about.txt,extraction,,
+TACC,name,Taiwan Academic Cybersecurity Center,tacc_about.txt,extraction,,
+NSTC,rdf:type,GovernmentAgency,tacc_about.txt,extraction,,
+NSTC,name,National Science and Technology Council,tacc_about.txt,extraction,,
+Web_tacc_about,rdf:type,Webpage,tacc_about.txt,extraction,,
+Web_tacc_about,name,TACC About page,tacc_about.txt,extraction,,
+Web_tacc_about,url,https://www.tacc.tw/about,tacc_about.txt,extraction,,
+TACC,hasWebsite,Web_tacc_about,tacc_about.txt,extraction,,
+TACC,foundedYear,2023,tacc_about.txt,extraction,,
+TACC,establishedBy,NSTC,tacc_about.txt,extraction,,
+TACC,description,Four-year NSTC program in two-year phases; Phase 1 2023-06-01 to 2025-05-31,tacc_about.txt,extraction,,
+TACC,phone,(02) 2737-7992,tacc_about.txt,extraction,,
+TACC,address,"106 Sec. 2, Heping E. Rd., Taipei 10622",tacc_about.txt,extraction,,
+Academia_Sinica,rdf:type,Organization,tacc_about.txt,extraction,,
+Academia_Sinica,name,Academia Sinica,tacc_about.txt,extraction,,
+Academia_Sinica,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NTU,rdf:type,University,tacc_about.txt,extraction,,
+NTU,name,National Taiwan University,tacc_about.txt,extraction,,
+NTU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NTUST,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NSYSU,rdf:type,University,tacc_about.txt,extraction,,
+NSYSU,name,National Sun Yat-sen University,tacc_about.txt,extraction,,
+NSYSU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NYCU,rdf:type,University,tacc_about.txt,extraction,,
+NYCU,name,National Yang Ming Chiao Tung University,tacc_about.txt,extraction,,
+NYCU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NCHU,rdf:type,University,tacc_about.txt,extraction,,
+NCHU,name,National Chung Hsing University,tacc_about.txt,extraction,,
+NCHU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NTUT,rdf:type,University,tacc_about.txt,extraction,,
+NTUT,name,National Taipei University of Technology,tacc_about.txt,extraction,,
+NTUT,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NCCU,rdf:type,University,tacc_about.txt,extraction,,
+NCCU,name,National Chengchi University,tacc_about.txt,extraction,,
+NCCU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+NCKU,rdf:type,University,tacc_about.txt,extraction,,
+NCKU,name,National Cheng Kung University,tacc_about.txt,extraction,,
+NCKU,memberInstitutionOf,TACC,tacc_about.txt,extraction,,'Member institutions' 2023-2024
+Prog_Taiwan_Cybersecurity_Excellence,rdf:type,FundingProgram,tacc_about.txt,extraction,,
+Prog_Taiwan_Cybersecurity_Excellence,name,Taiwan Cybersecurity Excellence,tacc_about.txt,extraction,,
+TACC,linkedProgram,Prog_Taiwan_Cybersecurity_Excellence,tacc_about.txt,extraction,,
+Prog_Cybersecurity_Excellence_Industry_Development_Plan,rdf:type,FundingProgram,tacc_about.txt,extraction,,
+Prog_Cybersecurity_Excellence_Industry_Development_Plan,name,Cybersecurity Excellence Industry Development Plan,tacc_about.txt,extraction,,
+TACC,linkedProgram,Prog_Cybersecurity_Excellence_Industry_Development_Plan,tacc_about.txt,extraction,,
+Prog_Sixth_National_Cybersecurity_Development_Program,rdf:type,FundingProgram,tacc_about.txt,extraction,,
+Prog_Sixth_National_Cybersecurity_Development_Program,name,Sixth National Cybersecurity Development Program,tacc_about.txt,extraction,,
+TACC,linkedProgram,Prog_Sixth_National_Cybersecurity_Development_Program,tacc_about.txt,extraction,,
+TACC,nameZh,臺灣資安科技研究中心,tacc_index.txt,extraction,,
+Web_tacc_index,rdf:type,Webpage,tacc_index.txt,extraction,,
+Web_tacc_index,name,TACC home page,tacc_index.txt,extraction,,
+Web_tacc_index,url,https://www.tacc.tw/Index,tacc_index.txt,extraction,,
+TACC,hasWebsite,Web_tacc_index,tacc_index.txt,extraction,,
+TACC,subOrganizationOf,NSTC,tacc_index.txt,extraction,,'a research center under NSTC'
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,rdf:type,AcademicEvent,tacc_index.txt,extraction,,
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,name,2026 DST-NSTC Cyber Security Bilateral Workshop with India,tacc_index.txt,extraction,,
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,description,TACC news of 2026-11-12: registration open for the 2026 DST-NSTC Cyber Security Bilateral Workshop with India,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,tacc_index.txt,extraction,,
+Topic_Cybersecurity,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_Cybersecurity,name,Cybersecurity,tacc_index.txt,rule,,
+Event_2026_DST_NSTC_Cyber_Security_Bilateral_Workshop_wi,hasTopic,Topic_Cybersecurity,tacc_index.txt,rule,,keyword /cyber ?security|information security/
+Event_2026_Frontier_AI_Security_Forum,rdf:type,AcademicEvent,tacc_index.txt,extraction,,
+Event_2026_Frontier_AI_Security_Forum,name,2026 Frontier AI Security Forum,tacc_index.txt,extraction,,
+Event_2026_Frontier_AI_Security_Forum,description,TACC news of 2026-11-11: registration open for the 2026 Frontier AI Security Forum,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,Event_2026_Frontier_AI_Security_Forum,tacc_index.txt,extraction,,
+Topic_AISecurity,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_AISecurity,name,AI and security,tacc_index.txt,rule,,
+Topic_AISecurity,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Event_2026_Frontier_AI_Security_Forum,hasTopic,Topic_AISecurity,tacc_index.txt,rule,,keyword /\bAI\b/
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,rdf:type,AcademicEvent,tacc_index.txt,extraction,,
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,name,Taiwan-France Cybersecurity and AI Joint Research Workshop,tacc_index.txt,extraction,,
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,description,"TACC news of 2026-10-27: Taiwan-France Cybersecurity and AI Joint Research Workshop, Nov 5-6, at Academia Sinica",tacc_index.txt,extraction,,
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,locationText,Academia Sinica,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,tacc_index.txt,extraction,,
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,hasTopic,Topic_AISecurity,tacc_index.txt,rule,,keyword /\bAI\b/
+Event_Taiwan_France_Cybersecurity_and_AI_Joint_Research_,hasTopic,Topic_Cybersecurity,tacc_index.txt,rule,,keyword /cyber ?security|information security/
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,rdf:type,AcademicEvent,tacc_index.txt,extraction,,
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,name,Taiwan-France cybersecurity workshop in Paris,tacc_index.txt,extraction,,
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,description,TACC news of 2026-04-09: Taiwan-France cybersecurity workshop in Paris (April 2026); TACC plans to attend the 2nd France-Taiwan Technology Conference,tacc_index.txt,extraction,,
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,locationText,Paris,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,Event_Taiwan_France_cybersecurity_workshop_in_Paris,tacc_index.txt,extraction,,
+Event_Taiwan_France_cybersecurity_workshop_in_Paris,hasTopic,Topic_Cybersecurity,tacc_index.txt,rule,,keyword /cyber ?security|information security/
+Academia_Sinica_Research_Center_for_IT_Innovation,rdf:type,ResearchCenter,tacc_index.txt,extraction,,
+Academia_Sinica_Research_Center_for_IT_Innovation,name,"Research Center for IT Innovation, Academia Sinica",tacc_index.txt,extraction,,
+Academia_Sinica_Research_Center_for_IT_Innovation,subOrganizationOf,Academia_Sinica,tacc_index.txt,extraction,,
+Project_TACC_1,rdf:type,Project,tacc_index.txt,extraction,,
+Project_TACC_1,name,Next-generation AI and post-quantum cryptography security; international cooperation,tacc_index.txt,extraction,,
+Project_TACC_1,description,"TACC integrated project team: Academia Sinica, Research Center for IT Innovation: next-generation AI and post-quantum cryptography security; international cooperation",tacc_index.txt,extraction,,
+Project_TACC_1,conductedBy,Academia_Sinica_Research_Center_for_IT_Innovation,tacc_index.txt,extraction,,
+Project_TACC_1,fundedBy,TACC,tacc_index.txt,rule,,listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects
+Topic_PostQuantumCryptography,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_PostQuantumCryptography,name,Post-quantum cryptography,tacc_index.txt,rule,,
+Topic_PostQuantumCryptography,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_1,hasTopic,Topic_PostQuantumCryptography,tacc_index.txt,rule,,keyword /post-quantum/
+Project_TACC_1,hasTopic,Topic_AISecurity,tacc_index.txt,rule,,keyword /\bAI\b/
+NTU_Cybersecurity_Research_Center,rdf:type,ResearchCenter,tacc_index.txt,extraction,,
+NTU_Cybersecurity_Research_Center,name,"Cybersecurity Research Center, National Taiwan University",tacc_index.txt,extraction,,
+NTU_Cybersecurity_Research_Center,subOrganizationOf,NTU,tacc_index.txt,extraction,,
+Project_TACC_2,rdf:type,Project,tacc_index.txt,extraction,,
+Project_TACC_2,name,Intelligent zero-trust architecture and secure chips,tacc_index.txt,extraction,,
+Project_TACC_2,description,"TACC integrated project team: National Taiwan University, Cybersecurity Research Center: intelligent zero-trust architecture and secure chips",tacc_index.txt,extraction,,
+Project_TACC_2,conductedBy,NTU_Cybersecurity_Research_Center,tacc_index.txt,extraction,,
+Project_TACC_2,fundedBy,TACC,tacc_index.txt,rule,,listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects
+Topic_ZeroTrust,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_ZeroTrust,name,Zero trust,tacc_index.txt,rule,,
+Topic_ZeroTrust,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_2,hasTopic,Topic_ZeroTrust,tacc_index.txt,rule,,keyword /zero[- ]trust/
+Topic_SecureChips,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_SecureChips,name,Secure chips,tacc_index.txt,rule,,
+Topic_SecureChips,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_2,hasTopic,Topic_SecureChips,tacc_index.txt,rule,,keyword /secure chips/
+NSYSU_Information_Security_Research_Center,rdf:type,ResearchCenter,tacc_index.txt,extraction,,
+NSYSU_Information_Security_Research_Center,name,"Information Security Research Center, National Sun Yat-sen University",tacc_index.txt,extraction,,
+NSYSU_Information_Security_Research_Center,subOrganizationOf,NSYSU,tacc_index.txt,extraction,,
+Project_TACC_3,rdf:type,Project,tacc_index.txt,extraction,,
+Project_TACC_3,name,"Digital identity and sovereignty; security-native, context-aware zero trust",tacc_index.txt,extraction,,
+Project_TACC_3,description,"TACC integrated project team: National Sun Yat-sen University, Information Security Research Center: digital identity and sovereignty; security-native, context-aware zero trust",tacc_index.txt,extraction,,
+Project_TACC_3,conductedBy,NSYSU_Information_Security_Research_Center,tacc_index.txt,extraction,,
+Project_TACC_3,fundedBy,TACC,tacc_index.txt,rule,,listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects
+Project_TACC_3,hasTopic,Topic_ZeroTrust,tacc_index.txt,rule,,keyword /zero[- ]trust/
+Topic_DigitalIdentity,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_DigitalIdentity,name,Digital identity and sovereignty,tacc_index.txt,rule,,
+Topic_DigitalIdentity,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_3,hasTopic,Topic_DigitalIdentity,tacc_index.txt,rule,,keyword /digital identity/
+Project_TACC_4,rdf:type,Project,tacc_index.txt,extraction,,
+Project_TACC_4,name,Trustworthy zero-trust architecture for critical infrastructure,tacc_index.txt,extraction,,
+Project_TACC_4,description,"TACC integrated project team: NTUST, Dept. of Information Management: trustworthy zero-trust architecture for critical infrastructure",tacc_index.txt,extraction,,
+Project_TACC_4,conductedBy,DeptIM,tacc_index.txt,extraction,,
+Project_TACC_4,fundedBy,TACC,tacc_index.txt,rule,,listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects
+Project_TACC_4,hasTopic,Topic_ZeroTrust,tacc_index.txt,rule,,keyword /zero[- ]trust/
+Topic_CriticalInfrastructure,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_CriticalInfrastructure,name,Critical infrastructure,tacc_index.txt,rule,,
+Topic_CriticalInfrastructure,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_4,hasTopic,Topic_CriticalInfrastructure,tacc_index.txt,rule,,keyword /critical infrastructure/
+NYCU_Dept_of_Computer_Science,rdf:type,Department,tacc_index.txt,extraction,,
+NYCU_Dept_of_Computer_Science,name,"Dept. of Computer Science, National Yang Ming Chiao Tung University",tacc_index.txt,extraction,,
+NYCU_Dept_of_Computer_Science,subOrganizationOf,NYCU,tacc_index.txt,extraction,,
+Project_TACC_5,rdf:type,Project,tacc_index.txt,extraction,,
+Project_TACC_5,name,Multi-level ICT security hardening,tacc_index.txt,extraction,,
+Project_TACC_5,description,"TACC integrated project team: National Yang Ming Chiao Tung University, Dept. of Computer Science: multi-level ICT security hardening",tacc_index.txt,extraction,,
+Project_TACC_5,conductedBy,NYCU_Dept_of_Computer_Science,tacc_index.txt,extraction,,
+Project_TACC_5,fundedBy,TACC,tacc_index.txt,rule,,listed as a TACC integrated project; tacc_about.txt says institutions are funded for integrated projects
+Topic_ICTSecurityHardening,rdf:type,Topic,tacc_index.txt,rule,,
+Topic_ICTSecurityHardening,name,ICT security hardening,tacc_index.txt,rule,,
+Topic_ICTSecurityHardening,broader,Topic_Cybersecurity,tacc_index.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TACC_5,hasTopic,Topic_ICTSecurityHardening,tacc_index.txt,rule,,keyword /ICT security hardening/
+Web_tacc_index,mentions,DeptIM,tacc_index.txt,extraction,,team logo
+NCKU_Dept_of_Electrical_Engineering,rdf:type,Department,tacc_index.txt,extraction,,
+NCKU_Dept_of_Electrical_Engineering,name,"Dept. of Electrical Engineering, National Cheng Kung University",tacc_index.txt,extraction,,
+NCKU_Dept_of_Electrical_Engineering,subOrganizationOf,NCKU,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,NCKU_Dept_of_Electrical_Engineering,tacc_index.txt,extraction,,team logo
+NTUT_Cybersecurity_R_D_Center,rdf:type,ResearchCenter,tacc_index.txt,extraction,,
+NTUT_Cybersecurity_R_D_Center,name,"Cybersecurity R&D Center, National Taipei University of Technology",tacc_index.txt,extraction,,
+NTUT_Cybersecurity_R_D_Center,subOrganizationOf,NTUT,tacc_index.txt,extraction,,
+Web_tacc_index,mentions,NTUT_Cybersecurity_R_D_Center,tacc_index.txt,extraction,,team logo
+TWISC,rdf:type,ResearchCenter,twisc_home.txt,extraction,,
+TWISC,name,Taiwan Information Security Center,twisc_home.txt,extraction,,
+TWISC,description,National information security research and teaching center,twisc_home.txt,extraction,,
+TWISC,foundedYear,2005,twisc_home.txt,extraction,,
+Web_twisc_home,rdf:type,Webpage,twisc_home.txt,extraction,,
+Web_twisc_home,name,TWISC home page,twisc_home.txt,extraction,,
+Web_twisc_home,url,https://www.twisc.org/tw/,twisc_home.txt,extraction,,
+TWISC,hasWebsite,Web_twisc_home,twisc_home.txt,extraction,,
+NSC,rdf:type,GovernmentAgency,twisc_home.txt,extraction,,
+NSC,name,National Science Council,twisc_home.txt,extraction,,
+Prog_IS_Talent,rdf:type,FundingProgram,twisc_home.txt,extraction,,
+Prog_IS_Talent,name,Information security talent development program,twisc_home.txt,extraction,,
+TWISC,fundedBy,Prog_IS_Talent,twisc_home.txt,extraction,,
+Prog_IS_Talent,fundedBy,NSC,twisc_home.txt,extraction,,'the National Science Council's ... program'
+TWISC,phone,02 2782 2120,twisc_home.txt,extraction,,
+TWISC,address,"Information Technology Innovation Research Center, No. 128, Sec. 2, Academia Road, Nangang District, Taipei 11529",twisc_home.txt,extraction,,
+TWISC_NTUST,partnerCenterOf,TWISC,twisc_home.txt,extraction,,
+TWISC,partnerOf,NYCU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+TWISC,partnerOf,NCKU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+TWISC,partnerOf,NTU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+TWISC,partnerOf,NCHU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+TWISC,partnerOf,NSYSU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+NTHU,rdf:type,University,twisc_home.txt,extraction,,
+NTHU,name,NTHU,twisc_home.txt,extraction,,
+TWISC,partnerOf,NTHU,twisc_home.txt,extraction,,the university's partner center is meant; its name is not given
+Project_TWISC_Article_provenance_platform,rdf:type,Project,twisc_home.txt,extraction,,
+Project_TWISC_Article_provenance_platform,name,Article provenance platform,twisc_home.txt,extraction,,
+Project_TWISC_Article_provenance_platform,nameZh,文章履歷平台,twisc_home.txt,extraction,,
+Project_TWISC_Article_provenance_platform,description,machine-learning project collecting data from mainstream digital media to help users judge the credibility of suspicious messages (links to ai4trustreader.org.tw),twisc_home.txt,extraction,,
+Project_TWISC_Article_provenance_platform,conductedBy,TWISC,twisc_home.txt,extraction,,
+Topic_InformationCredibility,rdf:type,Topic,twisc_home.txt,rule,,
+Topic_InformationCredibility,name,Information credibility,twisc_home.txt,rule,,
+Topic_InformationCredibility,broader,Topic_Cybersecurity,twisc_home.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TWISC_Article_provenance_platform,hasTopic,Topic_InformationCredibility,twisc_home.txt,rule,,keyword /credibility/
+Project_TWISC_Information_security_public_opinion_platform,rdf:type,Project,twisc_home.txt,extraction,,
+Project_TWISC_Information_security_public_opinion_platform,name,Information security public opinion platform,twisc_home.txt,extraction,,
+Project_TWISC_Information_security_public_opinion_platform,nameZh,資安輿情平台,twisc_home.txt,extraction,,
+Project_TWISC_Information_security_public_opinion_platform,description,"listed, no description",twisc_home.txt,extraction,,
+Project_TWISC_Information_security_public_opinion_platform,conductedBy,TWISC,twisc_home.txt,extraction,,
+Topic_SecurityPublicOpinion,rdf:type,Topic,twisc_home.txt,rule,,
+Topic_SecurityPublicOpinion,name,Security public opinion,twisc_home.txt,rule,,
+Topic_SecurityPublicOpinion,broader,Topic_Cybersecurity,twisc_home.txt,rule,,every topic in this KG comes from a cybersecurity source
+Project_TWISC_Information_security_public_opinion_platform,hasTopic,Topic_SecurityPublicOpinion,twisc_home.txt,rule,,keyword /public opinion/
+Project_TWISC_Information_security_public_opinion_platform,hasTopic,Topic_Cybersecurity,twisc_home.txt,rule,,keyword /cyber ?security|information security/
+Project_TWISC_Industrial_development,rdf:type,Project,twisc_home.txt,extraction,,
+Project_TWISC_Industrial_development,name,Industrial development,twisc_home.txt,extraction,,
+Project_TWISC_Industrial_development,nameZh,產業發展,twisc_home.txt,extraction,,
+Project_TWISC_Industrial_development,description,"listed, no details",twisc_home.txt,extraction,,
+Project_TWISC_Industrial_development,conductedBy,TWISC,twisc_home.txt,extraction,,
+Web_ntust_im_dept_home,rdf:type,Webpage,ntust_im_dept_home.txt,extraction,,
+Web_ntust_im_dept_home,name,Dept. of Information Management home page,ntust_im_dept_home.txt,extraction,,
+Web_ntust_im_dept_home,url,https://www.cs.ntust.edu.tw/,ntust_im_dept_home.txt,extraction,,
+Web_ntust_im_dept_home,description,NOTE: the URL says 'cs' but the content is the IM department,ntust_im_dept_home.txt,extraction,,
+DeptIM,hasWebsite,Web_ntust_im_dept_home,ntust_im_dept_home.txt,extraction,,
+Prog_IM_undergraduate,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_undergraduate,name,IM undergraduate program,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_undergraduate,ntust_im_dept_home.txt,extraction,,
+Prog_IM_master_s,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_master_s,name,IM master's program,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_master_s,ntust_im_dept_home.txt,extraction,,
+Prog_IM_doctoral,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_doctoral,name,IM doctoral program,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_doctoral,ntust_im_dept_home.txt,extraction,,
+Prog_IM_EMBA,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_EMBA,name,IM EMBA program,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_EMBA,ntust_im_dept_home.txt,extraction,,
+Prog_IM_dual_degree_program,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_dual_degree_program,name,IM dual-degree program,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_dual_degree_program,ntust_im_dept_home.txt,extraction,,
+Prog_IM_information_security_certificate_program,rdf:type,AcademicProgram,ntust_im_dept_home.txt,extraction,,
+Prog_IM_information_security_certificate_program,name,IM information security certificate program,ntust_im_dept_home.txt,extraction,,
+Prog_IM_information_security_certificate_program,nameZh,資訊安全學程,ntust_im_dept_home.txt,extraction,,
+DeptIM,offersProgram,Prog_IM_information_security_certificate_program,ntust_im_dept_home.txt,extraction,,
+DeptIM,phone,02-27333141 ext. 7901,ntust_im_dept_home.txt,extraction,,
+DeptIM,address,"Management Building, 3rd floor, Room MA305, 43 Keelung Road, Section 4, Da'an District, Taipei.",ntust_im_dept_home.txt,extraction,,
+MgmtBuilding,rdf:type,Building,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding,name,Management Building,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding_3F,rdf:type,Floor,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding_3F,name,Management Building 3F,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding_3F,floorNumber,3F,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding_3F,floorLevel,3,ntust_im_dept_home.txt,extraction,,
+Room_MA305,rdf:type,Room,ntust_im_dept_home.txt,extraction,,
+Room_MA305,name,Room MA305,ntust_im_dept_home.txt,extraction,,
+MgmtBuilding_3F,containedInPlace,MgmtBuilding,ntust_im_dept_home.txt,extraction,,
+Room_MA305,containedInPlace,MgmtBuilding_3F,ntust_im_dept_home.txt,extraction,,
+DeptIM,locatedIn,Room_MA305,ntust_im_dept_home.txt,extraction,,
+NTUST_ISP,rdf:type,Policy,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,name,NTUST Information Security Policy,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,nameZh,國立臺灣科技大學資訊安全政策,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,url,https://www.ntust.edu.tw/var/file/0/1000/img/3/231377521.pdf,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,dateAdopted,2011-04-08,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,dateRevised,2013-10-25,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,dateRevised,2022-07-21,ntust_information_security_policy.txt,extraction,,
+NTUST_ISP,governs,NTUST,ntust_information_security_policy.txt,extraction,,'strengthen NTUST's information security framework'
+ISC,rdf:type,Committee,ntust_information_security_policy.txt,extraction,,
+ISC,name,Information Security Committee,ntust_information_security_policy.txt,extraction,,
+ISC,nameZh,資訊安全委員會,ntust_information_security_policy.txt,extraction,,
+CIC,rdf:type,AdministrativeUnit,ntust_information_security_policy.txt,extraction,,
+CIC,name,Computer and Information Center,ntust_information_security_policy.txt,extraction,,
+CIC,nameZh,電子計算機中心,ntust_information_security_policy.txt,extraction,,
+Role_NTUST_President,rdf:type,Role,ntust_information_security_policy.txt,extraction,,
+Role_NTUST_President,name,President of NTUST,ntust_information_security_policy.txt,extraction,,
+Role_NTUST_President,nameZh,校長,ntust_information_security_policy.txt,extraction,,
+ISC,subOrganizationOf,NTUST,ntust_information_security_policy.txt,rule,,unit named as a role in NTUST's own policy
+CIC,subOrganizationOf,NTUST,ntust_information_security_policy.txt,rule,,unit named as a role in NTUST's own policy
+ISC,reviews,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Role_NTUST_President,approves,NTUST_ISP,ntust_information_security_policy.txt,extraction,,approves after committee review
+Role_NTUST_President,roleIn,NTUST,ntust_information_security_policy.txt,extraction,,
+ISP_Rule01,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule01,name,ISP rule 1: committee reviews and manages,ntust_information_security_policy.txt,extraction,,
+ISP_Rule01,ruleNumber,1,ntust_information_security_policy.txt,extraction,,
+ISP_Rule01,description,committee reviews and manages,ntust_information_security_policy.txt,extraction,,
+ISP_Rule01,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_SecurityGovernance,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_SecurityGovernance,name,Security governance,ntust_information_security_policy.txt,rule,,
+Topic_SecurityGovernance,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule01,hasTopic,Topic_SecurityGovernance,ntust_information_security_policy.txt,rule,,keyword /committee reviews/
+ISP_Rule02,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule02,name,ISP rule 2: the Center supports technical controls,ntust_information_security_policy.txt,extraction,,
+ISP_Rule02,ruleNumber,2,ntust_information_security_policy.txt,extraction,,
+ISP_Rule02,description,the Center supports technical controls,ntust_information_security_policy.txt,extraction,,
+ISP_Rule02,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_TechnicalControls,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_TechnicalControls,name,Technical controls,ntust_information_security_policy.txt,rule,,
+Topic_TechnicalControls,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule02,hasTopic,Topic_TechnicalControls,ntust_information_security_policy.txt,rule,,keyword /technical controls/
+ISP_Rule03,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,name,"ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act",ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,ruleNumber,3,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,description,"comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act",ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_PersonalData,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_PersonalData,name,Personal data protection,ntust_information_security_policy.txt,rule,,
+Topic_PersonalData,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule03,hasTopic,Topic_PersonalData,ntust_information_security_policy.txt,rule,,keyword /personal data/
+Topic_LegalCompliance,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_LegalCompliance,name,Legal compliance,ntust_information_security_policy.txt,rule,,
+Topic_LegalCompliance,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule03,hasTopic,Topic_LegalCompliance,ntust_information_security_policy.txt,rule,,keyword /comply with/
+ISP_Rule03,hasTopic,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,keyword /cyber ?security|information security/
+Law_Cyber_Security_Management_Act,rdf:type,Law,ntust_information_security_policy.txt,extraction,,
+Law_Cyber_Security_Management_Act,name,Cyber Security Management Act,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,compliesWith,Law_Cyber_Security_Management_Act,ntust_information_security_policy.txt,extraction,,
+Law_Personal_Data_Protection_Act,rdf:type,Law,ntust_information_security_policy.txt,extraction,,
+Law_Personal_Data_Protection_Act,name,Personal Data Protection Act,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,compliesWith,Law_Personal_Data_Protection_Act,ntust_information_security_policy.txt,extraction,,
+Law_Electronic_Signatures_Act,rdf:type,Law,ntust_information_security_policy.txt,extraction,,
+Law_Electronic_Signatures_Act,name,Electronic Signatures Act,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,compliesWith,Law_Electronic_Signatures_Act,ntust_information_security_policy.txt,extraction,,
+Law_Copyright_Act,rdf:type,Law,ntust_information_security_policy.txt,extraction,,
+Law_Copyright_Act,name,Copyright Act,ntust_information_security_policy.txt,extraction,,
+ISP_Rule03,compliesWith,Law_Copyright_Act,ntust_information_security_policy.txt,extraction,,
+ISP_Rule04,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule04,name,ISP rule 4: appropriate use of resources,ntust_information_security_policy.txt,extraction,,
+ISP_Rule04,ruleNumber,4,ntust_information_security_policy.txt,extraction,,
+ISP_Rule04,description,appropriate use of resources,ntust_information_security_policy.txt,extraction,,
+ISP_Rule04,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_AcceptableUse,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_AcceptableUse,name,Appropriate use of resources,ntust_information_security_policy.txt,rule,,
+Topic_AcceptableUse,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule04,hasTopic,Topic_AcceptableUse,ntust_information_security_policy.txt,rule,,keyword /appropriate use/
+ISP_Rule05,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule05,name,"ISP rule 5: outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work",ntust_information_security_policy.txt,extraction,,
+ISP_Rule05,ruleNumber,5,ntust_information_security_policy.txt,extraction,,
+ISP_Rule05,description,"outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work",ntust_information_security_policy.txt,extraction,,
+ISP_Rule05,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_Outsourcing,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_Outsourcing,name,Outsourcing security,ntust_information_security_policy.txt,rule,,
+Topic_Outsourcing,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule05,hasTopic,Topic_Outsourcing,ntust_information_security_policy.txt,rule,,keyword /outsourc/
+ISP_Rule06,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule06,name,ISP rule 6: role-based security training,ntust_information_security_policy.txt,extraction,,
+ISP_Rule06,ruleNumber,6,ntust_information_security_policy.txt,extraction,,
+ISP_Rule06,description,role-based security training,ntust_information_security_policy.txt,extraction,,
+ISP_Rule06,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_SecurityTraining,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_SecurityTraining,name,Security training,ntust_information_security_policy.txt,rule,,
+Topic_SecurityTraining,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule06,hasTopic,Topic_SecurityTraining,ntust_information_security_policy.txt,rule,,keyword /training/
+ISP_Rule07,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule07,name,ISP rule 7: careful handling of personal data,ntust_information_security_policy.txt,extraction,,
+ISP_Rule07,ruleNumber,7,ntust_information_security_policy.txt,extraction,,
+ISP_Rule07,description,careful handling of personal data,ntust_information_security_policy.txt,extraction,,
+ISP_Rule07,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+ISP_Rule07,hasTopic,Topic_PersonalData,ntust_information_security_policy.txt,rule,,keyword /personal data/
+ISP_Rule08,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule08,name,"ISP rule 8: licensed software, avoid unknown downloads",ntust_information_security_policy.txt,extraction,,
+ISP_Rule08,ruleNumber,8,ntust_information_security_policy.txt,extraction,,
+ISP_Rule08,description,"licensed software, avoid unknown downloads",ntust_information_security_policy.txt,extraction,,
+ISP_Rule08,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_SoftwareLicensing,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_SoftwareLicensing,name,Licensed software,ntust_information_security_policy.txt,rule,,
+Topic_SoftwareLicensing,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule08,hasTopic,Topic_SoftwareLicensing,ntust_information_security_policy.txt,rule,,keyword /licensed software/
+ISP_Rule09,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule09,name,"ISP rule 9: set own password, never share",ntust_information_security_policy.txt,extraction,,
+ISP_Rule09,ruleNumber,9,ntust_information_security_policy.txt,extraction,,
+ISP_Rule09,description,"set own password, never share",ntust_information_security_policy.txt,extraction,,
+ISP_Rule09,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_Passwords,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_Passwords,name,Passwords,ntust_information_security_policy.txt,rule,,
+Topic_Passwords,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule09,hasTopic,Topic_Passwords,ntust_information_security_policy.txt,rule,,keyword /password/
+ISP_Rule10,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule10,name,"ISP rule 10: antivirus, report unremovable viruses to the Center",ntust_information_security_policy.txt,extraction,,
+ISP_Rule10,ruleNumber,10,ntust_information_security_policy.txt,extraction,,
+ISP_Rule10,description,"antivirus, report unremovable viruses to the Center",ntust_information_security_policy.txt,extraction,,
+ISP_Rule10,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_Antivirus,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_Antivirus,name,Antivirus / malware,ntust_information_security_policy.txt,rule,,
+Topic_Antivirus,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule10,hasTopic,Topic_Antivirus,ntust_information_security_policy.txt,rule,,keyword /virus/
+ISP_Rule11,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule11,name,ISP rule 11: incident reporting and response procedures,ntust_information_security_policy.txt,extraction,,
+ISP_Rule11,ruleNumber,11,ntust_information_security_policy.txt,extraction,,
+ISP_Rule11,description,incident reporting and response procedures,ntust_information_security_policy.txt,extraction,,
+ISP_Rule11,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_IncidentResponse,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_IncidentResponse,name,Incident response,ntust_information_security_policy.txt,rule,,
+Topic_IncidentResponse,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule11,hasTopic,Topic_IncidentResponse,ntust_information_security_policy.txt,rule,,keyword /incident/
+ISP_Rule12,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule12,name,ISP rule 12: continuity plans for core systems tested at least yearly,ntust_information_security_policy.txt,extraction,,
+ISP_Rule12,ruleNumber,12,ntust_information_security_policy.txt,extraction,,
+ISP_Rule12,description,continuity plans for core systems tested at least yearly,ntust_information_security_policy.txt,extraction,,
+ISP_Rule12,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_BusinessContinuity,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_BusinessContinuity,name,Business continuity,ntust_information_security_policy.txt,rule,,
+Topic_BusinessContinuity,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule12,hasTopic,Topic_BusinessContinuity,ntust_information_security_policy.txt,rule,,keyword /continuity/
+ISP_Rule13,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule13,name,"ISP rule 13: back up critical systems at least yearly, keep logs at least six months",ntust_information_security_policy.txt,extraction,,
+ISP_Rule13,ruleNumber,13,ntust_information_security_policy.txt,extraction,,
+ISP_Rule13,description,"back up critical systems at least yearly, keep logs at least six months",ntust_information_security_policy.txt,extraction,,
+ISP_Rule13,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_Backup,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_Backup,name,Backup,ntust_information_security_policy.txt,rule,,
+Topic_Backup,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule13,hasTopic,Topic_Backup,ntust_information_security_policy.txt,rule,,keyword /back(?:s)? ?up|backups/
+ISP_Rule14,rdf:type,PolicyRule,ntust_information_security_policy.txt,extraction,,
+ISP_Rule14,name,ISP rule 14: violations handled under law or school discipline,ntust_information_security_policy.txt,extraction,,
+ISP_Rule14,ruleNumber,14,ntust_information_security_policy.txt,extraction,,
+ISP_Rule14,description,violations handled under law or school discipline,ntust_information_security_policy.txt,extraction,,
+ISP_Rule14,ruleOf,NTUST_ISP,ntust_information_security_policy.txt,extraction,,
+Topic_ViolationHandling,rdf:type,Topic,ntust_information_security_policy.txt,rule,,
+Topic_ViolationHandling,name,Handling of violations,ntust_information_security_policy.txt,rule,,
+Topic_ViolationHandling,broader,Topic_Cybersecurity,ntust_information_security_policy.txt,rule,,every topic in this KG comes from a cybersecurity source
+ISP_Rule14,hasTopic,Topic_ViolationHandling,ntust_information_security_policy.txt,rule,,keyword /violations/
+ISC,responsibleFor,ISP_Rule01,ntust_information_security_policy.txt,extraction,,rule 1: 'committee reviews and manages'
+CIC,responsibleFor,ISP_Rule02,ntust_information_security_policy.txt,rule,,MANUAL MAPPING: role text 'technical controls' matched by hand to rule 2
+CIC,responsibleFor,ISP_Rule11,ntust_information_security_policy.txt,rule,,MANUAL MAPPING: role text 'incident support' matched by hand to rule 11
+CIC,responsibleFor,ISP_Rule12,ntust_information_security_policy.txt,rule,,MANUAL MAPPING: role text 'continuity plans' matched by hand to rule 12
+CIC,responsibleFor,ISP_Rule13,ntust_information_security_policy.txt,rule,,MANUAL MAPPING: role text 'backups' matched by hand to rule 13
+CIC,responsibleFor,ISP_Rule10,ntust_information_security_policy.txt,rule,,MANUAL MAPPING: rule 10 says 'report unremovable viruses to the Center'
+IA_Building,rdf:type,Building,floor_plan_NOTE.txt,extraction,,
+IA_Building,name,IA Building,floor_plan_NOTE.txt,extraction,,
+IA_Building,nameZh,醫揚大樓,floor_plan_NOTE.txt,extraction,,
+IA_FloorDirectory,rdf:type,Signage,floor_plan_NOTE.txt,extraction,,
+IA_FloorDirectory,name,IA Building Floor Plan (floor directory sign),floor_plan_NOTE.txt,extraction,,
+IA_FloorDirectory,nameZh,醫揚大樓 樓層總表,floor_plan_NOTE.txt,extraction,,
+IA_FloorDirectory,mentions,IA_Building,floor_plan_NOTE.txt,extraction,,
+IA_11F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_11F,name,IA Building 11F,floor_plan.csv,rule,,
+IA_11F,floorNumber,11F,floor_plan.csv,rule,,
+IA_11F,floorLevel,11,floor_plan.csv,rule,,
+IA_11F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Advanced_Membrane_Materials_Research_Center,rdf:type,ResearchCenter,floor_plan.csv,rule,,
+Advanced_Membrane_Materials_Research_Center,name,Advanced Membrane Materials Research Center,floor_plan.csv,extraction,,
+Advanced_Membrane_Materials_Research_Center,nameZh,尖端薄膜材料研究中心,floor_plan.csv,extraction,,
+Advanced_Membrane_Materials_Research_Center,locatedIn,IA_11F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Advanced_Membrane_Materials_Research_Center,floor_plan.csv,extraction,,
+IA_10F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_10F,name,IA Building 10F,floor_plan.csv,rule,,
+IA_10F,floorNumber,10F,floor_plan.csv,rule,,
+IA_10F,floorLevel,10,floor_plan.csv,rule,,
+IA_10F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Office_of_Bilingual_Education_Initiatives,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Office_of_Bilingual_Education_Initiatives,name,Office of Bilingual Education Initiatives,floor_plan.csv,extraction,,
+Office_of_Bilingual_Education_Initiatives,nameZh,雙語教育推動辦公室,floor_plan.csv,extraction,,
+Office_of_Bilingual_Education_Initiatives,locatedIn,IA_10F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Office_of_Bilingual_Education_Initiatives,floor_plan.csv,extraction,,
+IA_10F_TeachersOffice,rdf:type,Room,floor_plan.csv,rule,,
+IA_10F_TeachersOffice,name,Teachers' Research Office (10F),floor_plan.csv,extraction,,
+IA_10F_TeachersOffice,nameZh,教師研究室,floor_plan.csv,extraction,,
+IA_10F_TeachersOffice,containedInPlace,IA_10F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IA_10F_TeachersOffice,floor_plan.csv,extraction,,
+IA_9F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_9F,name,IA Building 9F,floor_plan.csv,rule,,
+IA_9F,floorNumber,9F,floor_plan.csv,rule,,
+IA_9F,floorLevel,9,floor_plan.csv,rule,,
+IA_9F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+IA_9F_TeachersOffice,rdf:type,Room,floor_plan.csv,rule,,
+IA_9F_TeachersOffice,name,Teachers' Research Office (9F),floor_plan.csv,extraction,,
+IA_9F_TeachersOffice,nameZh,教師研究室,floor_plan.csv,extraction,,
+IA_9F_TeachersOffice,containedInPlace,IA_9F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IA_9F_TeachersOffice,floor_plan.csv,extraction,,
+IA_8F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_8F,name,IA Building 8F,floor_plan.csv,rule,,
+IA_8F,floorNumber,8F,floor_plan.csv,rule,,
+IA_8F,floorLevel,8,floor_plan.csv,rule,,
+IA_8F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+IA_7F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_7F,name,IA Building 7F,floor_plan.csv,rule,,
+IA_7F,floorNumber,7F,floor_plan.csv,rule,,
+IA_7F,floorLevel,7,floor_plan.csv,rule,,
+IA_7F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Onyx_Healthcare_Inc,rdf:type,Company,floor_plan.csv,rule,,
+Onyx_Healthcare_Inc,name,Onyx Healthcare Inc.,floor_plan.csv,extraction,,
+Onyx_Healthcare_Inc,nameZh,醫揚科技股份有限公司,floor_plan.csv,extraction,,
+Onyx_Healthcare_Inc,locatedIn,IA_8F,floor_plan.csv,extraction,,
+Onyx_Healthcare_Inc,locatedIn,IA_7F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Onyx_Healthcare_Inc,floor_plan.csv,extraction,,
+IA_6F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_6F,name,IA Building 6F,floor_plan.csv,rule,,
+IA_6F,floorNumber,6F,floor_plan.csv,rule,,
+IA_6F,floorLevel,6,floor_plan.csv,rule,,
+IA_6F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+IGS_NTUST_AI_GAME_Research_Center,rdf:type,ResearchCenter,floor_plan.csv,rule,,
+IGS_NTUST_AI_GAME_Research_Center,name,IGS & NTUST AI GAME Research Center,floor_plan.csv,extraction,,
+IGS_NTUST_AI_GAME_Research_Center,nameZh,鈊象臺科AI遊戲研發中心,floor_plan.csv,extraction,,
+IGS_NTUST_AI_GAME_Research_Center,locatedIn,IA_6F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IGS_NTUST_AI_GAME_Research_Center,floor_plan.csv,extraction,,
+Digital_Development_Research_Center,rdf:type,ResearchCenter,floor_plan.csv,rule,,
+Digital_Development_Research_Center,name,Digital Development Research Center,floor_plan.csv,extraction,,
+Digital_Development_Research_Center,nameZh,數位發展研究中心,floor_plan.csv,extraction,,
+Digital_Development_Research_Center,locatedIn,IA_6F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Digital_Development_Research_Center,floor_plan.csv,extraction,,
+IA_5F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_5F,name,IA Building 5F,floor_plan.csv,rule,,
+IA_5F,floorNumber,5F,floor_plan.csv,rule,,
+IA_5F,floorLevel,5,floor_plan.csv,rule,,
+IA_5F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Center_for_General_Education,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Center_for_General_Education,name,Center for General Education,floor_plan.csv,extraction,,
+Center_for_General_Education,nameZh,通識教育中心,floor_plan.csv,extraction,,
+Center_for_General_Education,locatedIn,IA_5F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Center_for_General_Education,floor_plan.csv,extraction,,
+Taiwan_Tech_Alumni_Association,rdf:type,Association,floor_plan.csv,rule,,
+Taiwan_Tech_Alumni_Association,name,Taiwan Tech Alumni Association,floor_plan.csv,extraction,,
+Taiwan_Tech_Alumni_Association,nameZh,國立臺灣科技大學校友總會,floor_plan.csv,extraction,,
+Taiwan_Tech_Alumni_Association,locatedIn,IA_5F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Taiwan_Tech_Alumni_Association,floor_plan.csv,extraction,,
+IA_5F_TeachersOffice,rdf:type,Room,floor_plan.csv,rule,,
+IA_5F_TeachersOffice,name,Teachers' Research Office (5F),floor_plan.csv,extraction,,
+IA_5F_TeachersOffice,nameZh,教師研究室,floor_plan.csv,extraction,,
+IA_5F_TeachersOffice,containedInPlace,IA_5F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IA_5F_TeachersOffice,floor_plan.csv,extraction,,
+IA_4F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_4F,name,IA Building 4F,floor_plan.csv,rule,,
+IA_4F,floorNumber,4F,floor_plan.csv,rule,,
+IA_4F,floorLevel,4,floor_plan.csv,rule,,
+IA_4F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Office_of_Industry_Academia_Collaboration,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Office_of_Industry_Academia_Collaboration,name,Office of Industry-Academia Collaboration,floor_plan.csv,extraction,,
+Office_of_Industry_Academia_Collaboration,nameZh,產學營運處,floor_plan.csv,extraction,,
+Office_of_Industry_Academia_Collaboration,locatedIn,IA_4F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Office_of_Industry_Academia_Collaboration,floor_plan.csv,extraction,,
+Taiwan_Tech_Innovation_Incubator_TII,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Taiwan_Tech_Innovation_Incubator_TII,name,Taiwan Tech Innovation Incubator (TII),floor_plan.csv,extraction,,
+Taiwan_Tech_Innovation_Incubator_TII,nameZh,創新育成中心,floor_plan.csv,extraction,,
+Taiwan_Tech_Innovation_Incubator_TII,locatedIn,IA_4F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Taiwan_Tech_Innovation_Incubator_TII,floor_plan.csv,extraction,,
+Enterprise_Service_Center,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Enterprise_Service_Center,name,Enterprise Service Center,floor_plan.csv,extraction,,
+Enterprise_Service_Center,nameZh,企業服務中心,floor_plan.csv,extraction,,
+Enterprise_Service_Center,locatedIn,IA_4F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Enterprise_Service_Center,floor_plan.csv,extraction,,
+Intellectual_Property_and_Technology_Transfer_Center,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Intellectual_Property_and_Technology_Transfer_Center,name,Intellectual Property and Technology Transfer Center,floor_plan.csv,extraction,,
+Intellectual_Property_and_Technology_Transfer_Center,nameZh,智財技轉中心,floor_plan.csv,extraction,,
+Intellectual_Property_and_Technology_Transfer_Center,locatedIn,IA_4F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Intellectual_Property_and_Technology_Transfer_Center,floor_plan.csv,extraction,,
+Taiwan_Tech_GLORIA,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Taiwan_Tech_GLORIA,name,Taiwan Tech GLORIA,floor_plan.csv,extraction,,
+Taiwan_Tech_GLORIA,nameZh,國際產學聯盟推動辦公室,floor_plan.csv,extraction,,
+Taiwan_Tech_GLORIA,locatedIn,IA_4F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Taiwan_Tech_GLORIA,floor_plan.csv,extraction,,
+IA_3F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_3F,name,IA Building 3F,floor_plan.csv,rule,,
+IA_3F,floorNumber,3F,floor_plan.csv,rule,,
+IA_3F,floorLevel,3,floor_plan.csv,rule,,
+IA_3F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,rdf:type,ResearchCenter,floor_plan.csv,rule,,
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,name,Wireless Communication and Electromagnetic Compatibility Research Center,floor_plan.csv,extraction,,
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,nameZh,無線通訊與電磁相容技術研發中心,floor_plan.csv,extraction,,
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,locatedIn,IA_3F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,floor_plan.csv,extraction,,
+Center_for_IoT_Innovation_CITI,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Center_for_IoT_Innovation_CITI,name,Center for IoT Innovation (CITI),floor_plan.csv,extraction,,
+Center_for_IoT_Innovation_CITI,nameZh,物聯網創新中心,floor_plan.csv,extraction,,
+Center_for_IoT_Innovation_CITI,locatedIn,IA_3F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Center_for_IoT_Innovation_CITI,floor_plan.csv,extraction,,
+Center_for_Sustainability_Development_and_Institutional_Research,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+Center_for_Sustainability_Development_and_Institutional_Research,name,Center for Sustainability Development and Institutional Research,floor_plan.csv,extraction,,
+Center_for_Sustainability_Development_and_Institutional_Research,nameZh,永續發展與校務研究中心,floor_plan.csv,extraction,,
+Center_for_Sustainability_Development_and_Institutional_Research,locatedIn,IA_3F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,Center_for_Sustainability_Development_and_Institutional_Research,floor_plan.csv,extraction,,
+EMI_Teaching_and_Learning_Center,rdf:type,AdministrativeUnit,floor_plan.csv,rule,,
+EMI_Teaching_and_Learning_Center,name,EMI Teaching and Learning Center,floor_plan.csv,extraction,,
+EMI_Teaching_and_Learning_Center,nameZh,EMI教學資源中心,floor_plan.csv,extraction,,
+EMI_Teaching_and_Learning_Center,locatedIn,IA_3F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,EMI_Teaching_and_Learning_Center,floor_plan.csv,extraction,,
+IA_2F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_2F,name,IA Building 2F,floor_plan.csv,rule,,
+IA_2F,floorNumber,2F,floor_plan.csv,rule,,
+IA_2F,floorLevel,2,floor_plan.csv,rule,,
+IA_2F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+TACC,locatedIn,IA_2F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,TACC,floor_plan.csv,extraction,,
+TWISC_NTUST,locatedIn,IA_2F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,TWISC_NTUST,floor_plan.csv,extraction,,
+IA_1F,rdf:type,Floor,floor_plan.csv,rule,,
+IA_1F,name,IA Building 1F,floor_plan.csv,rule,,
+IA_1F,floorNumber,1F,floor_plan.csv,rule,,
+IA_1F,floorLevel,1,floor_plan.csv,rule,,
+IA_1F,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+IA_Cafeteria,rdf:type,Facility,floor_plan.csv,rule,,
+IA_Cafeteria,name,IA Cafeteria,floor_plan.csv,extraction,,
+IA_Cafeteria,nameZh,醫揚餐廳,floor_plan.csv,extraction,,
+IA_Cafeteria,containedInPlace,IA_1F,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IA_Cafeteria,floor_plan.csv,extraction,,
+IA_B1,rdf:type,Floor,floor_plan.csv,rule,,
+IA_B1,name,IA Building B1,floor_plan.csv,rule,,
+IA_B1,floorNumber,B1,floor_plan.csv,rule,,
+IA_B1,floorLevel,-1,floor_plan.csv,rule,,
+IA_B1,containedInPlace,IA_Building,floor_plan.csv,rule,,every floor on the sign belongs to the building named on the sign
+IA_B1_TeachersOffice,rdf:type,Room,floor_plan.csv,rule,,
+IA_B1_TeachersOffice,name,Teachers' Research Office (B1),floor_plan.csv,extraction,,
+IA_B1_TeachersOffice,nameZh,教師研究室,floor_plan.csv,extraction,,
+IA_B1_TeachersOffice,containedInPlace,IA_B1,floor_plan.csv,extraction,,
+IA_FloorDirectory,mentions,IA_B1_TeachersOffice,floor_plan.csv,extraction,,
+IA_Tour,rdf:type,VRTour,tour_url.txt,extraction,,
+IA_Tour,name,VR tour 'Final Project',tour_url.txt,extraction,,
+IA_Tour,url,https://livetour.istaging.com/9369e4ab-f11a-40d5-a7d4-9ddd2ae29cc9,tour_url.txt,extraction,,
+R1,rdf:type,VRPanorama,tour.txt,extraction,,
+R1,name,R1 IA Building entrance,tour.txt,extraction,,
+R1,description,"Building entrance, plaza, outdoor courts, OUISA Coffee next to entrance",tour.txt,extraction,,
+R1,verified,True,tour.txt,extraction,,
+R1,nameZh,醫陽大樓入口,tour.txt,extraction,,
+R1,panoramaInTour,IA_Tour,tour.txt,extraction,,
+IA_Entrance,rdf:type,Place,tour.txt,extraction,,
+IA_Entrance,name,IA Building entrance,tour.txt,extraction,,
+IA_Entrance,nameZh,醫陽大樓入口,tour.txt,extraction,,
+R1,panoramaOf,IA_Entrance,tour.txt,extraction,,
+IA_Entrance,containedInPlace,IA_Building,tour.txt,extraction,,tour header 'Building: IA Building'
+OUISA_Coffee,rdf:type,Facility,tour.txt,extraction,,
+OUISA_Coffee,name,OUISA Coffee,tour.txt,extraction,,
+OUISA_Coffee,nextTo,IA_Entrance,tour.txt,extraction,,
+R2,rdf:type,VRPanorama,tour.txt,extraction,,
+R2,name,R2 IA Building elevator lobby,tour.txt,extraction,,
+R2,description,Elevator lobby with floor directory (樓層總表),tour.txt,extraction,,
+R2,verified,True,tour.txt,extraction,,
+R2,nameZh,電梯入口,tour.txt,extraction,,
+R2,panoramaInTour,IA_Tour,tour.txt,extraction,,
+IA_ElevatorLobby,rdf:type,Place,tour.txt,extraction,,
+IA_ElevatorLobby,name,IA Building elevator lobby,tour.txt,extraction,,
+IA_ElevatorLobby,nameZh,電梯入口,tour.txt,extraction,,
+R2,panoramaOf,IA_ElevatorLobby,tour.txt,extraction,,
+IA_ElevatorLobby,containedInPlace,IA_Building,tour.txt,extraction,,tour header 'Building: IA Building'
+R2,depicts,IA_FloorDirectory,tour.txt,extraction,,the sign is visible in the panorama (not a tag)
+R3,rdf:type,VRPanorama,tour.txt,extraction,,
+R3,name,R3 Lab entrance,tour.txt,extraction,,
+R3,description,Lab door with plaque (TWISC),tour.txt,extraction,,
+R3,verified,True,tour.txt,extraction,,
+R3,nameZh,實驗室入口,tour.txt,extraction,,
+R3,panoramaInTour,IA_Tour,tour.txt,extraction,,
+Lab_Entrance,rdf:type,Room,tour.txt,extraction,,
+Lab_Entrance,name,Lab entrance,tour.txt,extraction,,
+Lab_Entrance,nameZh,實驗室入口,tour.txt,extraction,,
+R3,panoramaOf,Lab_Entrance,tour.txt,extraction,,
+Lab_Entrance,containedInPlace,IA_Building,tour.txt,extraction,,tour header 'Building: IA Building'
+R3,depicts,TWISC_NTUST,tour.txt,extraction,,"plaque in the panorama, not a tag; header: 'TWISC (Taiwan Information Security Center at NTUST)'"
+R4,rdf:type,VRPanorama,tour.txt,extraction,,
+R4,name,R4 Lab (open office),tour.txt,extraction,,
+R4,description,Open lab office with desks,tour.txt,extraction,,
+R4,verified,True,tour.txt,extraction,,
+R4,nameZh,實驗室,tour.txt,extraction,,
+R4,panoramaInTour,IA_Tour,tour.txt,extraction,,
+Lab_Office,rdf:type,Room,tour.txt,extraction,,
+Lab_Office,name,Lab (open office),tour.txt,extraction,,
+Lab_Office,nameZh,實驗室,tour.txt,extraction,,
+R4,panoramaOf,Lab_Office,tour.txt,extraction,,
+Lab_Office,containedInPlace,IA_Building,tour.txt,extraction,,tour header 'Building: IA Building'
+R5,rdf:type,VRPanorama,tour.txt,extraction,,
+R5,name,R5 Meeting room,tour.txt,extraction,,
+R5,description,"Meeting room with projector screen, gym equipment in the corner",tour.txt,extraction,,
+R5,verified,True,tour.txt,extraction,,
+R5,nameZh,會議室,tour.txt,extraction,,
+R5,panoramaInTour,IA_Tour,tour.txt,extraction,,
+Lab_MeetingRoom,rdf:type,Room,tour.txt,extraction,,
+Lab_MeetingRoom,name,Meeting room,tour.txt,extraction,,
+Lab_MeetingRoom,nameZh,會議室,tour.txt,extraction,,
+R5,panoramaOf,Lab_MeetingRoom,tour.txt,extraction,,
+Lab_MeetingRoom,containedInPlace,IA_Building,tour.txt,extraction,,tour header 'Building: IA Building'
+R1,leadsTo,R2,tour.txt,extraction,,icon: left arrow near the coffee shop; verified: True
+R2,leadsTo,R1,tour.txt,extraction,,icon: circular icon beside the glass door; verified: True
+R2,leadsTo,R3,tour.txt,extraction,,icon: up arrow in front of the elevators; verified: True
+R3,leadsTo,R2,tour.txt,extraction,,icon: circular icon next to the red cabinet; verified: True
+R3,leadsTo,R4,tour.txt,extraction,,icon: up arrow at the lab front door; verified: True
+R3,leadsTo,R5,tour.txt,extraction,,icon: up arrow at the side door; verified: True
+R4,leadsTo,R3,tour.txt,extraction,,icon: circular icon at the end of the corridor; verified: True
+R4,leadsTo,R5,tour.txt,extraction,,icon: circular icon at the door by the boxes; verified: True
+R5,leadsTo,R3,tour.txt,extraction,,icon: circular icon on the far wall; verified: True
+R5,leadsTo,R4,tour.txt,extraction,,icon: up arrow near the mirror shelves; verified: True
+T1,rdf:type,SingleTag,tour.txt,rule,,
+T1,name,T1 Single tag: 醫陽大樓入口,tour.txt,extraction,,
+T1,tagType,Single,tour.txt,extraction,,
+T1,description,"the building entrance (category label: 校園建築), has a ""了解更多"" button. Status: [VERIFIED] button target not opened",tour.txt,extraction,,
+T1,verified,True,tour.txt,extraction,,
+R1,hasTag,T1,tour.txt,extraction,,
+T1,talksAbout,IA_Entrance,tour.txt,extraction,,
+T2,rdf:type,VideoTag,tour.txt,rule,,
+T2,name,"T2 Video tag: news video about Cloudflare outage (embedded, plays inside scene)",tour.txt,extraction,,
+T2,tagType,Video,tour.txt,extraction,,
+T2,description,cybersecurity topic. Status: [VERIFIED] seen as in-scene video,tour.txt,extraction,,
+T2,verified,True,tour.txt,extraction,,
+R3,hasTag,T2,tour.txt,extraction,,
+Topic_CloudflareOutage,rdf:type,Topic,tour.txt,extraction,,
+Topic_CloudflareOutage,name,Cloudflare outage,tour.txt,extraction,,
+T2,talksAbout,Topic_CloudflareOutage,tour.txt,extraction,,
+Topic_CloudflareOutage,broader,Topic_Cybersecurity,tour.txt,extraction,,'cybersecurity topic'
+T3,rdf:type,WebTag,tour.txt,rule,,
+T3,name,T3 Web tag: 臺灣資安科技研究中心網站,tour.txt,extraction,,
+T3,tagType,Web,tour.txt,extraction,,
+T3,description,"Taiwan Academic Cybersecurity Center website, https://www.tacc.tw/Index (embed mode). Status: [VERIFIED] the page shows a broken/blank frame when opened",tour.txt,extraction,,
+T3,verified,True,tour.txt,extraction,,
+R4,hasTag,T3,tour.txt,extraction,,
+T3,talksAbout,TACC,tour.txt,extraction,,
+T3,talksAbout,Web_tacc_index,tour.txt,extraction,,
+T4,rdf:type,ImageTag,tour.txt,rule,,
+T4,name,T4 Image tag: 每周三會開實驗室例行會議,tour.txt,extraction,,
+T4,tagType,Image,tour.txt,extraction,,
+T4,description,"weekly lab meeting, photo of members and projector. Status: [VERIFIED]",tour.txt,extraction,,
+T4,verified,True,tour.txt,extraction,,
+R5,hasTag,T4,tour.txt,extraction,,
+Event_WeeklyLabMeeting,rdf:type,Meeting,tour.txt,extraction,,
+Event_WeeklyLabMeeting,name,Weekly lab meeting,tour.txt,extraction,,
+T4,talksAbout,Event_WeeklyLabMeeting,tour.txt,extraction,,
+Event_WeeklyLabMeeting,recurrence,weekly on Wednesday,tour.txt,extraction,,
+T5,rdf:type,PDFTag,tour.txt,rule,,
+T5,name,"T5 PDF tag: NTUST 資訊安全政策 (Information Security Policy), 2 pages",tour.txt,extraction,,
+T5,tagType,PDF,tour.txt,extraction,,
+T5,description,NTUST information security policy. Status: [VERIFIED],tour.txt,extraction,,
+T5,verified,True,tour.txt,extraction,,
+R5,hasTag,T5,tour.txt,extraction,,
+T5,talksAbout,NTUST_ISP,tour.txt,extraction,,
+NTUST_ISP,pageCount,2,tour.txt,extraction,,
+T6,rdf:type,MultiTag,tour.txt,rule,,
+T6,name,"T6 Multi tag: outdoor courts (two items: 籃球場 (basketball court) and 排球場 (volleyball court); descriptions are small text, please re-read)",tour.txt,extraction,,
+T6,tagType,Multi,tour.txt,extraction,,
+T6,description,campus sports facilities next to the building. Status: [VERIFIED] tag icon beside the trees,tour.txt,extraction,,
+T6,verified,True,tour.txt,extraction,,
+R1,hasTag,T6,tour.txt,extraction,,
+BasketballCourt,rdf:type,Facility,tour.txt,extraction,,
+BasketballCourt,name,Basketball court,tour.txt,extraction,,
+T6,talksAbout,BasketballCourt,tour.txt,extraction,,
+VolleyballCourt,rdf:type,Facility,tour.txt,extraction,,
+VolleyballCourt,name,Volleyball court,tour.txt,extraction,,
+T6,talksAbout,VolleyballCourt,tour.txt,extraction,,
+BasketballCourt,nextTo,IA_Building,tour.txt,extraction,,'campus sports facilities next to the building'
+VolleyballCourt,nextTo,IA_Building,tour.txt,extraction,,'campus sports facilities next to the building'
+P01,memberOf,TWISC_NTUST,twisc_ntust_members.txt,inferred,R5,P01 directs TWISC_NTUST
+DeptIM,partOf,NTUST,twisc_ntust_members.txt,inferred,R5,DeptIM subOrganizationOf NTUST
+DeptIM,hasMember,P01,twisc_ntust_members.txt,inferred,R2,P01 memberOf DeptIM
+TWISC_NTUST,hasMember,P02,twisc_ntust_members.txt,inferred,R2,P02 memberOf TWISC_NTUST
+DeptIM,hasMember,P02,twisc_ntust_members.txt,inferred,R2,P02 memberOf DeptIM
+TWISC_NTUST,hasMember,P03,twisc_ntust_members.txt,inferred,R2,P03 memberOf TWISC_NTUST
+DeptIM,hasMember,P03,twisc_ntust_members.txt,inferred,R2,P03 memberOf DeptIM
+TWISC_NTUST,hasMember,P04,twisc_ntust_members.txt,inferred,R2,P04 memberOf TWISC_NTUST
+DeptCSIE,partOf,NTUST,twisc_ntust_members.txt,inferred,R5,DeptCSIE subOrganizationOf NTUST
+DeptCSIE,hasMember,P04,twisc_ntust_members.txt,inferred,R2,P04 memberOf DeptCSIE
+TWISC_NTUST,hasMember,P05,twisc_ntust_members.txt,inferred,R2,P05 memberOf TWISC_NTUST
+DeptIM,hasMember,P05,twisc_ntust_members.txt,inferred,R2,P05 memberOf DeptIM
+TWISC_NTUST,hasMember,P06,twisc_ntust_members.txt,inferred,R2,P06 memberOf TWISC_NTUST
+DeptCSIE,hasMember,P06,twisc_ntust_members.txt,inferred,R2,P06 memberOf DeptCSIE
+TWISC_NTUST,hasMember,P07,twisc_ntust_members.txt,inferred,R2,P07 memberOf TWISC_NTUST
+DeptCSIE,hasMember,P07,twisc_ntust_members.txt,inferred,R2,P07 memberOf DeptCSIE
+TWISC_NTUST,hasMember,P08,twisc_ntust_members.txt,inferred,R2,P08 memberOf TWISC_NTUST
+DeptCSIE,hasMember,P08,twisc_ntust_members.txt,inferred,R2,P08 memberOf DeptCSIE
+TWISC_NTUST,hasMember,P09,twisc_ntust_members.txt,inferred,R2,P09 memberOf TWISC_NTUST
+DeptIM,hasMember,P09,twisc_ntust_members.txt,inferred,R2,P09 memberOf DeptIM
+TWISC_NTUST,hasMember,P10,twisc_ntust_members.txt,inferred,R2,P10 memberOf TWISC_NTUST
+DeptCSIE,hasMember,P10,twisc_ntust_members.txt,inferred,R2,P10 memberOf DeptCSIE
+TWISC_NTUST,hasMember,P11,twisc_ntust_members.txt,inferred,R2,P11 memberOf TWISC_NTUST
+DeptIM,hasMember,P11,twisc_ntust_members.txt,inferred,R2,P11 memberOf DeptIM
+TWISC_NTUST,hasMember,P12,twisc_ntust_members.txt,inferred,R2,P12 memberOf TWISC_NTUST
+DeptIM,hasMember,P12,twisc_ntust_members.txt,inferred,R2,P12 memberOf DeptIM
+TWISC_NTUST,hasMember,P13,twisc_ntust_members.txt,inferred,R2,P13 memberOf TWISC_NTUST
+DeptIM,hasMember,P13,twisc_ntust_members.txt,inferred,R2,P13 memberOf DeptIM
+TWISC_NTUST,hasMember,P14,twisc_ntust_members.txt,inferred,R2,P14 memberOf TWISC_NTUST
+TACC,partOf,NSTC,tacc_index.txt,inferred,R5,TACC subOrganizationOf NSTC
+Academia_Sinica_Research_Center_for_IT_Innovation,partOf,Academia_Sinica,tacc_index.txt,inferred,R5,Academia_Sinica_Research_Center_for_IT_Innovation subOrganizationOf Academia_Sinica
+NTU_Cybersecurity_Research_Center,partOf,NTU,tacc_index.txt,inferred,R5,NTU_Cybersecurity_Research_Center subOrganizationOf NTU
+NSYSU_Information_Security_Research_Center,partOf,NSYSU,tacc_index.txt,inferred,R5,NSYSU_Information_Security_Research_Center subOrganizationOf NSYSU
+NYCU_Dept_of_Computer_Science,partOf,NYCU,tacc_index.txt,inferred,R5,NYCU_Dept_of_Computer_Science subOrganizationOf NYCU
+NCKU_Dept_of_Electrical_Engineering,partOf,NCKU,tacc_index.txt,inferred,R5,NCKU_Dept_of_Electrical_Engineering subOrganizationOf NCKU
+NTUT_Cybersecurity_R_D_Center,partOf,NTUT,tacc_index.txt,inferred,R5,NTUT_Cybersecurity_R_D_Center subOrganizationOf NTUT
+TWISC_NTUST,partnerOf,TWISC,twisc_home.txt,inferred,R5,TWISC_NTUST partnerCenterOf TWISC
+NYCU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NYCU
+NCKU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NCKU
+NTU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NTU
+NCHU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NCHU
+NSYSU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NSYSU
+NTHU,partnerOf,TWISC,twisc_home.txt,inferred,R6,TWISC partnerOf NTHU
+MgmtBuilding_3F,partOf,MgmtBuilding,ntust_im_dept_home.txt,inferred,R5,MgmtBuilding_3F containedInPlace MgmtBuilding
+Room_MA305,partOf,MgmtBuilding_3F,ntust_im_dept_home.txt,inferred,R5,Room_MA305 containedInPlace MgmtBuilding_3F
+ISC,partOf,NTUST,ntust_information_security_policy.txt,inferred,R5,ISC subOrganizationOf NTUST
+CIC,partOf,NTUST,ntust_information_security_policy.txt,inferred,R5,CIC subOrganizationOf NTUST
+ISP_Rule01,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule01 ruleOf NTUST_ISP
+ISP_Rule02,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule02 ruleOf NTUST_ISP
+ISP_Rule03,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule03 ruleOf NTUST_ISP
+ISP_Rule04,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule04 ruleOf NTUST_ISP
+ISP_Rule05,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule05 ruleOf NTUST_ISP
+ISP_Rule06,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule06 ruleOf NTUST_ISP
+ISP_Rule07,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule07 ruleOf NTUST_ISP
+ISP_Rule08,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule08 ruleOf NTUST_ISP
+ISP_Rule09,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule09 ruleOf NTUST_ISP
+ISP_Rule10,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule10 ruleOf NTUST_ISP
+ISP_Rule11,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule11 ruleOf NTUST_ISP
+ISP_Rule12,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule12 ruleOf NTUST_ISP
+ISP_Rule13,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule13 ruleOf NTUST_ISP
+ISP_Rule14,partOf,NTUST_ISP,ntust_information_security_policy.txt,inferred,R5,ISP_Rule14 ruleOf NTUST_ISP
+IA_11F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_11F containedInPlace IA_Building
+IA_10F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_10F containedInPlace IA_Building
+IA_10F_TeachersOffice,partOf,IA_10F,floor_plan.csv,inferred,R5,IA_10F_TeachersOffice containedInPlace IA_10F
+IA_9F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_9F containedInPlace IA_Building
+IA_9F_TeachersOffice,partOf,IA_9F,floor_plan.csv,inferred,R5,IA_9F_TeachersOffice containedInPlace IA_9F
+IA_8F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_8F containedInPlace IA_Building
+IA_7F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_7F containedInPlace IA_Building
+IA_6F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_6F containedInPlace IA_Building
+IA_5F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_5F containedInPlace IA_Building
+IA_5F_TeachersOffice,partOf,IA_5F,floor_plan.csv,inferred,R5,IA_5F_TeachersOffice containedInPlace IA_5F
+IA_4F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_4F containedInPlace IA_Building
+IA_3F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_3F containedInPlace IA_Building
+IA_2F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_2F containedInPlace IA_Building
+IA_1F,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_1F containedInPlace IA_Building
+IA_Cafeteria,partOf,IA_1F,floor_plan.csv,inferred,R5,IA_Cafeteria containedInPlace IA_1F
+IA_B1,partOf,IA_Building,floor_plan.csv,inferred,R5,IA_B1 containedInPlace IA_Building
+IA_B1_TeachersOffice,partOf,IA_B1,floor_plan.csv,inferred,R5,IA_B1_TeachersOffice containedInPlace IA_B1
+R1,partOf,IA_Tour,tour.txt,inferred,R5,R1 panoramaInTour IA_Tour
+IA_Entrance,partOf,IA_Building,tour.txt,inferred,R5,IA_Entrance containedInPlace IA_Building
+IA_Entrance,nextTo,OUISA_Coffee,tour.txt,inferred,R6,OUISA_Coffee nextTo IA_Entrance
+R2,partOf,IA_Tour,tour.txt,inferred,R5,R2 panoramaInTour IA_Tour
+IA_ElevatorLobby,partOf,IA_Building,tour.txt,inferred,R5,IA_ElevatorLobby containedInPlace IA_Building
+R3,partOf,IA_Tour,tour.txt,inferred,R5,R3 panoramaInTour IA_Tour
+Lab_Entrance,partOf,IA_Building,tour.txt,inferred,R5,Lab_Entrance containedInPlace IA_Building
+R4,partOf,IA_Tour,tour.txt,inferred,R5,R4 panoramaInTour IA_Tour
+Lab_Office,partOf,IA_Building,tour.txt,inferred,R5,Lab_Office containedInPlace IA_Building
+R5,partOf,IA_Tour,tour.txt,inferred,R5,R5 panoramaInTour IA_Tour
+Lab_MeetingRoom,partOf,IA_Building,tour.txt,inferred,R5,Lab_MeetingRoom containedInPlace IA_Building
+T1,tagIn,R1,tour.txt,inferred,R2,R1 hasTag T1
+T2,tagIn,R3,tour.txt,inferred,R2,R3 hasTag T2
+T3,tagIn,R4,tour.txt,inferred,R2,R4 hasTag T3
+T4,tagIn,R5,tour.txt,inferred,R2,R5 hasTag T4
+T5,tagIn,R5,tour.txt,inferred,R2,R5 hasTag T5
+T6,tagIn,R1,tour.txt,inferred,R2,R1 hasTag T6
+IA_Building,nextTo,BasketballCourt,tour.txt,inferred,R6,BasketballCourt nextTo IA_Building
+IA_Building,nextTo,VolleyballCourt,tour.txt,inferred,R6,VolleyballCourt nextTo IA_Building
+Room_MA305,partOf,MgmtBuilding,ntust_im_dept_home.txt,inferred,R1,Room_MA305 partOf MgmtBuilding_3F & MgmtBuilding_3F partOf MgmtBuilding
+IA_10F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_10F_TeachersOffice partOf IA_10F & IA_10F partOf IA_Building
+IA_9F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_9F_TeachersOffice partOf IA_9F & IA_9F partOf IA_Building
+IA_5F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_5F_TeachersOffice partOf IA_5F & IA_5F partOf IA_Building
+IA_Cafeteria,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_Cafeteria partOf IA_1F & IA_1F partOf IA_Building
+IA_B1_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_B1_TeachersOffice partOf IA_B1 & IA_B1 partOf IA_Building
+Room_MA305,containedInPlace,MgmtBuilding,ntust_im_dept_home.txt,inferred,R1,Room_MA305 containedInPlace MgmtBuilding_3F & MgmtBuilding_3F containedInPlace MgmtBuilding
+IA_10F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_10F_TeachersOffice containedInPlace IA_10F & IA_10F containedInPlace IA_Building
+IA_9F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_9F_TeachersOffice containedInPlace IA_9F & IA_9F containedInPlace IA_Building
+IA_5F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_5F_TeachersOffice containedInPlace IA_5F & IA_5F containedInPlace IA_Building
+IA_Cafeteria,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_Cafeteria containedInPlace IA_1F & IA_1F containedInPlace IA_Building
+IA_B1_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_B1_TeachersOffice containedInPlace IA_B1 & IA_B1 containedInPlace IA_Building
+P01,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P01 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P02,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P02 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P03,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P03 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P04,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P04 memberOf DeptCSIE & DeptCSIE subOrganizationOf NTUST
+P05,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P05 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P06,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P06 memberOf DeptCSIE & DeptCSIE subOrganizationOf NTUST
+P07,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P07 memberOf DeptCSIE & DeptCSIE subOrganizationOf NTUST
+P08,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P08 memberOf DeptCSIE & DeptCSIE subOrganizationOf NTUST
+P09,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P09 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P10,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P10 memberOf DeptCSIE & DeptCSIE subOrganizationOf NTUST
+P11,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P11 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P12,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P12 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+P13,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P13 memberOf DeptIM & DeptIM subOrganizationOf NTUST
+DeptIM,locatedIn,MgmtBuilding_3F,ntust_im_dept_home.txt,inferred,R4,DeptIM locatedIn Room_MA305 & Room_MA305 containedInPlace MgmtBuilding_3F
+Advanced_Membrane_Materials_Research_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Advanced_Membrane_Materials_Research_Center locatedIn IA_11F & IA_11F containedInPlace IA_Building
+Office_of_Bilingual_Education_Initiatives,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Office_of_Bilingual_Education_Initiatives locatedIn IA_10F & IA_10F containedInPlace IA_Building
+Onyx_Healthcare_Inc,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Onyx_Healthcare_Inc locatedIn IA_8F & IA_8F containedInPlace IA_Building
+IGS_NTUST_AI_GAME_Research_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,IGS_NTUST_AI_GAME_Research_Center locatedIn IA_6F & IA_6F containedInPlace IA_Building
+Digital_Development_Research_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Digital_Development_Research_Center locatedIn IA_6F & IA_6F containedInPlace IA_Building
+Center_for_General_Education,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Center_for_General_Education locatedIn IA_5F & IA_5F containedInPlace IA_Building
+Taiwan_Tech_Alumni_Association,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Taiwan_Tech_Alumni_Association locatedIn IA_5F & IA_5F containedInPlace IA_Building
+Office_of_Industry_Academia_Collaboration,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Office_of_Industry_Academia_Collaboration locatedIn IA_4F & IA_4F containedInPlace IA_Building
+Taiwan_Tech_Innovation_Incubator_TII,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Taiwan_Tech_Innovation_Incubator_TII locatedIn IA_4F & IA_4F containedInPlace IA_Building
+Enterprise_Service_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Enterprise_Service_Center locatedIn IA_4F & IA_4F containedInPlace IA_Building
+Intellectual_Property_and_Technology_Transfer_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Intellectual_Property_and_Technology_Transfer_Center locatedIn IA_4F & IA_4F containedInPlace IA_Building
+Taiwan_Tech_GLORIA,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Taiwan_Tech_GLORIA locatedIn IA_4F & IA_4F containedInPlace IA_Building
+Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Wireless_Communication_and_Electromagnetic_Compatibility_Research_Center locatedIn IA_3F & IA_3F containedInPlace IA_Building
+Center_for_IoT_Innovation_CITI,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Center_for_IoT_Innovation_CITI locatedIn IA_3F & IA_3F containedInPlace IA_Building
+Center_for_Sustainability_Development_and_Institutional_Research,locatedIn,IA_Building,floor_plan.csv,inferred,R4,Center_for_Sustainability_Development_and_Institutional_Research locatedIn IA_3F & IA_3F containedInPlace IA_Building
+EMI_Teaching_and_Learning_Center,locatedIn,IA_Building,floor_plan.csv,inferred,R4,EMI_Teaching_and_Learning_Center locatedIn IA_3F & IA_3F containedInPlace IA_Building
+TACC,locatedIn,IA_Building,floor_plan.csv,inferred,R4,TACC locatedIn IA_2F & IA_2F containedInPlace IA_Building
+TWISC_NTUST,locatedIn,IA_Building,floor_plan.csv,inferred,R4,TWISC_NTUST locatedIn IA_2F & IA_2F containedInPlace IA_Building
+TWISC_NTUST,hasMember,P01,twisc_ntust_members.txt,inferred,R2,P01 memberOf TWISC_NTUST
+TWISC,partnerOf,TWISC_NTUST,twisc_home.txt,inferred,R6,TWISC_NTUST partnerOf TWISC
+DeptIM,locatedIn,MgmtBuilding,ntust_im_dept_home.txt,inferred,R4,DeptIM locatedIn Room_MA305 & Room_MA305 containedInPlace MgmtBuilding

@@ -1,0 +1,10 @@
+SOURCE: https://www.ntust.edu.tw/var/file/0/1000/img/3/231377521.pdf   (read 2026-12-14; AI-extracted summary, not verbatim)
+This is the PDF that matches the PDF tag in the VR tour (NTUST Information Security Policy, 國立臺灣科技大學資訊安全政策).
+
+History: adopted by the Information Security Committee 2011-04-08; revised 2013-10-25 and 2022-07-21.
+Structure: 壹 Purpose; 貳 Security principles (14 numbered rules + goals and scope); 參 Review and promotion; 肆 Promulgation and amendment.
+Purpose: strengthen NTUST's information security framework and provide secure, efficient services.
+Goals and scope: protect confidentiality, integrity, availability, legal compliance, user privacy. Covers faculty, staff, students and outsourced vendor staff who use university information assets. Guards against human error, deliberate sabotage, natural disasters.
+Roles/units: Information Security Committee (資訊安全委員會) reviews the policy and runs the security management system; Computer and Information Center (電子計算機中心) handles technical controls, incident support, continuity plans, backups; President (校長) approves the policy after committee review.
+Rules (summary): 1 committee reviews and manages; 2 the Center supports technical controls; 3 comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act; 4 appropriate use of resources; 5 outsourcing: assess risk, contract terms, confidentiality agreements for restricted-level work; 6 role-based security training; 7 careful handling of personal data; 8 licensed software, avoid unknown downloads; 9 set own password, never share; 10 antivirus, report unremovable viruses to the Center; 11 incident reporting and response procedures; 12 continuity plans for core systems tested at least yearly; 13 back up critical systems at least yearly, keep logs at least six months; 14 violations handled under law or school discipline.
+Review: at least yearly; announced by writing, email, website or other means.

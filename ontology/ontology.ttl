@@ -1,0 +1,673 @@
+@prefix iakg: <http://example.org/iakg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/iakg> a owl:Ontology ;
+    rdfs:label "IA Building Cybersecurity Ontology" ;
+    rdfs:comment "Ontology for the IA Building (NTUST), its cybersecurity units, people, policy and VR tour. See ontology.md." .
+
+iakg:AcademicEvent a owl:Class ;
+    rdfs:label "AcademicEvent" ;
+    rdfs:comment "A workshop, forum or conference." ;
+    rdfs:subClassOf iakg:Event .
+
+iakg:AdministrativeUnit a owl:Class ;
+    rdfs:label "AdministrativeUnit" ;
+    rdfs:comment "An office or service unit (incubator, technology transfer, IT center)." ;
+    rdfs:subClassOf iakg:Organization,
+        schema:Organization .
+
+iakg:AssistantProfessor a owl:Class ;
+    rdfs:label "AssistantProfessor" ;
+    rdfs:comment "Title 'Assistant Professor'." ;
+    rdfs:subClassOf iakg:Professor .
+
+iakg:AssociateProfessor a owl:Class ;
+    rdfs:label "AssociateProfessor" ;
+    rdfs:comment "Title 'Associate Professor'." ;
+    rdfs:subClassOf iakg:Professor .
+
+iakg:Association a owl:Class ;
+    rdfs:label "Association" ;
+    rdfs:comment "A membership association, e.g. the alumni association." ;
+    rdfs:subClassOf iakg:Organization,
+        schema:Organization .
+
+iakg:Building a owl:Class ;
+    rdfs:label "Building" ;
+    rdfs:comment "A building, e.g. the IA Building." ;
+    rdfs:subClassOf iakg:Place,
+        schema:Place .
+
+iakg:Committee a owl:Class ;
+    rdfs:label "Committee" ;
+    rdfs:comment "A decision body, e.g. the Information Security Committee." ;
+    rdfs:subClassOf iakg:Organization,
+        schema:Organization .
+
+iakg:Company a owl:Class ;
+    rdfs:label "Company" ;
+    rdfs:comment "A private company, e.g. Onyx Healthcare Inc." ;
+    rdfs:subClassOf iakg:Organization ;
+    owl:equivalentClass schema:Corporation .
+
+iakg:Department a owl:Class ;
+    rdfs:label "Department" ;
+    rdfs:comment "An academic department inside a university." ;
+    rdfs:subClassOf iakg:Organization,
+        schema:Organization .
+
+iakg:DistinguishedProfessor a owl:Class ;
+    rdfs:label "DistinguishedProfessor" ;
+    rdfs:comment "Title 'Distinguished Professor' (a full professor with an honorary rank)." ;
+    rdfs:subClassOf iakg:FullProfessor .
+
+iakg:Facility a owl:Class ;
+    rdfs:label "Facility" ;
+    rdfs:comment "A shared facility: cafeteria, coffee shop, sports court." ;
+    rdfs:subClassOf iakg:Place,
+        schema:Place .
+
+iakg:GovernmentAgency a owl:Class ;
+    rdfs:label "GovernmentAgency" ;
+    rdfs:comment "A government body, e.g. NSTC." ;
+    rdfs:subClassOf iakg:Organization ;
+    owl:equivalentClass schema:GovernmentOrganization .
+
+iakg:ImageTag a owl:Class ;
+    rdfs:label "ImageTag" ;
+    rdfs:comment "iStaging tag type 'Image'." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:Meeting a owl:Class ;
+    rdfs:label "Meeting" ;
+    rdfs:comment "A (recurring) meeting, e.g. the weekly lab meeting." ;
+    rdfs:subClassOf iakg:Event .
+
+iakg:MultiTag a owl:Class ;
+    rdfs:label "MultiTag" ;
+    rdfs:comment "iStaging tag type 'Multi' (several items in one tag)." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:PDFTag a owl:Class ;
+    rdfs:label "PDFTag" ;
+    rdfs:comment "iStaging tag type 'PDF'." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:Researcher a owl:Class ;
+    rdfs:label "Researcher" ;
+    rdfs:comment "A person with a researcher position but no professor title." ;
+    rdfs:subClassOf iakg:Person .
+
+iakg:Room a owl:Class ;
+    rdfs:label "Room" ;
+    rdfs:comment "A room or set of rooms, e.g. Teachers' Research Office, Room MA305, the lab." ;
+    rdfs:subClassOf iakg:Place ;
+    skos:closeMatch schema:Room .
+
+iakg:Signage a owl:Class ;
+    rdfs:label "Signage" ;
+    rdfs:comment "A physical sign, e.g. the IA Building floor directory." ;
+    rdfs:subClassOf iakg:Document .
+
+iakg:SingleTag a owl:Class ;
+    rdfs:label "SingleTag" ;
+    rdfs:comment "iStaging tag type 'Single' (one text card)." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:University a owl:Class ;
+    rdfs:label "University" ;
+    rdfs:comment "A degree-granting university, e.g. NTUST." ;
+    rdfs:subClassOf iakg:Organization ;
+    owl:equivalentClass schema:CollegeOrUniversity .
+
+iakg:VideoTag a owl:Class ;
+    rdfs:label "VideoTag" ;
+    rdfs:comment "iStaging tag type 'Video'." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:WebTag a owl:Class ;
+    rdfs:label "WebTag" ;
+    rdfs:comment "iStaging tag type 'Web' (embedded web page)." ;
+    rdfs:subClassOf iakg:VRTag .
+
+iakg:address a owl:DatatypeProperty ;
+    rdfs:label "address" ;
+    rdfs:comment "Postal address as written." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Organization iakg:Place ) ] ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:address .
+
+iakg:approves a owl:ObjectProperty ;
+    rdfs:label "approves" ;
+    rdfs:comment "Who approves the policy." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Role iakg:Person ) ] ;
+    rdfs:range iakg:Policy .
+
+iakg:broader a owl:ObjectProperty ;
+    rdfs:label "broader" ;
+    rdfs:comment "Topic hierarchy (Cloudflare outage -> cybersecurity)." ;
+    rdfs:domain iakg:Topic ;
+    rdfs:range iakg:Topic ;
+    owl:equivalentProperty skos:broader .
+
+iakg:compliesWith a owl:ObjectProperty ;
+    rdfs:label "compliesWith" ;
+    rdfs:comment "Policy rule requires compliance with a law." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Policy iakg:PolicyRule ) ] ;
+    rdfs:range iakg:Law .
+
+iakg:conductedBy a owl:ObjectProperty ;
+    rdfs:label "conductedBy" ;
+    rdfs:comment "Which organization runs the project." ;
+    rdfs:domain iakg:Project ;
+    rdfs:range iakg:Organization .
+
+iakg:dateAdopted a owl:DatatypeProperty ;
+    rdfs:label "dateAdopted" ;
+    rdfs:comment "Date first adopted." ;
+    rdfs:domain iakg:Policy ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf schema:dateCreated .
+
+iakg:dateRevised a owl:DatatypeProperty ;
+    rdfs:label "dateRevised" ;
+    rdfs:comment "Date of a revision (can repeat)." ;
+    rdfs:domain iakg:Policy ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf schema:dateModified .
+
+iakg:depicts a owl:ObjectProperty ;
+    rdfs:label "depicts" ;
+    rdfs:comment "Something visible in the panorama itself (not in a tag), e.g. the TWISC plaque." ;
+    rdfs:domain iakg:VRPanorama ;
+    rdfs:range owl:Thing ;
+    owl:equivalentProperty wdt:P180 .
+
+iakg:description a owl:DatatypeProperty ;
+    rdfs:label "description" ;
+    rdfs:comment "Short free text from the source." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:description .
+
+iakg:directs a owl:ObjectProperty ;
+    rdfs:label "directs" ;
+    rdfs:comment "Person is the director of a research center (a director is also a member)." ;
+    rdfs:domain iakg:Person ;
+    rdfs:range iakg:ResearchCenter ;
+    rdfs:subPropertyOf iakg:memberOf .
+
+iakg:endDate a owl:DatatypeProperty ;
+    rdfs:label "endDate" ;
+    rdfs:comment "End date." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Event iakg:Program iakg:Organization ) ] ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf schema:endDate .
+
+iakg:establishedBy a owl:ObjectProperty ;
+    rdfs:label "establishedBy" ;
+    rdfs:comment "Who launched/founded the organization." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Organization ;
+    owl:equivalentProperty schema:founder .
+
+iakg:floorLevel a owl:DatatypeProperty ;
+    rdfs:label "floorLevel" ;
+    rdfs:comment "Number for sorting: B1 = -1, 1F = 1." ;
+    rdfs:domain iakg:Floor ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf schema:floorLevel .
+
+iakg:floorNumber a owl:DatatypeProperty ;
+    rdfs:label "floorNumber" ;
+    rdfs:comment "Label on the sign: '11F', '2F', 'B1'." ;
+    rdfs:domain iakg:Floor ;
+    rdfs:range xsd:string .
+
+iakg:foundedYear a owl:DatatypeProperty ;
+    rdfs:label "foundedYear" ;
+    rdfs:comment "Year of founding / launch." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range xsd:gYear ;
+    rdfs:subPropertyOf schema:foundingDate .
+
+iakg:fundedBy a owl:ObjectProperty ;
+    rdfs:label "fundedBy" ;
+    rdfs:comment "Who or which program pays for it." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Organization iakg:Project iakg:Program ) ] ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( iakg:Organization iakg:Program ) ] ;
+    owl:equivalentProperty schema:funder .
+
+iakg:governs a owl:ObjectProperty ;
+    rdfs:label "governs" ;
+    rdfs:comment "The organization the policy applies to." ;
+    rdfs:domain iakg:Policy ;
+    rdfs:range iakg:Organization ;
+    skos:closeMatch schema:legislationJurisdiction .
+
+iakg:hasTopic a owl:ObjectProperty ;
+    rdfs:label "hasTopic" ;
+    rdfs:comment "Main subject." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Project iakg:Event iakg:Document iakg:Organization ) ] ;
+    rdfs:range iakg:Topic ;
+    rdfs:subPropertyOf schema:about .
+
+iakg:hasWebsite a owl:ObjectProperty ;
+    rdfs:label "hasWebsite" ;
+    rdfs:comment "Official web page of the organization." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Webpage ;
+    skos:closeMatch schema:url .
+
+iakg:leadsTo a owl:ObjectProperty ;
+    rdfs:label "leadsTo" ;
+    rdfs:comment "A hotspot: clicking it in the source panorama opens the target. Directed, NOT symmetric." ;
+    rdfs:domain iakg:VRPanorama ;
+    rdfs:range iakg:VRPanorama .
+
+iakg:linkedProgram a owl:ObjectProperty ;
+    rdfs:label "linkedProgram" ;
+    rdfs:comment "Organization is linked to a national program (as stated on its page)." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:FundingProgram .
+
+iakg:locationText a owl:DatatypeProperty ;
+    rdfs:label "locationText" ;
+    rdfs:comment "Location as free text when no Place entity exists." ;
+    rdfs:domain iakg:Event ;
+    rdfs:range xsd:string .
+
+iakg:memberInstitutionOf a owl:ObjectProperty ;
+    rdfs:label "memberInstitutionOf" ;
+    rdfs:comment "Institution is a member of a consortium or program center (e.g. NTUST in TACC)." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Organization ;
+    rdfs:subPropertyOf schema:memberOf .
+
+iakg:mentions a owl:ObjectProperty ;
+    rdfs:label "mentions" ;
+    rdfs:comment "A document/sign names this entity." ;
+    rdfs:domain iakg:Document ;
+    rdfs:range owl:Thing ;
+    owl:equivalentProperty schema:mentions .
+
+iakg:name a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:comment "English name (or the Chinese name when no English name exists)." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:name .
+
+iakg:nameZh a owl:DatatypeProperty ;
+    rdfs:label "nameZh" ;
+    rdfs:comment "Chinese name, kept as a label next to the English name." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:alternateName .
+
+iakg:nextTo a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "nextTo" ;
+    rdfs:comment "Two places are next to each other." ;
+    rdfs:domain iakg:Place ;
+    rdfs:range iakg:Place .
+
+iakg:offersProgram a owl:ObjectProperty ;
+    rdfs:label "offersProgram" ;
+    rdfs:comment "Department offers a degree/certificate program." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:AcademicProgram ;
+    skos:note "close to schema:provider (inverse)" .
+
+iakg:pageCount a owl:DatatypeProperty ;
+    rdfs:label "pageCount" ;
+    rdfs:comment "Number of pages." ;
+    rdfs:domain iakg:Document ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf schema:numberOfPages .
+
+iakg:panoramaInTour a owl:ObjectProperty ;
+    rdfs:label "panoramaInTour" ;
+    rdfs:comment "Panorama belongs to a tour." ;
+    rdfs:domain iakg:VRPanorama ;
+    rdfs:range iakg:VRTour ;
+    rdfs:subPropertyOf iakg:partOf,
+        schema:isPartOf .
+
+iakg:panoramaOf a owl:ObjectProperty ;
+    rdfs:label "panoramaOf" ;
+    rdfs:comment "The place the panorama was taken in." ;
+    rdfs:domain iakg:VRPanorama ;
+    rdfs:range iakg:Place ;
+    owl:equivalentProperty schema:contentLocation .
+
+iakg:partnerCenterOf a owl:ObjectProperty ;
+    rdfs:label "partnerCenterOf" ;
+    rdfs:comment "A university center belongs to a national center's partner network (TWISC@NTUST -> TWISC)." ;
+    rdfs:domain iakg:ResearchCenter ;
+    rdfs:range iakg:ResearchCenter ;
+    rdfs:subPropertyOf iakg:partnerOf .
+
+iakg:personId a owl:DatatypeProperty ;
+    rdfs:label "personId" ;
+    rdfs:comment "Our ID (P01...). Persons have no English name in the sources." ;
+    rdfs:domain iakg:Person ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:identifier .
+
+iakg:phone a owl:DatatypeProperty ;
+    rdfs:label "phone" ;
+    rdfs:comment "Phone number as written." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:telephone .
+
+iakg:recurrence a owl:DatatypeProperty ;
+    rdfs:label "recurrence" ;
+    rdfs:comment "e.g. 'weekly, Wednesday'." ;
+    rdfs:domain iakg:Event ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:eventSchedule .
+
+iakg:responsibleFor a owl:ObjectProperty ;
+    rdfs:label "responsibleFor" ;
+    rdfs:comment "The unit that carries out a policy rule." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:PolicyRule .
+
+iakg:reviews a owl:ObjectProperty ;
+    rdfs:label "reviews" ;
+    rdfs:comment "The body that reviews the policy." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Policy .
+
+iakg:roleIn a owl:ObjectProperty ;
+    rdfs:label "roleIn" ;
+    rdfs:comment "The organization a role belongs to (President -> NTUST)." ;
+    rdfs:domain iakg:Role ;
+    rdfs:range iakg:Organization .
+
+iakg:ruleNumber a owl:DatatypeProperty ;
+    rdfs:label "ruleNumber" ;
+    rdfs:comment "Number of the rule inside its policy." ;
+    rdfs:domain iakg:PolicyRule ;
+    rdfs:range xsd:integer ;
+    rdfs:subPropertyOf schema:position .
+
+iakg:ruleOf a owl:ObjectProperty ;
+    rdfs:label "ruleOf" ;
+    rdfs:comment "A numbered rule belongs to a policy." ;
+    rdfs:domain iakg:PolicyRule ;
+    rdfs:range iakg:Policy ;
+    rdfs:subPropertyOf iakg:partOf,
+        schema:isPartOf .
+
+iakg:startDate a owl:DatatypeProperty ;
+    rdfs:label "startDate" ;
+    rdfs:comment "Start date." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Event iakg:Program iakg:Organization ) ] ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf schema:startDate .
+
+iakg:tagType a owl:DatatypeProperty ;
+    rdfs:label "tagType" ;
+    rdfs:comment "One of: Single, Multi, Video, Web, Image, PDF (must match the tag subclass)." ;
+    rdfs:domain iakg:VRTag ;
+    rdfs:range xsd:string .
+
+iakg:talksAbout a owl:ObjectProperty ;
+    rdfs:label "talksAbout" ;
+    rdfs:comment "What the tag content is about." ;
+    rdfs:domain iakg:VRTag ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( iakg:Organization iakg:Document iakg:Topic iakg:Place iakg:Event ) ] ;
+    rdfs:subPropertyOf schema:about .
+
+iakg:title a owl:DatatypeProperty ;
+    rdfs:label "title" ;
+    rdfs:comment "Title as written in the source, e.g. 'Associate Professor'." ;
+    rdfs:domain iakg:Person ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:jobTitle .
+
+iakg:url a owl:DatatypeProperty ;
+    rdfs:label "url" ;
+    rdfs:comment "Web address." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf schema:url .
+
+iakg:verified a owl:DatatypeProperty ;
+    rdfs:label "verified" ;
+    rdfs:comment "True if the item was checked by hand in the published tour." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:boolean .
+
+iakg:AcademicProgram a owl:Class ;
+    rdfs:label "AcademicProgram" ;
+    rdfs:comment "A degree or certificate program, e.g. master's program." ;
+    rdfs:subClassOf iakg:Program ;
+    owl:equivalentClass schema:EducationalOccupationalProgram .
+
+iakg:FullProfessor a owl:Class ;
+    rdfs:label "FullProfessor" ;
+    rdfs:comment "Title 'Professor'." ;
+    rdfs:subClassOf iakg:Professor .
+
+iakg:FundingProgram a owl:Class ;
+    rdfs:label "FundingProgram" ;
+    rdfs:comment "A government funding or development program." ;
+    rdfs:subClassOf iakg:Program ;
+    skos:closeMatch schema:FundingScheme .
+
+iakg:Law a owl:Class ;
+    rdfs:label "Law" ;
+    rdfs:comment "A law, e.g. the Personal Data Protection Act." ;
+    rdfs:subClassOf iakg:Document ;
+    owl:equivalentClass schema:Legislation .
+
+iakg:Webpage a owl:Class ;
+    rdfs:label "Webpage" ;
+    rdfs:comment "A web page (our source summaries come from web pages)." ;
+    rdfs:subClassOf iakg:Document ;
+    owl:equivalentClass schema:WebPage .
+
+iakg:affiliatedWith a owl:ObjectProperty ;
+    rdfs:label "affiliatedWith" ;
+    rdfs:comment "Derived by rule R3 only." ;
+    rdfs:domain iakg:Person ;
+    rdfs:range iakg:Organization ;
+    owl:equivalentProperty schema:affiliation ;
+    owl:propertyChainAxiom ( iakg:affiliatedWith iakg:subOrganizationOf ),
+        ( iakg:memberOf iakg:subOrganizationOf ) .
+
+iakg:containedInPlace a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "containedInPlace" ;
+    rdfs:comment "Room in Floor, Floor in Building." ;
+    rdfs:domain iakg:Place ;
+    rdfs:range iakg:Place ;
+    rdfs:subPropertyOf iakg:partOf ;
+    owl:equivalentProperty schema:containedInPlace .
+
+iakg:hasMember a owl:ObjectProperty ;
+    rdfs:label "hasMember" ;
+    rdfs:comment "Inverse of memberOf." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Person ;
+    owl:equivalentProperty schema:member ;
+    owl:inverseOf iakg:memberOf .
+
+iakg:hasTag a owl:ObjectProperty ;
+    rdfs:label "hasTag" ;
+    rdfs:comment "Panorama contains this tag." ;
+    rdfs:domain iakg:VRPanorama ;
+    rdfs:range iakg:VRTag ;
+    owl:inverseOf iakg:tagIn .
+
+iakg:locatedIn a owl:ObjectProperty ;
+    rdfs:label "locatedIn" ;
+    rdfs:comment "Where an organization or event is." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( iakg:Organization iakg:Event ) ] ;
+    rdfs:range iakg:Place ;
+    owl:equivalentProperty schema:location ;
+    owl:propertyChainAxiom ( iakg:locatedIn iakg:containedInPlace ) .
+
+iakg:partnerOf a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "partnerOf" ;
+    rdfs:comment "Two organizations work together." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Organization .
+
+iakg:Floor a owl:Class ;
+    rdfs:label "Floor" ;
+    rdfs:comment "One floor of a building (schema.org only has the floorLevel property)." ;
+    rdfs:subClassOf iakg:Place .
+
+iakg:VRTour a owl:Class ;
+    rdfs:label "VRTour" ;
+    rdfs:comment "A published iStaging VR tour." ;
+    rdfs:subClassOf owl:Thing,
+        schema:CreativeWork .
+
+iakg:subOrganizationOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "subOrganizationOf" ;
+    rdfs:comment "Organization is a unit of a larger organization." ;
+    rdfs:domain iakg:Organization ;
+    rdfs:range iakg:Organization ;
+    rdfs:subPropertyOf iakg:partOf ;
+    owl:equivalentProperty schema:parentOrganization .
+
+iakg:tagIn a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "tagIn" ;
+    rdfs:comment "Inverse of hasTag; exactly one per tag (C2)." ;
+    rdfs:domain iakg:VRTag ;
+    rdfs:range iakg:VRPanorama ;
+    owl:inverseOf iakg:hasTag .
+
+iakg:Professor a owl:Class ;
+    rdfs:label "Professor" ;
+    rdfs:comment "A person with a professor title (schema.org only has jobTitle text)." ;
+    rdfs:subClassOf iakg:Person .
+
+iakg:ResearchCenter a owl:Class ;
+    rdfs:label "ResearchCenter" ;
+    rdfs:comment "A center whose own name or page says it does research (e.g. TWISC@NTUST, TACC)." ;
+    rdfs:subClassOf iakg:Organization,
+        schema:ResearchOrganization .
+
+iakg:Role a owl:Class ;
+    rdfs:label "Role" ;
+    rdfs:comment "A position named without a person, e.g. 'President of NTUST'." ;
+    rdfs:subClassOf owl:Thing ;
+    skos:closeMatch schema:OrganizationRole .
+
+iakg:memberOf a owl:ObjectProperty ;
+    rdfs:label "memberOf" ;
+    rdfs:comment "Person belongs to an organization." ;
+    rdfs:domain iakg:Person ;
+    rdfs:range iakg:Organization ;
+    rdfs:subPropertyOf schema:memberOf ;
+    owl:inverseOf iakg:hasMember .
+
+iakg:PolicyRule a owl:Class ;
+    rdfs:label "PolicyRule" ;
+    rdfs:comment "One numbered rule inside a Policy." ;
+    rdfs:subClassOf iakg:Document .
+
+iakg:Project a owl:Class ;
+    rdfs:label "Project" ;
+    rdfs:comment "A concrete research or development project." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass schema:Project .
+
+iakg:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "partOf" ;
+    rdfs:comment "Generic part-whole; parent of the more specific part-of properties." ;
+    rdfs:domain owl:Thing ;
+    rdfs:range owl:Thing ;
+    skos:closeMatch schema:isPartOf .
+
+iakg:Topic a owl:Class ;
+    rdfs:label "Topic" ;
+    rdfs:comment "A subject, e.g. zero trust, backups, Cloudflare outage." ;
+    rdfs:subClassOf owl:Thing,
+        schema:DefinedTerm .
+
+iakg:Policy a owl:Class ;
+    rdfs:label "Policy" ;
+    rdfs:comment "An official policy, e.g. the NTUST Information Security Policy." ;
+    rdfs:subClassOf iakg:Document,
+        schema:CreativeWork .
+
+iakg:Program a owl:Class ;
+    rdfs:label "Program" ;
+    rdfs:comment "A long-running scheme (education or funding), not an organization." ;
+    rdfs:subClassOf owl:Thing .
+
+iakg:VRPanorama a owl:Class ;
+    rdfs:label "VRPanorama" ;
+    rdfs:comment "One 360-degree panorama (= one room/scene) of a VR tour." ;
+    rdfs:subClassOf owl:Thing,
+        schema:ImageObject .
+
+iakg:Document a owl:Class ;
+    rdfs:label "Document" ;
+    rdfs:comment "A written or published work." ;
+    rdfs:subClassOf owl:Thing,
+        schema:CreativeWork .
+
+iakg:Event a owl:Class ;
+    rdfs:label "Event" ;
+    rdfs:comment "Something that happens at a time." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass schema:Event .
+
+iakg:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:comment "A named human being." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass schema:Person .
+
+iakg:VRTag a owl:Class ;
+    rdfs:label "VRTag" ;
+    rdfs:comment "An information tag placed inside a panorama." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty iakg:tagIn ],
+        owl:Thing .
+
+iakg:Place a owl:Class ;
+    rdfs:label "Place" ;
+    rdfs:comment "A physical location." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass schema:Place .
+
+iakg:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:comment "Any organized group: university, department, center, office, company, agency." ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass schema:Organization .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( iakg:Person iakg:Organization iakg:Role iakg:Place iakg:VRTour iakg:VRPanorama iakg:VRTag iakg:Document iakg:Program iakg:Project iakg:Topic iakg:Event ) .
+

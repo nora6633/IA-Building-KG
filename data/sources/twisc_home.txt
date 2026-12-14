@@ -1,0 +1,15 @@
+SOURCE: https://www.twisc.org/tw/   (read 2026-12-14; AI-extracted summary, not verbatim)
+
+TWISC (Taiwan Information Security Center), information security research and teaching center, founded April 2005,
+funded by the National Science Council's information security talent development program.
+Brings together experts and resources from universities and research institutes; aims to strengthen national information security research,
+raise public awareness, and build government-academia-industry cooperation.
+Focus: theoretical discussion, practice-oriented research, professional training, information security education.
+Partner university centers: TWISC@NTUST, NYCU, NCKU, NTU, NCHU, NSYSU, NTHU.
+Projects listed:
+- Article provenance platform (文章履歷平台): machine-learning project collecting data from mainstream digital media to help users judge the credibility of suspicious messages (links to ai4trustreader.org.tw)
+- Information security public opinion platform (資安輿情平台): listed, no description
+- Industrial development (產業發展): listed, no details
+Other sections: research centers and focus areas; international and industry collaboration; talent training; news; event registration and reviews; downloads.
+Contact: Information Technology Innovation Research Center, No. 128, Sec. 2, Academia Road, Nangang District, Taipei 11529; 02 2782 2120.
+The page names no individual people and lists no course titles.

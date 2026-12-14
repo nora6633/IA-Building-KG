@@ -1,0 +1,16 @@
+SOURCE: https://www.tacc.tw/about   (read 2026-12-14; this is an AI-extracted summary of the page, not a verbatim copy)
+
+Taiwan Academic Cybersecurity Center (TACC)
+- Vision: make Taiwan a global benchmark for cybersecurity research; strengthen Taiwan's international research presence and attract talent.
+- Policy: supports the government policy that cybersecurity is national security.
+- History: launched by the National Science and Technology Council (NSTC) in 2023 as a four-year program in two-year phases.
+  Phase 1: 2023-06-01 to 2025-05-31 (frontier cybersecurity technologies, mid- to upstream advanced research, international cooperation).
+  Phase 2: cybersecurity technologies with impact on industry, society and international partners; turning research into practical applications.
+- Member institutions (2023-2024, nine institutions funded for integrated projects and campus-level cybersecurity centers):
+  Academia Sinica; National Taiwan University; National Taiwan University of Science and Technology (NTUST);
+  National Sun Yat-sen University; National Yang Ming Chiao Tung University; National Chung Hsing University;
+  National Taipei University of Technology; National Chengchi University; National Cheng Kung University.
+- Linked programs: "Taiwan Cybersecurity Excellence" cross-agency program; "Cybersecurity Excellence Industry Development Plan" (six core strategic industries); the sixth National Cybersecurity Development Program.
+- Site sections: News, About, Teams (research centers and research teams), Global Cooperation.
+- Contact: 106 Sec. 2, Heping E. Rd., Taipei 10622; (02) 2737-7992.
+- The page does not name individual researchers or specific research projects.
