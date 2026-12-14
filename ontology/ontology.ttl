@@ -492,8 +492,8 @@ iakg:affiliatedWith a owl:ObjectProperty ;
     rdfs:domain iakg:Person ;
     rdfs:range iakg:Organization ;
     owl:equivalentProperty schema:affiliation ;
-    owl:propertyChainAxiom ( iakg:affiliatedWith iakg:subOrganizationOf ),
-        ( iakg:memberOf iakg:subOrganizationOf ) .
+    owl:propertyChainAxiom ( iakg:memberOf iakg:subOrganizationOf ),
+        ( iakg:affiliatedWith iakg:subOrganizationOf ) .
 
 iakg:containedInPlace a owl:ObjectProperty,
         owl:TransitiveProperty ;

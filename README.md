@@ -8,7 +8,7 @@ Building (the floor directory sign, a VR tour, web pages and the NTUST Informati
 Everything runs **offline with Python libraries only**. No paid API is needed.
 
 **Group 8** - leader 朱維鴻（M11409320）; members 蔣馥安（M11409315）, 盧綺音（M11509318）.
-GitHub: [link to be added]
+GitHub: https://github.com/nora6633/IA-Building-KG
 
 Submission files: `slides/Group8_William_IA-Building-KG.pdf` (slides) and `Group8_William_IA-Building-KG.mp4` (video, **not recorded yet**).
 

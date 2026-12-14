@@ -29,6 +29,8 @@ Data Mining and Knowledge Discovery (EMI) - Final Project
 
 **Group 8** - 朱維鴻（M11409320）、蔣馥安（M11409315）、盧綺音（M11509318） - December 2026
 
+Code: https://github.com/nora6633/IA-Building-KG
+
 ![w:640 center](../figures/tour_graph.png)
 
 <!--
@@ -71,7 +73,7 @@ Then we compare traditional RAG with GraphRAG, show graph machine learning, a de
 | Member | 盧綺音（M11509318） |
 
 **Group ID:** Group 8
-**Code:** `python run_all.py` runs everything offline - GitHub: [link to be added]
+**Code:** `python run_all.py` runs everything offline - GitHub: https://github.com/nora6633/IA-Building-KG
 
 <!--
 We are Group 8. Our leader is 朱維鴻. Our members are 蔣馥安 and 盧綺音.

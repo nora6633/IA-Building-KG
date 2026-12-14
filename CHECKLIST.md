@@ -75,7 +75,7 @@ Status: **done** = evidence exists in the repo; **partial** = only part of it ex
 
 | Item | Status | Note |
 |---|---|---|
-| Public GitHub repo with README | partial | local git repo with a first commit; not pushed yet; link to be added to slide 1 and README |
+| Public GitHub repo with README | done | https://github.com/nora6633/IA-Building-KG (link on slides 1 and 3 and in README) |
 | Built on VR Maker (tour objects linked to the KG / VR front end) | partial | the tour was made by our team with iStaging VR Maker and is *modeled in* the KG (rooms, tags, hotspots); the tour itself does not link to the KG and is not a Q&A front end |
 | OWL/RDF ontology with a reasoner | partial | OWL Turtle file + owlrl (OWL 2 RL) cross-check; not opened in Protégé |
 | Reproducible pipeline | done | `run_all.py`, pinned `requirements.txt`, clean-run check |

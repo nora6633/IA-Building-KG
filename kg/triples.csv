@@ -925,18 +925,18 @@ T5,tagIn,R5,tour.txt,inferred,R2,R5 hasTag T5
 T6,tagIn,R1,tour.txt,inferred,R2,R1 hasTag T6
 IA_Building,nextTo,BasketballCourt,tour.txt,inferred,R6,BasketballCourt nextTo IA_Building
 IA_Building,nextTo,VolleyballCourt,tour.txt,inferred,R6,VolleyballCourt nextTo IA_Building
-Room_MA305,partOf,MgmtBuilding,ntust_im_dept_home.txt,inferred,R1,Room_MA305 partOf MgmtBuilding_3F & MgmtBuilding_3F partOf MgmtBuilding
-IA_10F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_10F_TeachersOffice partOf IA_10F & IA_10F partOf IA_Building
-IA_9F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_9F_TeachersOffice partOf IA_9F & IA_9F partOf IA_Building
-IA_5F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_5F_TeachersOffice partOf IA_5F & IA_5F partOf IA_Building
-IA_Cafeteria,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_Cafeteria partOf IA_1F & IA_1F partOf IA_Building
-IA_B1_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_B1_TeachersOffice partOf IA_B1 & IA_B1 partOf IA_Building
 Room_MA305,containedInPlace,MgmtBuilding,ntust_im_dept_home.txt,inferred,R1,Room_MA305 containedInPlace MgmtBuilding_3F & MgmtBuilding_3F containedInPlace MgmtBuilding
 IA_10F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_10F_TeachersOffice containedInPlace IA_10F & IA_10F containedInPlace IA_Building
 IA_9F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_9F_TeachersOffice containedInPlace IA_9F & IA_9F containedInPlace IA_Building
 IA_5F_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_5F_TeachersOffice containedInPlace IA_5F & IA_5F containedInPlace IA_Building
 IA_Cafeteria,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_Cafeteria containedInPlace IA_1F & IA_1F containedInPlace IA_Building
 IA_B1_TeachersOffice,containedInPlace,IA_Building,floor_plan.csv,inferred,R1,IA_B1_TeachersOffice containedInPlace IA_B1 & IA_B1 containedInPlace IA_Building
+Room_MA305,partOf,MgmtBuilding,ntust_im_dept_home.txt,inferred,R1,Room_MA305 partOf MgmtBuilding_3F & MgmtBuilding_3F partOf MgmtBuilding
+IA_10F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_10F_TeachersOffice partOf IA_10F & IA_10F partOf IA_Building
+IA_9F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_9F_TeachersOffice partOf IA_9F & IA_9F partOf IA_Building
+IA_5F_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_5F_TeachersOffice partOf IA_5F & IA_5F partOf IA_Building
+IA_Cafeteria,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_Cafeteria partOf IA_1F & IA_1F partOf IA_Building
+IA_B1_TeachersOffice,partOf,IA_Building,floor_plan.csv,inferred,R1,IA_B1_TeachersOffice partOf IA_B1 & IA_B1 partOf IA_Building
 P01,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P01 memberOf DeptIM & DeptIM subOrganizationOf NTUST
 P02,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P02 memberOf DeptIM & DeptIM subOrganizationOf NTUST
 P03,affiliatedWith,NTUST,twisc_ntust_members.txt,inferred,R3,P03 memberOf DeptIM & DeptIM subOrganizationOf NTUST

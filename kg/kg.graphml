@@ -2200,19 +2200,19 @@
       <data key="d24">R5</data>
       <data key="d25">Room_MA305 containedInPlace MgmtBuilding_3F</data>
     </edge>
-    <edge source="Room_MA305" target="MgmtBuilding" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">ntust_im_dept_home.txt</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">Room_MA305 partOf MgmtBuilding_3F &amp; MgmtBuilding_3F partOf MgmtBuilding</data>
-    </edge>
     <edge source="Room_MA305" target="MgmtBuilding" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">ntust_im_dept_home.txt</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">Room_MA305 containedInPlace MgmtBuilding_3F &amp; MgmtBuilding_3F containedInPlace MgmtBuilding</data>
+    </edge>
+    <edge source="Room_MA305" target="MgmtBuilding" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">ntust_im_dept_home.txt</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">Room_MA305 partOf MgmtBuilding_3F &amp; MgmtBuilding_3F partOf MgmtBuilding</data>
     </edge>
     <edge source="NTUST_ISP" target="NTUST" id="governs">
       <data key="d21">governs</data>
@@ -2862,19 +2862,19 @@
       <data key="d24">R5</data>
       <data key="d25">IA_10F_TeachersOffice containedInPlace IA_10F</data>
     </edge>
-    <edge source="IA_10F_TeachersOffice" target="IA_Building" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">floor_plan.csv</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">IA_10F_TeachersOffice partOf IA_10F &amp; IA_10F partOf IA_Building</data>
-    </edge>
     <edge source="IA_10F_TeachersOffice" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">floor_plan.csv</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">IA_10F_TeachersOffice containedInPlace IA_10F &amp; IA_10F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_10F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_10F_TeachersOffice partOf IA_10F &amp; IA_10F partOf IA_Building</data>
     </edge>
     <edge source="IA_9F" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
@@ -2901,19 +2901,19 @@
       <data key="d24">R5</data>
       <data key="d25">IA_9F_TeachersOffice containedInPlace IA_9F</data>
     </edge>
-    <edge source="IA_9F_TeachersOffice" target="IA_Building" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">floor_plan.csv</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">IA_9F_TeachersOffice partOf IA_9F &amp; IA_9F partOf IA_Building</data>
-    </edge>
     <edge source="IA_9F_TeachersOffice" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">floor_plan.csv</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">IA_9F_TeachersOffice containedInPlace IA_9F &amp; IA_9F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_9F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_9F_TeachersOffice partOf IA_9F &amp; IA_9F partOf IA_Building</data>
     </edge>
     <edge source="IA_8F" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
@@ -3044,19 +3044,19 @@
       <data key="d24">R5</data>
       <data key="d25">IA_5F_TeachersOffice containedInPlace IA_5F</data>
     </edge>
-    <edge source="IA_5F_TeachersOffice" target="IA_Building" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">floor_plan.csv</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">IA_5F_TeachersOffice partOf IA_5F &amp; IA_5F partOf IA_Building</data>
-    </edge>
     <edge source="IA_5F_TeachersOffice" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">floor_plan.csv</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">IA_5F_TeachersOffice containedInPlace IA_5F &amp; IA_5F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_5F_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_5F_TeachersOffice partOf IA_5F &amp; IA_5F partOf IA_Building</data>
     </edge>
     <edge source="IA_4F" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
@@ -3230,19 +3230,19 @@
       <data key="d24">R5</data>
       <data key="d25">IA_Cafeteria containedInPlace IA_1F</data>
     </edge>
-    <edge source="IA_Cafeteria" target="IA_Building" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">floor_plan.csv</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">IA_Cafeteria partOf IA_1F &amp; IA_1F partOf IA_Building</data>
-    </edge>
     <edge source="IA_Cafeteria" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">floor_plan.csv</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">IA_Cafeteria containedInPlace IA_1F &amp; IA_1F containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_Cafeteria" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_Cafeteria partOf IA_1F &amp; IA_1F partOf IA_Building</data>
     </edge>
     <edge source="IA_B1" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
@@ -3269,19 +3269,19 @@
       <data key="d24">R5</data>
       <data key="d25">IA_B1_TeachersOffice containedInPlace IA_B1</data>
     </edge>
-    <edge source="IA_B1_TeachersOffice" target="IA_Building" id="partOf">
-      <data key="d21">partOf</data>
-      <data key="d22">floor_plan.csv</data>
-      <data key="d23">inferred</data>
-      <data key="d24">R1</data>
-      <data key="d25">IA_B1_TeachersOffice partOf IA_B1 &amp; IA_B1 partOf IA_Building</data>
-    </edge>
     <edge source="IA_B1_TeachersOffice" target="IA_Building" id="containedInPlace">
       <data key="d21">containedInPlace</data>
       <data key="d22">floor_plan.csv</data>
       <data key="d23">inferred</data>
       <data key="d24">R1</data>
       <data key="d25">IA_B1_TeachersOffice containedInPlace IA_B1 &amp; IA_B1 containedInPlace IA_Building</data>
+    </edge>
+    <edge source="IA_B1_TeachersOffice" target="IA_Building" id="partOf">
+      <data key="d21">partOf</data>
+      <data key="d22">floor_plan.csv</data>
+      <data key="d23">inferred</data>
+      <data key="d24">R1</data>
+      <data key="d25">IA_B1_TeachersOffice partOf IA_B1 &amp; IA_B1 partOf IA_Building</data>
     </edge>
     <edge source="R1" target="IA_Tour" id="panoramaInTour">
       <data key="d21">panoramaInTour</data>
