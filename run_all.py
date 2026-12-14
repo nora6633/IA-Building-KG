@@ -6,6 +6,7 @@ run_all.py - runs the whole pipeline in order, offline.
 Each step is a separate script, so any step can also be run on its own.
 Steps are added phase by phase; only steps whose script exists are run.
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -33,7 +34,8 @@ def main():
             print(f"\n--- [phase {phase}] {desc}: {script} not written yet, skipped", flush=True)
             continue
         print(f"\n=== [phase {phase}] {desc}  ({script})", flush=True)
-        result = subprocess.run([sys.executable, str(path)], cwd=ROOT)
+        # PYTHONHASHSEED=0: set iteration order is the same on every run (the scripts also sort their outputs)
+        result = subprocess.run([sys.executable, str(path)], cwd=ROOT, env={**os.environ, "PYTHONHASHSEED": "0"})
         if result.returncode != 0:
             sys.exit(f"!!! step failed: {script}")
     print("\nAll available steps finished.")

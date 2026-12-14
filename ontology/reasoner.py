@@ -102,7 +102,7 @@ def infer(onto, facts):
         by_pred = {}
         for f in known.values():
             by_pred.setdefault(f["p"], []).append(f)
-        for p in transitive:                                         # R1 transitive
+        for p in sorted(transitive):                                 # R1 transitive (sorted: same output every run)
             for f1 in by_pred.get(p, []):
                 for f2 in by_pred.get(p, []):
                     if f1["o"] == f2["s"]:

@@ -43,7 +43,7 @@ python3 -m venv .venv                          # 已經有 .venv 資料夾就跳
   ```
 - 最後：`All available steps finished.`
 
-**Say:** "One command runs the whole pipeline offline: ontology, knowledge graph, RAG versus GraphRAG, and graph machine learning."
+**Say:** "One command runs the whole pipeline, offline. It builds the ontology and the knowledge graph, compares RAG with GraphRAG, and runs the graph ML."
 
 （時間不夠時，可以只捲到最後幾行給大家看。）
 
@@ -55,7 +55,7 @@ python3 -m venv .venv                          # 已經有 .venv 資料夾就跳
 
 **預期畫面**：左邊是類別階層樹（顏色表示是否沿用 schema.org 等標準），右邊是類別之間的關係圖。
 
-**Say:** "This is our ontology. On the left, the class hierarchy. On the right, the relations between classes, each with a domain and a range."
+**Say:** "This is our ontology. The class hierarchy is on the left. On the right are the relations between classes, and each one has a domain and a range."
 
 ---
 
@@ -66,7 +66,7 @@ python3 -m venv .venv                          # 已經有 .venv 資料夾就跳
 **預期畫面**：973 列，欄位是 `subject, predicate, object, source, method, rule, note`。
 找一列 `method` 是 `inferred` 的（例如 `affiliatedWith`），`rule` 欄會寫 `R3`。
 
-**Say:** "This is the knowledge graph. Every triple has a source file and a method: extracted, rule, or inferred. This one was inferred by rule R3."
+**Say:** "This is the knowledge graph. Each triple says which file it came from and how we got it: extracted, rule, or inferred. This row was inferred by rule R3."
 
 ---
 
@@ -91,13 +91,13 @@ Step 5 - answer:
     From the entrance panorama R1 it takes 3 clicks: R1 -> R2 -> R3 -> R5.
 ```
 
-**Say:** "This is GraphRAG on a multi-hop question. It links the word 'backups' to a topic. It follows relations chosen by the ontology. Here is the path: rule 13 is about backups, it is part of the security policy, the PDF tag T5 talks about that policy, and T5 is in room R5. Then the shortest path from the entrance: three clicks. Every fact shows its source file."
+**Say:** "Here's GraphRAG on a multi-hop question. It links the word 'backups' to a topic, then follows the relations the ontology picks. Look at the path. Rule 13 is about backups, and it's part of the security policy. The PDF tag T5 talks about that policy, and T5 is in room R5. From the entrance, the shortest path is three clicks. Every fact shows its source file."
 
 （想再多一題可以跑 `--q 3`，路徑是 `TACC <-fundedBy- Project_TACC_4 -conductedBy-> DeptIM <-memberOf- 8 Persons -memberOf-> TWISC_NTUST`。注意：要說 fundedBy 是規則產生的，資料沒直接寫出資者。）
 
 ---
 
-## Step 5：傳統 RAG 和 GraphRAG 比較（誠實的平手題）
+## Step 5：傳統 RAG 和 GraphRAG 比較（平手的那一題）
 
 ```bash
 .venv/bin/python rag/demo.py --q 4
@@ -113,7 +113,7 @@ Key-fact check (simple string match):
     GraphRAG (ontology-guided KG): 2/2 key facts found
 ```
 
-**Say:** "On question four, both methods are correct. The answer is one sentence in one document, so text search finds it. We report this tie honestly. On the other questions GraphRAG wins, because they need joins, counting, or paths."
+**Say:** "On question four, both methods get it right. The answer is one sentence in one document, so text search finds it. We count this one as a tie. GraphRAG wins the other questions, because they need facts from several files, counting, or a path."
 
 接著切到投影片第 11 頁（比較表）。
 
@@ -125,7 +125,7 @@ Key-fact check (simple string match):
 
 **預期畫面**：左邊是彩色網路圖（7 個社群 C0 到 C6，VR 節點有方框），右邊是 degree 和 betweenness 前 10 名的長條圖，最上面分別是 `IA_FloorDirectory` 和 `TACC`。
 
-**Say:** "Louvain finds seven communities. About 42 percent of the shortest paths from the VR tour to the organizations go through the floor directory sign, and about 40 percent through the TWISC plaque. These are approximate shares of shortest paths. TACC has the highest betweenness."
+**Say:** "Louvain finds seven communities. About 42 percent of the shortest paths from the VR tour to the organizations go through the floor directory sign, and about 40 percent go through the TWISC plaque. These are approximate shares of shortest paths. And TACC has the highest betweenness."
 
 ---
 

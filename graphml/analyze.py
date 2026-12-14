@@ -115,7 +115,7 @@ def main():
     comm_rows = []
     for i, c in enumerate(comms):
         hub = max(sorted(c), key=lambda x: H.degree(x))   # ties -> alphabetical first
-        mix = Counter(top_class(H, x) for x in c).most_common()
+        mix = sorted(Counter(top_class(H, x) for x in sorted(c)).items(), key=lambda kv: (-kv[1], kv[0]))  # ties -> by name
         comm_rows.append({"community": i, "size": len(c), "hub": hub,
                           "classes": ", ".join(f"{k} {v}" for k, v in mix),
                           "members": " ".join(sorted(c))})

@@ -218,12 +218,21 @@ def curie(text):
     return {"schema": SCHEMA, "skos": SKOS, "wd": WD}[prefix][local]
 
 
+_BN = [0]
+
+
+def bnode():
+    """A blank node with a fixed id (b1, b2, ...), so ontology.ttl is the same on every run."""
+    _BN[0] += 1
+    return BNode(f"b{_BN[0]}")
+
+
 def class_or_union(g, names):
     """One class -> its URI; several classes -> an owl:unionOf blank node."""
     uris = [OWL.Thing if n == "Thing" else IAKG[n] for n in names]
     if len(uris) == 1:
         return uris[0]
-    node, lst = BNode(), BNode()
+    node, lst = bnode(), bnode()
     Collection(g, lst, uris)
     g.add((node, RDF.type, OWL.Class))
     g.add((node, OWL.unionOf, lst))
@@ -253,7 +262,7 @@ def to_turtle(path):
             g.add((u, pred, curie(target)))
 
     # disjoint top-level classes (C1)
-    node, lst = BNode(), BNode()
+    node, lst = bnode(), bnode()
     Collection(g, lst, [IAKG[c] for c in DISJOINT])
     g.add((node, RDF.type, OWL.AllDisjointClasses))
     g.add((node, OWL.members, lst))
@@ -285,7 +294,7 @@ def to_turtle(path):
     # property chains (R3, R3b, R4)
     for r in RULES:
         if r["kind"] == "chain":
-            lst = BNode()
+            lst = bnode()
             Collection(g, lst, [IAKG[p] for p in r["chain"]])
             g.add((IAKG[r["result"]], OWL.propertyChainAxiom, lst))
 
@@ -301,7 +310,7 @@ def to_turtle(path):
             g.add((u, RDFS.subPropertyOf if p != "name" else OWL.equivalentProperty, curie(align)))
 
     # cardinality (C2): every VRTag tagIn exactly 1 VRPanorama
-    r = BNode()
+    r = bnode()
     g.add((r, RDF.type, OWL.Restriction))
     g.add((r, OWL.onProperty, IAKG.tagIn))
     g.add((r, OWL.cardinality, Literal(1, datatype=XSD.nonNegativeInteger)))

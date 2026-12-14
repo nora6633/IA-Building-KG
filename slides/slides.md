@@ -34,11 +34,11 @@ Code: https://github.com/nora6633/IA-Building-KG
 ![w:640 center](../figures/tour_graph.png)
 
 <!--
-Hello everyone. Our project is called "From the IA Building Directory to a Cybersecurity Knowledge Graph".
-We start from a real thing: the floor directory sign in the IA Building at NTUST, and a VR tour of the building.
-We connect it to the cybersecurity research center on the second floor, TWISC at NTUST.
-We build an ontology, a knowledge graph, a GraphRAG question answering system, and we run graph machine learning on it.
-The picture shows the VR tour as a graph: five panoramas and six tags.
+Hi everyone, we're Group 8.
+Our project starts from two things in the IA Building: the floor directory sign by the elevators, and a VR tour of the building that we made ourselves.
+From there we go to TWISC at NTUST, the cybersecurity research center on the second floor.
+We built an ontology, a knowledge graph on top of it, and a GraphRAG system that answers questions. Then we ran some graph machine learning on the graph.
+The picture is our VR tour drawn as a graph. Five panoramas, six tags.
 -->
 
 ---
@@ -57,9 +57,9 @@ The picture shows the VR tour as a graph: five panoramas and six tags.
 10. References
 
 <!--
-This is our outline. First the problem and our contributions.
-Then the data, the ontology, and the system.
-Then we compare traditional RAG with GraphRAG, show graph machine learning, a demo video, and references.
+A quick outline. We start with the problem and what we did.
+Then the data, the ontology and the system.
+After that we compare normal RAG with GraphRAG, show the graph ML results and the demo, and end with the references.
 -->
 
 ---
@@ -76,17 +76,17 @@ Then we compare traditional RAG with GraphRAG, show graph machine learning, a de
 **Code:** `python run_all.py` runs everything offline - GitHub: https://github.com/nora6633/IA-Building-KG
 
 <!--
-We are Group 8. Our leader is 朱維鴻. Our members are 蔣馥安 and 盧綺音.
-All our code runs with one command, python run_all.py, and it does not need any paid API.
+This is our team. 朱維鴻 is the leader, and 蔣馥安 and 盧綺音 are the members.
+The whole project runs with one command, python run_all.py. It works offline and doesn't need a paid API.
 -->
 
 ---
 
 ## Problem and related work
 
-**Problem.** Facts about the IA Building's cybersecurity units are spread over a floor sign, a VR tour, web pages and a policy PDF. A visitor cannot ask *multi-hop* questions such as "which VR room shows the document about backups, and how far is it from the entrance?"
+**Problem.** Facts about the IA Building's cybersecurity units sit in four places: a floor sign, a VR tour, web pages and a policy PDF. You can't easily ask a *multi-hop* question that needs several of them, like "which VR room shows the document about backups, and how far is it from the entrance?"
 
-**Goal.** Model the domain (ontology), build a KG with **provenance on every fact**, answer 5 competency questions, and discover structure with graph ML.
+**Goal.** Design an ontology, build a KG with **provenance on every fact**, answer 5 competency questions, and look for structure with graph ML.
 
 | Approach | What it does | Gap we address |
 |---|---|---|
@@ -95,14 +95,12 @@ All our code runs with one command, python run_all.py, and it does not need any 
 | KGs and ontologies (Hogan et al., 2021; schema.org; Wikidata) | shared vocabularies | we **reuse** them and add a small domain layer |
 
 <!--
-Here is the problem. The information about the cybersecurity units in the IA Building is in many places:
-a floor sign, a VR tour, some web pages, and a security policy PDF.
-A visitor cannot easily ask questions that need several steps, like:
-"Which VR room shows the document about backups, and how many clicks is it from the entrance?"
-Our goal is to model this domain with an ontology, build a knowledge graph where every fact says where it came from,
-and answer five questions.
-Compared with related work: normal RAG only searches text. Microsoft's GraphRAG uses an LLM to build the graph.
-Our graph is guided by an ontology, and every fact has a source file. We reuse schema.org and Wikidata.
+Here's the problem. What we know about the cybersecurity units in this building is split across a floor sign, a VR tour, a few web pages and a security policy PDF.
+Each one is fine on its own. But try this question: which VR room shows the document about backups, and how many clicks is that from the entrance?
+To answer it you need the policy, the tour and the tags at the same time.
+So our goal was to model the domain with an ontology, build a knowledge graph where every fact says which file it came from, and use it to answer five questions.
+How is this different from related work? Normal RAG searches text chunks. Microsoft's GraphRAG has an LLM build the graph.
+We build ours with rules that follow the ontology, so we don't need an LLM, and each fact points back to a file. We also reuse schema.org and Wikidata instead of making up everything ourselves.
 -->
 
 ---
@@ -111,19 +109,17 @@ Our graph is guided by an ontology, and every fact has a source file. We reuse s
 
 1. **Ontology:** 45 classes, 35 object + 21 data properties, 8 inference rules + 4 constraints; 26 of 45 classes aligned to schema.org / SKOS / Wikidata; OWL file cross-checked with the owlrl reasoner. → `ontology/ontology.ttl`, `ontology/ontology.md`
 2. **Ontology-guided KG:** 170 entities, 973 triples, **every triple with source + method** (612 extracted / 217 rule-based / 144 inferred); 12 entities merged across files; 14 triples rejected by domain/range checks. → `kg/triples.csv`, `kg/rejected_triples.log`
-3. **GraphRAG vs traditional RAG:** same 5 questions + 1 spare, 2 multi-hop; GraphRAG answers all 6 with the walked path; TF-IDF RAG ties only on Q4. → `rag/comparison.md`, `rag/demo.py`
-4. **Graph ML:** degree, betweenness, Louvain (7 stable communities, Q = 0.70); found that the floor directory sign bridges the VR tour and the organizations. → `graphml/analysis.md`
+3. **GraphRAG vs traditional RAG:** same 5 questions + 1 spare, 2 multi-hop; GraphRAG answers all 6 and prints the path it took; TF-IDF RAG ties only on Q4. → `rag/comparison.md`, `rag/demo.py`
+4. **Graph ML:** degree, betweenness, Louvain (7 stable communities, Q = 0.70); the floor directory sign turns out to be the bridge between the VR tour and the organizations. → `graphml/analysis.md`
 5. **VR tour in the KG:** our own iStaging VR Maker tour (5 panoramas, 6 tags, 10 hotspots) is part of the graph, so tour questions (rooms, clicks) are graph queries. → `kg/draw_tour.py`
 
 <!--
-We have five contributions. Each one has numbers and a file you can check.
-One: an ontology with 45 classes, 35 relations and 21 data properties, 8 inference rules and 4 constraints.
-26 classes reuse schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner.
-Two: a knowledge graph with 170 entities and 973 triples. Every triple says its source file and its method:
-extracted from the text, made by a rule, or inferred by the reasoner. The ontology rejected 14 wrong triples.
-Three: we compare traditional RAG and GraphRAG on the same questions. GraphRAG answers all six. RAG only ties on one.
-Four: graph machine learning finds a bridge between the VR tour and the organizations.
-Five: the VR tour itself is inside the graph, so we can ask about rooms and clicks.
+We have five contributions. Each one has numbers and a file you can open to check.
+First, the ontology: 45 classes, 35 relations, 21 data properties, 8 inference rules and 4 constraints. 26 of the classes come from schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner, owlrl.
+Second, the knowledge graph: 170 entities and 973 triples. For every triple you can see where it came from. It was either extracted from the text, made by one of our rules, or inferred by the reasoner. 14 triples didn't fit the ontology, so they were rejected and logged.
+Third, we asked normal RAG and GraphRAG the same six questions. GraphRAG answered all six. RAG only tied on one.
+Fourth, graph ML showed us what links the VR tour to the organizations. We'll come back to that.
+Fifth, the VR tour is inside the graph too. So "how many clicks to the meeting room" is just a graph query.
 -->
 
 ---
@@ -144,12 +140,12 @@ Five: the VR tour itself is inside the graph, so we can ask about rooms and clic
 <p class="small">A triple may cite 2 files (inferred facts), so the column sums to more than 973.</p>
 
 <!--
-This is our data. It is small but real.
+Our data is small, but it's real.
 The floor sign has 23 rows. The VR tour has 5 panoramas, 6 tags and 10 hotspots.
-We also use a security policy PDF and four web pages about TACC, TWISC, the IM department and the TWISC members.
-Important: the web and PDF files are summaries made by an AI tool, not exact copies of the pages.
-We only use facts that are in these files. When the data does not say something, we write it in a gaps log.
-For example, no person has research interests in the data, and the lab rooms in the tour have no floor.
+Then there's the security policy, and web pages about TACC, TWISC, the IM department and the TWISC members.
+One thing to be clear about: the web and PDF texts are summaries made with an AI tool. They are not exact copies of the pages.
+We only use facts that are in these files. If something is missing, we write it in a gaps log instead of guessing.
+For example, nobody's research interests are in the data, and the lab rooms in the tour have no floor.
 -->
 
 ---
@@ -163,13 +159,13 @@ For example, no person has research interests in the data, and the lab rooms in 
 <p class="small">12 top classes (Person, Organization, Role, Place, VRTour, VRPanorama, VRTag, Document, Program, Project, Topic, Event), declared disjoint. Reuse: 11 equivalent + 12 subClassOf + 3 closeMatch to schema.org / SKOS / Wikidata; 19 new classes (e.g. VRTag subtypes, PolicyRule, ResearchCenter). Example: DistinguishedProfessor ⊑ FullProfessor ⊑ Professor ⊑ Person.</p>
 
 <!--
-This is the ontology: the abstract model, before any data.
-We have 12 top classes, like Person, Organization, Place, VR panorama, VR tag, Document and Topic.
-They are disjoint: a thing cannot be both a person and a place.
-We reuse existing vocabularies. 26 classes match schema.org, SKOS or Wikidata. For example, our Place is schema.org Place.
-We add 19 new classes for our domain, for example the VR tag types and PolicyRule.
-The hierarchy matters: a distinguished professor is a full professor, which is a professor, which is a person.
-So when we ask for all professors, we also get the distinguished professor.
+This is the ontology. It's the model we designed before we touched the data.
+There are 12 top classes: Person, Organization, Place, VR panorama, VR tag, Document, Topic and a few more.
+They are disjoint, so one thing can't be both a person and a place.
+When a standard already existed, we used it. 26 classes match schema.org, SKOS or Wikidata. Our Place, for example, is schema.org's Place.
+We only added 19 new classes, like the VR tag types and PolicyRule.
+The hierarchy helps when you query. A distinguished professor is a full professor, a full professor is a professor, and a professor is a person.
+So if you ask for all professors, the distinguished professor shows up too.
 -->
 
 ---
@@ -189,15 +185,15 @@ So when we ask for all professors, we also get the distinguished professor.
 <p class="small">Labels used everywhere: <span class="tag-ext">extracted</span> = written in a source; <span class="tag-rule">rule</span> = our mapping rule (e.g. unit types by keyword; CIC ↔ policy rule numbers is a MANUAL MAPPING); <span class="tag-inf">inferred</span> = derived by the reasoner.</p>
 
 <!--
-Relations connect classes. Each relation has a domain and a range.
-For example, "directs" goes from a Person to a Research Center.
-We have 8 inference rules. Three examples:
-R1 is transitive: if an office is on the 10th floor, and the 10th floor is in the IA Building, then the office is in the IA Building.
-R2 is inverse: if a professor is a member of a department, the department has that professor as a member.
-R3 is a chain: member of the IM department, plus the IM department is part of NTUST, gives: affiliated with NTUST. No text says this directly. The reasoner adds it.
-We also have constraints. Our checker rejected 14 triples that broke domain or range rules, and wrote them in a log.
-At the bottom, you see how one row of the floor sign becomes a research center on the second floor.
-Every fact is labeled: extracted, rule-based, or inferred.
+Each relation has a domain and a range. For example, "directs" goes from a Person to a Research Center.
+We have 8 inference rules. Here are three of them.
+R1 is transitive. The teachers' office is on 10F, and 10F is in the IA Building, so the office is in the IA Building.
+R2 is an inverse. If P02 is a member of the IM department, then the IM department has P02 as a member.
+R3 is a chain, and it's the interesting one. P02 is in the IM department, and the IM department is part of NTUST. So P02 is affiliated with NTUST.
+No file says that sentence. The reasoner adds it.
+Constraints do the opposite job: they block facts. Our checker rejected 14 triples that broke the domain or range rules, and wrote them to a log.
+The mapping line at the bottom shows one row of the floor sign becoming a research center, TACC, on the second floor.
+Every fact carries a label: extracted, rule, or inferred.
 -->
 
 ---
@@ -209,13 +205,13 @@ Every fact is labeled: extracted, rule-based, or inferred.
 <p class="small">Storage and queries: NetworkX MultiDiGraph (kg.graphml) + OWL/Turtle (ontology.ttl). Example query using the hierarchy: <code>instances('Professor')</code> → 13 persons (7 Full, 1 Distinguished, 2 Associate, 3 Assistant). Every inferred triple stores its rule and premise sources.</p>
 
 <!--
-This is our whole pipeline. It runs with one command.
-Step one, the data files. Step two, the ontology. Step three, extraction guided by the ontology:
-each extractor reads one file, finds entities, and merges names that mean the same thing with an alias table.
-Before a triple goes into the graph, we check it against the ontology. Wrong triples go to a log.
-Step four, the reasoner adds new facts with the rules. Step five, the knowledge graph, stored with NetworkX.
-On the right, three things use the graph: queries, GraphRAG, and graph machine learning.
-Traditional RAG uses the same data files, so the comparison is fair.
+This is the whole pipeline, and it runs with one command.
+We start from the data files and the ontology. Each extractor reads one file and finds the entities.
+It uses an alias table to merge names that mean the same thing, like the Chinese and English names of the IM department.
+Before a triple goes into the graph, we check it against the ontology. If it doesn't fit, it goes to the log.
+Then the reasoner adds new facts with the rules, and we store the graph with NetworkX.
+On the right are the three things that use the graph: queries, GraphRAG and graph ML.
+Normal RAG reads the same data files, so the comparison is fair.
 -->
 
 ---
@@ -234,15 +230,14 @@ Traditional RAG uses the same data files, so the comparison is fair.
 5. **Answer**: *R5 Meeting room, PDF tag T5, 3 clicks: R1 → R2 → R3 → R5* - each triple cited with its source file
 
 <!--
-Here is how GraphRAG answers a multi-hop question. Question five asks which VR room has a tag for the document about backups,
-and how many clicks it takes from the entrance.
-Step one: we find the entities in the question. The word "backups" links to the topic Backup.
-Step two: the ontology tells us which relations to follow.
-Step three: we take a small subgraph around the entities.
-Step four: we walk the path. Backup is the topic of rule 13. Rule 13 is part of the security policy.
-The PDF tag T5 talks about that policy, and T5 is in room R5. Then a shortest path from the entrance R1 to R5.
-Step five: the answer is room R5, three clicks. Every step cites its source file.
-We will show this live in the demo.
+Here's how GraphRAG handles a multi-hop question.
+Question 5 asks: which VR room has a tag for the document about backups, and how many clicks is it from the entrance?
+First it finds the entities. The word "backups" links to the topic Backup.
+Next, the ontology tells it which relations to follow.
+Then it takes a small subgraph around those entities: 50 nodes and 56 edges.
+Now it walks. Backup is the topic of rule 13, and rule 13 is part of the security policy. The PDF tag T5 talks about that policy, and T5 is in room R5.
+After that it's a shortest path from the entrance, R1, to R5.
+The answer is room R5, three clicks. Every step cites a source file. You'll see it run in the demo.
 -->
 
 ---
@@ -258,18 +253,16 @@ We will show this live in the demo.
 | Q5 | VR room with backup document, clicks **(multi-hop)** | tour header, no room | **R5, 3 clicks** | GraphRAG |
 | Spare | Floor of TWISC@NTUST + neighbour | wrong lines | **2F, shares with TACC** | GraphRAG |
 
-**Why:** GraphRAG wins when the answer needs joins across files, counting or paths; the ontology gives the relations to follow and entity resolution links the files. RAG is as good when the answer is **one sentence in one document** (Q4).
+**Why:** GraphRAG wins when the answer needs facts from several files, counting, or a path. The ontology says which relations to follow, and entity resolution connects the files. When the answer is **one sentence in one document** (Q4), RAG does just as well.
 <p class="small">¹ Q1's 1/3 key-fact score for RAG is a loose string match ("NTUST" inside "TWISC@NTUST"); the answer contains no director name. Full table with evidence and paths: rag/comparison.md.</p>
 
 <!--
-We asked the same questions to both systems.
-Traditional RAG uses TF-IDF vector search over 58 text chunks and copies the best sentences.
-GraphRAG uses our knowledge graph.
-GraphRAG is better on five questions. These questions need joins across files, counting, or paths.
-For example, question two needs counting: 8 members in IM, 5 in computer science. RAG finds the right list but cannot count.
-Questions three and five are multi-hop. RAG finds some correct text, but it cannot connect the facts.
-Question four is a tie, and we want to be honest about it. The answer is written in one sentence of one document,
-so text search finds it well, and it keeps the original wording.
+We gave both systems the same questions.
+Normal RAG here is TF-IDF search over 58 text chunks. It copies the sentences that match best. GraphRAG uses our knowledge graph.
+GraphRAG did better on five of the six.
+Take question 2, which asks how many members are in each department. RAG finds the right member list, but it can't count. GraphRAG says 8 in IM and 5 in computer science.
+Questions 3 and 5 are multi-hop. RAG finds some of the right text, but it can't connect facts from different files.
+Question 4 is a tie. The answer is one sentence in the policy, so text search finds it easily, and it even keeps the original wording.
 -->
 
 ---
@@ -280,21 +273,20 @@ so text search finds it well, and it keeps the original wording.
 
 ![w:640 center](../figures/graph_ml.png)
 
-- **Bridge:** the VR tour reaches organizations through photographed signs: about **42%** of VR→organization shortest paths pass through the **floor directory** and about **40%** through the **TWISC@NTUST plaque** (approximate share of shortest paths).
-- **Broker:** TACC has the highest betweenness (0.435), above the most connected node.
-- **Communities:** Louvain finds 7 stable communities (Q = 0.70) that mostly follow the source files; cross-file links come from entity resolution.
+- **Bridge:** the VR tour reaches the organizations through photographed signs: about **42%** of VR→organization shortest paths pass through the **floor directory** and about **40%** through the **TWISC@NTUST plaque** (approximate share of shortest paths).
+- **Broker:** TACC has the highest betweenness (0.435), higher than the node with the most connections.
+- **Communities:** Louvain finds 7 stable communities (Q = 0.70). They mostly follow the source files; the links between them come from entity resolution.
 
 <p class="small">Limits: small graph (170 nodes, 253 asserted edges); no research-area data; undirected, unweighted.</p>
 
 <!--
-Now graph machine learning. We used degree centrality, betweenness centrality, and Louvain community detection.
-Our main insight: the VR tour connects to the organizations through two photographed signs, not through the tags.
-About 42 percent of the shortest paths from VR nodes to organizations pass through the floor directory sign,
-and about 40 percent pass through the TWISC plaque. These are approximate shares of shortest paths.
-This matches our title: the building directory is really the bridge.
-Second, TACC has the highest betweenness. It connects the national network, NTUST and the tour.
-Third, the 7 communities mostly follow the source files. The links between them come from entity resolution.
-Limits: the graph is small, and the data has no research areas, so we cannot find research groups.
+Now graph ML. We used degree centrality, betweenness centrality and Louvain community detection.
+The result we like most: the VR tour connects to the organizations through two signs that we photographed, not through the tags.
+About 42 percent of the shortest paths from VR nodes to organizations go through the floor directory sign. About 40 percent go through the TWISC plaque. These are approximate shares of shortest paths.
+It fits our title: the building directory really is the bridge.
+TACC has the highest betweenness. It sits between the national network, NTUST and the tour.
+And the 7 communities mostly match the source files. What connects them is entity resolution.
+The limits: the graph is small, and there is no research-area data, so we can't find research groups.
 -->
 
 ---
@@ -307,20 +299,20 @@ What the demo shows (commands in `video/script.md`):
 1. `python run_all.py` - ontology → KG → RAG vs GraphRAG → graph ML, all offline
 2. The ontology diagram and the KG (`kg/triples.csv` with source and method)
 3. `python rag/demo.py --q 5` - GraphRAG path for a multi-hop question
-4. `python rag/demo.py --q 4` - the honest tie
+4. `python rag/demo.py --q 4` - the tie
 5. `figures/graph_ml.png` - communities and the bridge
 
 <!--
-Here is our demo video. [Play the video. If it is not embedded yet, run the demo live with handover/demo_steps.md.]
-It shows the full pipeline running, the ontology and the knowledge graph,
-a multi-hop GraphRAG question with the path, and the graph machine learning result.
+Here's our demo video. [Play the video. If it isn't embedded yet, run the demo live with handover/demo_steps.md.]
+You'll see the whole pipeline run, then the ontology and the knowledge graph.
+After that, GraphRAG answers a multi-hop question and prints its path, and we finish with the graph ML result.
 -->
 
 ---
 
 ## Conclusion and references
 
-**Conclusion.** An ontology-first design gives a KG where every fact is traceable; it answers multi-hop questions that text search cannot, and graph ML shows how the VR tour links to the organizations. Next: add research-interest data, link the KG back into the VR tour as a Q&A front end.
+**Conclusion.** Because we designed the ontology first, every fact in the KG can be traced to a file. The KG answers multi-hop questions that text search can't, and graph ML shows how the VR tour connects to the organizations. Next: add research-interest data, and link the KG back into the VR tour as a Q&A front end.
 
 <div class="small">
 
@@ -335,8 +327,8 @@ a multi-hop GraphRAG question with the path, and the graph machine learning resu
 </div>
 
 <!--
-To conclude: we designed the ontology first, so every fact in our graph can be traced to a source.
-The graph answers multi-hop questions that text search cannot, and graph machine learning shows how the VR tour connects to the organizations.
-In the future, we want to add research interest data and use the VR tour as a front end for questions.
-These are our references and data sources. Thank you. We are happy to take questions.
+To wrap up. We designed the ontology first, so every fact in the graph can be traced back to a file.
+The graph answers multi-hop questions that text search can't. And graph ML showed us that two signs are what tie the tour to the organizations.
+Next, we'd like to add research-interest data, and let people ask questions from inside the VR tour.
+Our references and data sources are on this slide. Thanks for listening. We're happy to take questions.
 -->

@@ -34,9 +34,9 @@ Seed 42: **7 communities, modularity Q = 0.704**. Stability over seeds 0-9: 7-7 
 | C0 | 39 | `IA_FloorDirectory` IA Building Floor Plan (floor directory sign) | Place 21, Organization 16, Document 1, VR 1 |
 | C1 | 35 | `TACC` Taiwan Academic Cybersecurity Center | Organization 15, Project 7, Topic 7, Program 4, Document 2 |
 | C2 | 29 | `NTUST_ISP` NTUST Information Security Policy | Document 13, Topic 12, Organization 3, Role 1 |
-| C3 | 28 | `DeptIM` Dept. of Information Management | Person 14, Program 6, Place 3, Organization 3, Document 2 |
+| C3 | 28 | `DeptIM` Dept. of Information Management | Person 14, Program 6, Organization 3, Place 3, Document 2 |
 | C4 | 18 | `R3` R3 Lab entrance | VR 11, Place 5, Event 1, Topic 1 |
-| C5 | 13 | `Web_tacc_index` TACC home page | Event 4, Organization 4, Topic 3, Project 1, Document 1 |
+| C5 | 13 | `Web_tacc_index` TACC home page | Event 4, Organization 4, Topic 3, Document 1, Project 1 |
 | C6 | 8 | `ISP_Rule03` ISP rule 3: comply with the Cyber Security Management Act, Personal Data Protection Act, Electronic Signatures Act, Copyright Act | Document 6, Topic 2 |
 
 Full member lists: `graphml/communities.csv`.
