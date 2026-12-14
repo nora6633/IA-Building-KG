@@ -36,7 +36,7 @@ We build ours with rules that follow the ontology, so we don't need an LLM, and 
 ## Slide 6: Contributions
 
 We have five contributions. Each one has numbers and a file you can open to check.
-First, the ontology: 45 classes, 35 relations, 21 data properties, 8 inference rules and 4 constraints. 26 of the classes come from schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner, owlrl.
+First, the ontology: 45 classes, 35 relations, 21 data properties, 7 inference rules and 4 constraints. 26 of the classes come from schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner, owlrl.
 Second, the knowledge graph: 170 entities and 973 triples. For every triple you can see where it came from. It was either extracted from the text, made by one of our rules, or inferred by the reasoner. 14 triples didn't fit the ontology, so they were rejected and logged.
 Third, we asked normal RAG and GraphRAG the same six questions. GraphRAG answered all six. RAG only tied on one.
 Fourth, graph ML showed us what links the VR tour to the organizations. We'll come back to that.
@@ -74,7 +74,7 @@ For example, leadsTo connects one VR panorama to another, and talksAbout goes fr
 ## Slide 11: Ontology (2/2): relations, rules, mapping
 
 Each relation has a domain and a range. For example, "directs" goes from a Person to a Research Center.
-We have 8 inference rules. Here are three of them.
+We have 7 inference rules. Here are three of them.
 R1 is transitive. The teachers' office is on 10F, and 10F is in the IA Building, so the office is in the IA Building.
 R2 is an inverse. If P02 is a member of the IM department, then the IM department has P02 as a member.
 R3 is a chain, and it's the interesting one. P02 is in the IM department, and the IM department is part of NTUST. So P02 is affiliated with NTUST.

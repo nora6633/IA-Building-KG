@@ -123,7 +123,7 @@ We build ours with rules that follow the ontology, so we don't need an LLM, and 
 
 ## Contributions
 
-1. **Ontology:** 45 classes, 35 object + 21 data properties, 8 inference rules + 4 constraints; 26 of 45 classes aligned to schema.org / SKOS / Wikidata; OWL file cross-checked with the owlrl reasoner. → `ontology/ontology.ttl`, `ontology/ontology.md`
+1. **Ontology:** 45 classes, 35 object + 21 data properties, 7 inference rules (R1-R7) + 4 constraints; 26 of 45 classes aligned to schema.org / SKOS / Wikidata; OWL file cross-checked with the owlrl reasoner. → `ontology/ontology.ttl`, `ontology/ontology.md`
 2. **Ontology-guided KG:** 170 entities, 973 triples, **every triple with source + method** (612 extracted / 217 rule-based / 144 inferred); 12 entities merged across files; 14 triples rejected by domain/range checks. → `kg/triples.csv`, `kg/rejected_triples.log`
 3. **GraphRAG vs traditional RAG:** same 5 questions + 1 spare, 2 multi-hop; GraphRAG answers all 6 and prints the path it took; TF-IDF RAG ties only on Q4. → `rag/comparison.md`, `rag/demo.py`
 4. **Graph ML:** degree, betweenness, Louvain (7 stable communities, Q = 0.70); the floor directory sign turns out to be the bridge between the VR tour and the organizations. → `graphml/analysis.md`
@@ -131,7 +131,7 @@ We build ours with rules that follow the ontology, so we don't need an LLM, and 
 
 <!--
 We have five contributions. Each one has numbers and a file you can open to check.
-First, the ontology: 45 classes, 35 relations, 21 data properties, 8 inference rules and 4 constraints. 26 of the classes come from schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner, owlrl.
+First, the ontology: 45 classes, 35 relations, 21 data properties, 7 inference rules and 4 constraints. 26 of the classes come from schema.org, SKOS or Wikidata. We export it as OWL and check it with a standard reasoner, owlrl.
 Second, the knowledge graph: 170 entities and 973 triples. For every triple you can see where it came from. It was either extracted from the text, made by one of our rules, or inferred by the reasoner. 14 triples didn't fit the ontology, so they were rejected and logged.
 Third, we asked normal RAG and GraphRAG the same six questions. GraphRAG answered all six. RAG only tied on one.
 Fourth, graph ML showed us what links the VR tour to the organizations. We'll come back to that.
@@ -153,7 +153,7 @@ Fifth, the VR tour is inside the graph too. So "how many clicks to the meeting r
 
 **Preprocessing:** rule-based extraction per file, name normalization, an alias table for entity resolution (296 alias rows). **Known limits:** the 6 web/PDF files are **AI-made summaries**, not verbatim pages; no research interests for any person; VR rooms R3-R5 have no floor in the data (21 gaps logged in `kg/gaps.log`).
 
-<p class="small">A triple may cite 2 files (inferred facts), so the column sums to more than 973.</p>
+<p class="small">The column sums to 973.</p>
 
 <!--
 Our data is small, but it's real.
@@ -172,7 +172,7 @@ For example, nobody's research interests are in the data, and the lab rooms in t
   They are **declared disjoint**: one thing can't be both a Person and a Place.
 - **Reuse before inventing:** 26 of 45 classes are aligned to schema.org / SKOS / Wikidata
   (11 equivalent + 12 subClassOf + 3 closeMatch).
-- **19 new classes** for our domain, e.g. the VRTag subtypes, PolicyRule, ResearchCenter.
+- **19 new classes** for our domain, e.g. the VRTag subtypes, PolicyRule, Signage.
 - **The hierarchy helps queries:** DistinguishedProfessor ⊑ FullProfessor ⊑ Professor ⊑ Person,
   so asking for all professors also returns the distinguished professor.
 
@@ -232,7 +232,7 @@ For example, leadsTo connects one VR panorama to another, and talksAbout goes fr
 
 <!--
 Each relation has a domain and a range. For example, "directs" goes from a Person to a Research Center.
-We have 8 inference rules. Here are three of them.
+We have 7 inference rules. Here are three of them.
 R1 is transitive. The teachers' office is on 10F, and 10F is in the IA Building, so the office is in the IA Building.
 R2 is an inverse. If P02 is a member of the IM department, then the IM department has P02 as a member.
 R3 is a chain, and it's the interesting one. P02 is in the IM department, and the IM department is part of NTUST. So P02 is affiliated with NTUST.

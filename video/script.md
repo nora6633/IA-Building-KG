@@ -29,7 +29,7 @@ So a question like this is hard: which VR room shows the document about backups,
 from the entrance? You need three of those sources at once.
 
 Here's what we made.
-An ontology with 45 classes, 35 relations, 8 rules and 4 constraints. Where we could, we reused schema.org and Wikidata.
+An ontology with 45 classes, 35 relations, 7 rules and 4 constraints. Where we could, we reused schema.org and Wikidata.
 A knowledge graph with 170 entities and 973 triples. Each triple says which file it came from, and whether it
 was extracted, made by a rule, or inferred.
 A comparison of normal RAG and GraphRAG on the same six questions. GraphRAG answered all six. RAG tied on one.
